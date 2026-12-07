@@ -1,0 +1,89 @@
+{
+  "id": "d09-metro-platform",
+  "subject_type": "建筑空间",
+  "focus": "纵深与光源递减的层次；列车离场后的空场面",
+  "expect_dimensions": [
+    "空间结构",
+    "材料与肌理",
+    "光线与时间",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "space",
+    "scene",
+    "low"
+  ],
+  "mode_requested": "",
+  "effort": "low",
+  "status": "ok",
+  "elapsed": 12.7,
+  "mode": "default",
+  "route_source": "兜底",
+  "route_matched": [],
+  "prompt_chars": 421,
+  "title": "列车远去的站台",
+  "dimensions": [
+    "场景层次",
+    "光线与时间",
+    "画面元素",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "thinking_chars": 105,
+  "checks": [
+    {
+      "name": "最终提示词非空",
+      "level": "pass",
+      "detail": "421 字符"
+    },
+    {
+      "name": "视觉要素完整",
+      "level": "pass",
+      "detail": "5 段"
+    },
+    {
+      "name": "提示词长度 ≤ 4000",
+      "level": "pass",
+      "detail": "421 字符"
+    },
+    {
+      "name": "腮红/面中黑名单",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影技法词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影家人名",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "抽象气质词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "单段连续（无硬换行）",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "占位符已替换",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "维度与题材匹配",
+      "level": "pass",
+      "detail": ""
+    }
+  ],
+  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d09-metro-platform/20261207123458-列车远去的站台.md",
+  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d09-metro-platform/runs/20261207123458-default",
+  "samples": []
+}

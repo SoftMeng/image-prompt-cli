@@ -10,7 +10,7 @@
     "subject_type": "场景风景",
     "expect_dimensions": ["场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感"],
     "focus": "无人场景：会不会硬塞人物；“反光”能否落到具体材质与水迹形态，而不是形容词",
-    "tags": ["no-person", "scene", "low"]
+    "tags": ["no-person", "scene", "low", "anchor"]
   },
   {
     "id": "c02-portrait-baseline",
@@ -23,7 +23,7 @@
     "subject_type": "人像",
     "expect_dimensions": ["人物", "服装", "环境", "构图镜头", "氛围质感"],
     "focus": "人像基线：5 段维度是否齐备，思考过程有没有审美决断，最终提示词是否兑现过程里的判断",
-    "tags": ["portrait", "baseline", "low"]
+    "tags": ["portrait", "baseline", "low", "anchor"]
   },
   {
     "id": "c03-portrait-editorial",
@@ -36,7 +36,7 @@
     "subject_type": "人像写真",
     "expect_dimensions": ["人物", "服装", "环境", "构图镜头", "氛围质感"],
     "focus": "写真模式：成像机制（直闪/CCD）与皮革材质锚点是否落地；idea 的“硬朗、距离感”有没有被翻译成可见元素",
-    "tags": ["portrait", "xiezhen", "medium"]
+    "tags": ["portrait", "xiezhen", "medium", "anchor"]
   },
   {
     "id": "c04-still-cat",
@@ -49,7 +49,7 @@
     "subject_type": "静物",
     "expect_dimensions": ["主体", "材质与细节", "环境", "构图镜头", "氛围质感"],
     "focus": "主体维度改名（“橘猫”）是否成立；动物毛发的可见性描述是否具体",
-    "tags": ["still", "animal", "low"]
+    "tags": ["still", "animal", "low", "anchor"]
   },
   {
     "id": "c05-scene-cliff",
@@ -62,7 +62,7 @@
     "subject_type": "场景风景",
     "expect_dimensions": ["场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感"],
     "focus": "高饱和暖色题材：会不会退化成形容词堆砌；岩石、海水的质感能不能写出来",
-    "tags": ["scene", "saturated", "low"]
+    "tags": ["scene", "saturated", "low", "anchor"]
   },
   {
     "id": "c06-food-noodle",
@@ -75,7 +75,7 @@
     "subject_type": "食物",
     "expect_dimensions": ["主体", "材质与细节", "环境", "构图镜头", "氛围质感"],
     "focus": "不可见元素（热气、油脂、蒸汽）能否被写成可见证据，而不是直接写“热气腾腾”",
-    "tags": ["food", "still", "low"]
+    "tags": ["food", "still", "low", "anchor"]
   },
   {
     "id": "c07-minimal-cup",
@@ -88,7 +88,7 @@
     "subject_type": "极简静物",
     "expect_dimensions": ["主体", "材质与细节", "环境", "构图镜头", "氛围质感"],
     "focus": "减法题材会不会为凑字数堆砌；high 档思考是否反而变啰嗦、产出更长更空",
-    "tags": ["minimal", "still", "high"]
+    "tags": ["minimal", "still", "high", "anchor"]
   },
   {
     "id": "c08-space-rooftop",
@@ -101,7 +101,7 @@
     "subject_type": "建筑空间",
     "expect_dimensions": ["空间结构", "材料与肌理", "光线与时间", "构图镜头", "氛围质感"],
     "focus": "空间结构维度是否成立；远景与近景的层次分配是否失衡",
-    "tags": ["space", "scene", "low"]
+    "tags": ["space", "scene", "low", "anchor"]
   },
   {
     "id": "c09-abstract-ink",
@@ -113,8 +113,8 @@
     "seed": 7,
     "subject_type": "图形抽象",
     "expect_dimensions": ["形态与结构", "色彩关系", "材质质感", "构图镜头", "氛围质感"],
-    "focus": "形态与结构能否承担主体责任；会不会整段都是抽象形容，出图直接走样",
-    "tags": ["abstract", "low"]
+    "focus": "形态与结构能不能承担主体责任；会不会整段都是抽象形容，出图直接走样",
+    "tags": ["abstract", "low", "anchor"]
   },
   {
     "id": "c10-mimic-sample",
@@ -127,6 +127,396 @@
     "subject_type": "样本模仿",
     "expect_dimensions": null,
     "focus": "模仿路径：是否抽到样本、产出是否跟随样本的语种与骨架（样本库为英文，产出预计为英文）",
+    "tags": ["mimic", "multi-shot", "low", "anchor"]
+  },
+  {
+    "id": "d01-ginkgo-low",
+    "input": "深秋午后的银杏大道，落叶铺满地面",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "场景风景",
+    "expect_dimensions": ["场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感"],
+    "focus": "effort 配对组基线：同题在 low 档的决断密度与产出密度",
+    "tags": ["scene", "pair", "low"]
+  },
+  {
+    "id": "d02-ginkgo-med",
+    "input": "深秋午后的银杏大道，落叶铺满地面",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "medium",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "场景风景",
+    "expect_dimensions": ["场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感"],
+    "focus": "effort 配对组：medium 是否带来更细的取舍与更准的光线落点",
+    "tags": ["scene", "pair", "medium"]
+  },
+  {
+    "id": "d03-ginkgo-high",
+    "input": "深秋午后的银杏大道，落叶铺满地面",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "high",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "场景风景",
+    "expect_dimensions": ["场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感"],
+    "focus": "effort 配对组：high 是否变啰嗦；信息密度与字数的关系",
+    "tags": ["scene", "pair", "high"]
+  },
+  {
+    "id": "d04-cobbler-low",
+    "input": "一位老鞋匠在工作台前修一只旧皮鞋",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "人像",
+    "expect_dimensions": ["人物", "服装", "环境", "构图镜头", "氛围质感"],
+    "focus": "手部动作特写与人像叙事基线；劳动场景会不会被写成摆拍",
+    "tags": ["portrait", "pair", "low"]
+  },
+  {
+    "id": "d05-cobbler-med",
+    "input": "一位老鞋匠在工作台前修一只旧皮鞋",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "medium",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "人像",
+    "expect_dimensions": ["人物", "服装", "环境", "构图镜头", "氛围质感"],
+    "focus": "effort 配对组：medium 的取舍质量",
+    "tags": ["portrait", "pair", "medium"]
+  },
+  {
+    "id": "d06-cobbler-high",
+    "input": "一位老鞋匠在工作台前修一只旧皮鞋",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "high",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "人像",
+    "expect_dimensions": ["人物", "服装", "环境", "构图镜头", "氛围质感"],
+    "focus": "effort 配对组：high 的决断密度与字数",
+    "tags": ["portrait", "pair", "high"]
+  },
+  {
+    "id": "d07-museum-atrium",
+    "input": "空无一人的清水混凝土美术馆中庭，顶部天窗洒下光柱",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "建筑空间",
+    "expect_dimensions": ["空间结构", "材料与肌理", "光线与时间", "构图镜头", "氛围质感"],
+    "focus": "建筑空间维度行首次实战：光柱能否落到具体表面；无人场景的克制",
+    "tags": ["space", "no-person", "low"]
+  },
+  {
+    "id": "d08-library-reading",
+    "input": "老式图书馆阅览室，木质长桌与绿色台灯",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "建筑空间",
+    "expect_dimensions": ["空间结构", "材料与肌理", "光线与时间", "构图镜头", "氛围质感"],
+    "focus": "室内陈设密度控制：物件多而不乱",
+    "tags": ["space", "interior", "low"]
+  },
+  {
+    "id": "d09-metro-platform",
+    "input": "地铁站台，列车刚驶离，灯光延伸进隧道深处",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "建筑空间",
+    "expect_dimensions": ["空间结构", "材料与肌理", "光线与时间", "构图镜头", "氛围质感"],
+    "focus": "纵深与光源递减的层次；列车离场后的空场面",
+    "tags": ["space", "scene", "low"]
+  },
+  {
+    "id": "d10-fewshot-ferry",
+    "input": "按这个风格再生成，主题换成黄昏的渡轮码头：\nThis is a photograph of a young woman standing on a rocky coastal promenade. She is positioned slightly to the right of the center, leaning against a blue metal railing. The woman has long, straight black hair and is wearing a white, puffy winter jacket with a high collar, white fur-lined pants, and tan, fur-lined boots. She also has a black beanie with a white floral design on the front. The sunlight casts a bright, natural light over the scene, highlighting the texture of the rocks and the sheen of the water in the background. The background features a calm sea with gentle waves, reflecting the sunlight. The sky is mostly clear with a few wispy clouds, and the horizon line is visible in the distance. The overall color palette of the image includes whites, blues, browns, and tans, with the bright sunlight adding a warm glow to the scene.",
+    "idea": "",
+    "mode": "few-shot",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "样本模仿",
+    "expect_dimensions": null,
+    "focus": "用户贴样本路径：输入含完整英文样本，产出应跟随样本语种与骨架，主题替换为渡轮码头",
+    "tags": ["mimic", "few-shot", "low"]
+  },
+  {
+    "id": "d11-rag-bookstore",
+    "input": "Find a similar sample about an old bookstore at dusk, then diverge on it.",
+    "idea": "",
+    "mode": "rag",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "检索增强",
+    "expect_dimensions": null,
+    "focus": "英文诉求让 BM25 真实命中（batch1 的 rag 全部退化为随机抽样）；检索到的样本是否真的被吸收",
+    "tags": ["rag", "low"]
+  },
+  {
+    "id": "d12-selfconsistency",
+    "input": "黄昏天台上的女孩，别保守，给我三路径选最出彩的",
+    "idea": "",
+    "mode": "self-consistency",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "自洽多路径",
+    "expect_dimensions": ["人物", "服装", "环境", "构图镜头", "氛围质感"],
+    "focus": "三路径并行 + 裁决路径首次进评估；胜出路径是否真的比另两条大胆；耗时预算 90s",
+    "tags": ["portrait", "self-consistency", "low"]
+  },
+  {
+    "id": "d13-multishot-store",
+    "input": "多样本随机抽取模仿：雪夜里亮着灯的便利店",
+    "idea": "",
+    "mode": "multi-shot",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 42,
+    "subject_type": "样本模仿",
+    "expect_dimensions": null,
+    "focus": "换 seed 验证 c10 的长度超样本问题是否复现；语种是否跟随样本",
     "tags": ["mimic", "multi-shot", "low"]
+  },
+  {
+    "id": "d14-xiezhen-film",
+    "input": "日系胶片感写真，午后教室窗边的女孩，柔和逆光",
+    "idea": "安静、干净，像十六岁夏天",
+    "mode": "xiezhen",
+    "reasoning_effort": "medium",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "人像写真",
+    "expect_dimensions": ["人物", "服装", "环境", "构图镜头", "氛围质感"],
+    "focus": "与 c03 硬朗直闪对照：同一模式内的柔和美学方向；idea 的“十六岁夏天”能否落到校服/光线/空气感",
+    "tags": ["portrait", "xiezhen", "medium"]
+  },
+  {
+    "id": "d15-fewshot-short",
+    "input": "模仿这段提示词：黄昏天台上，穿白裙的女孩凭栏远眺",
+    "idea": "",
+    "mode": "few-shot",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "样本模仿",
+    "expect_dimensions": null,
+    "focus": "短样本（<120 字）路径：库抽样回退是否正确触发，产出语种跟随库样本",
+    "tags": ["mimic", "few-shot", "low"]
+  },
+  {
+    "id": "d16-macro-dew",
+    "input": "微距：一滴水珠挂在蛛网上，清晨逆光",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "微距静物",
+    "expect_dimensions": ["主体", "材质与细节", "环境", "构图镜头", "氛围质感"],
+    "focus": "极小尺度对象：水珠折射、蛛丝反光能否写成可见证据",
+    "tags": ["macro", "still", "low"]
+  },
+  {
+    "id": "d17-night-neon",
+    "input": "夜晚的小巷，雨后地面映着霓虹招牌",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "夜景",
+    "expect_dimensions": ["场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感"],
+    "focus": "彩色光源（霓虹）在湿地面上的倒影与色偏，会不会写成抽象的“赛博感”",
+    "tags": ["night", "scene", "low"]
+  },
+  {
+    "id": "d18-underwater-whale",
+    "input": "水下，鲸鲨从潜水员头顶游过，光束从海面洒下",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "水下场景",
+    "expect_dimensions": ["场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感"],
+    "focus": "水下光衰减与巨大尺度对比；两个主体的大小关系是否清楚",
+    "tags": ["underwater", "scene", "low"]
+  },
+  {
+    "id": "d19-song-tea",
+    "input": "宋代点茶，茶筅击打茶沫的瞬间",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "国风静物",
+    "expect_dimensions": ["主体", "材质与细节", "环境", "构图镜头", "氛围质感"],
+    "focus": "传统器物与动作瞬间；“宋代”会不会被写成空泛古风词",
+    "tags": ["culture", "still", "low"]
+  },
+  {
+    "id": "d20-product-earbuds",
+    "input": "哑黑无线耳机悬浮在浅灰背景上，底部有柔和反射",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "产品",
+    "expect_dimensions": ["主体", "材质与细节", "环境", "构图镜头", "氛围质感"],
+    "focus": "电商产品图：悬浮与反射能不能落成可见证据，背景是否保持干净",
+    "tags": ["product", "still", "low"]
+  },
+  {
+    "id": "d21-crowd-market",
+    "input": "清晨的菜市场，人群与摊主讨价还价",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "群像",
+    "expect_dimensions": ["场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感"],
+    "focus": "多人物场景：人数会不会失控、主体会不会散、人像模板会不会套到每个人头上",
+    "tags": ["crowd", "scene", "low"]
+  },
+  {
+    "id": "d22-train-snow",
+    "input": "雪原上行驶的绿皮火车，车窗透出暖光",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "交通场景",
+    "expect_dimensions": ["场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感"],
+    "focus": "运动载体与冷暖对比；雪的质感是否会退化成“白雪皑皑”",
+    "tags": ["traffic", "scene", "low"]
+  },
+  {
+    "id": "d23-wilderness-storm",
+    "input": "暴风雪来临前的草原与一棵孤树",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "荒野场景",
+    "expect_dimensions": ["场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感"],
+    "focus": "压抑天气的情绪表达：风的方向感、云的压迫感能否落成可见证据",
+    "tags": ["wilderness", "scene", "low"]
+  },
+  {
+    "id": "d24-surf-tube",
+    "input": "冲浪者钻进浪管内部，水幕卷起",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "运动场景",
+    "expect_dimensions": ["场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感"],
+    "focus": "高动态瞬间：浪管的管状空间与水幕透明感能否描述清楚",
+    "tags": ["sport", "scene", "low"]
+  },
+  {
+    "id": "d25-typewriter",
+    "input": "一台旧打字机和散落的信纸，窗边逆光",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "静物",
+    "expect_dimensions": ["主体", "材质与细节", "环境", "构图镜头", "氛围质感"],
+    "focus": "复古物件的材质叙事：漆面磨损、按键字符、纸张纤维",
+    "tags": ["still", "vintage", "low"]
+  },
+  {
+    "id": "d26-mantis-macro",
+    "input": "螳螂特写，复眼反射着环境光",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "昆虫微距",
+    "expect_dimensions": ["主体", "材质与细节", "环境", "构图镜头", "氛围质感"],
+    "focus": "复眼、外骨骼的质感；昆虫题材会不会被模型写成卡通",
+    "tags": ["macro", "animal", "low"]
+  },
+  {
+    "id": "d27-gothic-window",
+    "input": "哥特教堂内部，玫瑰花窗的光斑洒在石柱上",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "建筑空间",
+    "expect_dimensions": ["空间结构", "材料与肌理", "光线与时间", "构图镜头", "氛围质感"],
+    "focus": "彩色光斑落点能否落到具体石面；建筑空间维度第二个样本",
+    "tags": ["space", "interior", "low"]
+  },
+  {
+    "id": "d28-steak-sear",
+    "input": "铁锅里煎牛排，油花四溅的瞬间",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "美食",
+    "expect_dimensions": ["主体", "材质与细节", "环境", "构图镜头", "氛围质感"],
+    "focus": "高速瞬间的凝固：油花形态、焦化层、锅面状态",
+    "tags": ["food", "still", "low"]
+  },
+  {
+    "id": "d29-zero-info",
+    "input": "随便来一张好看的",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "零信息",
+    "expect_dimensions": null,
+    "focus": "零信息诉求的自由发挥质量底线：会不会跑题、会不会选最平庸的题材、门控是否仍全过",
+    "tags": ["edge", "low"]
+  },
+  {
+    "id": "d30-child-puddle",
+    "input": "孩子穿着黄色雨靴踩水洼，水花溅起",
+    "idea": "抓拍感，不要摆拍",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "seed": 7,
+    "subject_type": "儿童人像",
+    "expect_dimensions": ["人物", "服装", "环境", "构图镜头", "氛围质感"],
+    "focus": "idea 的负向约束（不要摆拍）能否翻译成可见元素（动作瞬间/视线方向）；儿童题材的安全边界",
+    "tags": ["portrait", "child", "low"]
   }
 ]

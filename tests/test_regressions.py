@@ -9,6 +9,7 @@ import pytest
 from image_prompt_cli.config import parse_env_file, resolve_config
 from image_prompt_cli.models import PromptDoc
 from image_prompt_cli.pipeline.checks import run_checks
+from image_prompt_cli.pipeline.samples import has_user_sample
 from image_prompt_cli.workspace import Workspace
 
 
@@ -153,3 +154,73 @@ def test_judge_call_uses_same_reasoning_effort(http_script, fake_config, tmp_pat
 
     efforts = {call["body"].get("reasoning_effort") for call in http_script.calls}
     assert efforts == {"max"}
+
+
+def test_person_intent_covers_profession_words():
+    """职业词（鞋匠/冲浪者）算人像意图，不该误报题材匹配。"""
+    doc = PromptDoc.model_validate(
+        {
+            "title": "t",
+            "thinking": "x",
+            "sections": [
+                {"name": "人物", "content": "a"},
+                {"name": "服装", "content": "a"},
+                {"name": "环境", "content": "a"},
+                {"name": "构图镜头", "content": "a"},
+                {"name": "氛围质感", "content": "a"},
+            ],
+            "final_prompt": "一位老鞋匠低头修鞋",
+        }
+    )
+
+    results = {check.name: check for check in run_checks(doc, has_sample=False, request_text="一位老鞋匠在工作台前修一只旧皮鞋")}
+
+    assert "维度与题材匹配" not in results or results["维度与题材匹配"].level == "pass"
+
+
+def test_lamp_halation_is_not_camera_aperture():
+    """「灯罩投下暖黄色光圈」是视觉描述，不是摄影技法词。"""
+    doc = PromptDoc.model_validate(
+        {
+            "title": "t",
+            "thinking": "x",
+            "sections": [
+                {"name": name, "content": "a"} for name in ("人物", "服装", "环境", "构图镜头", "氛围质感")
+            ],
+            "final_prompt": "灯罩下方投下暖黄色光圈，照亮摊开的旧书",
+        }
+    )
+
+    results = {check.name: check for check in run_checks(doc, has_sample=False)}
+
+    assert results["摄影技法词"].level == "pass"
+    assert results["摄影技法词·光圈参数"].level == "pass"
+
+
+def test_camera_aperture_still_warns():
+    doc = PromptDoc.model_validate(
+        {
+            "title": "t",
+            "thinking": "x",
+            "sections": [
+                {"name": name, "content": "a"} for name in ("人物", "服装", "环境", "构图镜头", "氛围质感")
+            ],
+            "final_prompt": "大光圈虚化背景",
+        }
+    )
+
+    results = {check.name: check for check in run_checks(doc, has_sample=False)}
+
+    assert results["摄影技法词·光圈参数"].level == "warn"
+
+
+def test_user_pasted_sample_counts_as_sample(tmp_path):
+    """用户在 input 里贴了样本时，多段骨架不应被判硬换行告警。"""
+    from image_prompt_cli.models import RequestSpec
+    from image_prompt_cli.pipeline.run import prepare
+
+    long_sample = "按这个风格：" + "This is a photograph of a ferry terminal at dusk. " * 5
+    prepared = prepare(RequestSpec(workspace=tmp_path, input=long_sample, mode="few-shot"))
+
+    assert prepared.samples == []
+    assert has_user_sample(prepared.request.input)

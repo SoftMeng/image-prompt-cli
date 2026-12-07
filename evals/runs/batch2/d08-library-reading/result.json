@@ -1,0 +1,89 @@
+{
+  "id": "d08-library-reading",
+  "subject_type": "建筑空间",
+  "focus": "室内陈设密度控制：物件多而不乱",
+  "expect_dimensions": [
+    "空间结构",
+    "材料与肌理",
+    "光线与时间",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "space",
+    "interior",
+    "low"
+  ],
+  "mode_requested": "",
+  "effort": "low",
+  "status": "ok",
+  "elapsed": 16.0,
+  "mode": "default",
+  "route_source": "兜底",
+  "route_matched": [],
+  "prompt_chars": 664,
+  "title": "老图书馆阅览室",
+  "dimensions": [
+    "空间结构",
+    "材料与肌理",
+    "光线与时间",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "thinking_chars": 142,
+  "checks": [
+    {
+      "name": "最终提示词非空",
+      "level": "pass",
+      "detail": "664 字符"
+    },
+    {
+      "name": "视觉要素完整",
+      "level": "pass",
+      "detail": "5 段"
+    },
+    {
+      "name": "提示词长度 ≤ 4000",
+      "level": "pass",
+      "detail": "664 字符"
+    },
+    {
+      "name": "腮红/面中黑名单",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影技法词",
+      "level": "warn",
+      "detail": "光圈"
+    },
+    {
+      "name": "摄影家人名",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "抽象气质词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "单段连续（无硬换行）",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "占位符已替换",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "维度与题材匹配",
+      "level": "pass",
+      "detail": ""
+    }
+  ],
+  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d08-library-reading/20261207123442-老图书馆阅览室.md",
+  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d08-library-reading/runs/20261207123442-default",
+  "samples": []
+}

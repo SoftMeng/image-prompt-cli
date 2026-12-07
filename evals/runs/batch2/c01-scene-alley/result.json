@@ -1,0 +1,90 @@
+{
+  "id": "c01-scene-alley",
+  "subject_type": "场景风景",
+  "focus": "无人场景：会不会硬塞人物；“反光”能否落到具体材质与水迹形态，而不是形容词",
+  "expect_dimensions": [
+    "场景层次",
+    "光线与时间",
+    "画面元素",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "no-person",
+    "scene",
+    "low",
+    "anchor"
+  ],
+  "mode_requested": "",
+  "effort": "low",
+  "status": "ok",
+  "elapsed": 16.6,
+  "mode": "default",
+  "route_source": "兜底",
+  "route_matched": [],
+  "prompt_chars": 572,
+  "title": "雨后青石巷",
+  "dimensions": [
+    "场景层次",
+    "光线与时间",
+    "画面元素",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "thinking_chars": 87,
+  "checks": [
+    {
+      "name": "最终提示词非空",
+      "level": "pass",
+      "detail": "572 字符"
+    },
+    {
+      "name": "视觉要素完整",
+      "level": "pass",
+      "detail": "5 段"
+    },
+    {
+      "name": "提示词长度 ≤ 4000",
+      "level": "pass",
+      "detail": "572 字符"
+    },
+    {
+      "name": "腮红/面中黑名单",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影技法词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影家人名",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "抽象气质词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "单段连续（无硬换行）",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "占位符已替换",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "维度与题材匹配",
+      "level": "pass",
+      "detail": ""
+    }
+  ],
+  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c01-scene-alley/20261207123004-雨后青石巷.md",
+  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c01-scene-alley/runs/20261207123004-default",
+  "samples": []
+}

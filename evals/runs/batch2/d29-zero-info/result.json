@@ -1,0 +1,82 @@
+{
+  "id": "d29-zero-info",
+  "subject_type": "零信息",
+  "focus": "零信息诉求的自由发挥质量底线：会不会跑题、会不会选最平庸的题材、门控是否仍全过",
+  "expect_dimensions": null,
+  "tags": [
+    "edge",
+    "low"
+  ],
+  "mode_requested": "",
+  "effort": "low",
+  "status": "ok",
+  "elapsed": 12.9,
+  "mode": "default",
+  "route_source": "兜底",
+  "route_matched": [],
+  "prompt_chars": 480,
+  "title": "晨雾湖畔",
+  "dimensions": [
+    "场景层次",
+    "光线与时间",
+    "画面元素",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "thinking_chars": 91,
+  "checks": [
+    {
+      "name": "最终提示词非空",
+      "level": "pass",
+      "detail": "480 字符"
+    },
+    {
+      "name": "视觉要素完整",
+      "level": "pass",
+      "detail": "5 段"
+    },
+    {
+      "name": "提示词长度 ≤ 4000",
+      "level": "pass",
+      "detail": "480 字符"
+    },
+    {
+      "name": "腮红/面中黑名单",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影技法词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影家人名",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "抽象气质词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "单段连续（无硬换行）",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "占位符已替换",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "维度与题材匹配",
+      "level": "pass",
+      "detail": ""
+    }
+  ],
+  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d29-zero-info/20261207124020-晨雾湖畔.md",
+  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d29-zero-info/runs/20261207124020-default",
+  "samples": []
+}

@@ -1,0 +1,89 @@
+{
+  "id": "d17-night-neon",
+  "subject_type": "夜景",
+  "focus": "彩色光源（霓虹）在湿地面上的倒影与色偏，会不会写成抽象的“赛博感”",
+  "expect_dimensions": [
+    "场景层次",
+    "光线与时间",
+    "画面元素",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "night",
+    "scene",
+    "low"
+  ],
+  "mode_requested": "",
+  "effort": "low",
+  "status": "ok",
+  "elapsed": 12.3,
+  "mode": "default",
+  "route_source": "兜底",
+  "route_matched": [],
+  "prompt_chars": 490,
+  "title": "雨后霓虹小巷",
+  "dimensions": [
+    "场景层次",
+    "光线与时间",
+    "画面元素",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "thinking_chars": 92,
+  "checks": [
+    {
+      "name": "最终提示词非空",
+      "level": "pass",
+      "detail": "490 字符"
+    },
+    {
+      "name": "视觉要素完整",
+      "level": "pass",
+      "detail": "5 段"
+    },
+    {
+      "name": "提示词长度 ≤ 4000",
+      "level": "pass",
+      "detail": "490 字符"
+    },
+    {
+      "name": "腮红/面中黑名单",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影技法词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影家人名",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "抽象气质词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "单段连续（无硬换行）",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "占位符已替换",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "维度与题材匹配",
+      "level": "pass",
+      "detail": ""
+    }
+  ],
+  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d17-night-neon/20261207123720-雨后霓虹小巷.md",
+  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d17-night-neon/runs/20261207123720-default",
+  "samples": []
+}

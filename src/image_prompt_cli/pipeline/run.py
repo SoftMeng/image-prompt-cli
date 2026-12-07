@@ -142,7 +142,7 @@ def execute(prepared: Prepared, config: LLMConfig) -> RunResult:
     )
     checks = run_checks(
         doc,
-        has_sample=bool(prepared.samples),
+        has_sample=bool(prepared.samples) or has_user_sample(prepared.request.input),
         request_text=prepared.request.input,
     )
     prepared.workspace.write_json(

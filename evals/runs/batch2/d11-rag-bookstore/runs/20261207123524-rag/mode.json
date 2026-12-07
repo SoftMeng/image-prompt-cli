@@ -1,0 +1,12 @@
+{
+  "mode": "rag",
+  "label": "检索增强",
+  "source": "指定模式",
+  "matched": [],
+  "samples": [
+    "few-shot-example_018",
+    "few-shot-example_030",
+    "few-shot-example_055"
+  ],
+  "retrieval": "lexical-bm25"
+}

@@ -1,0 +1,9 @@
+{
+  "input": "一位老鞋匠在工作台前修一只旧皮鞋",
+  "idea": "",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "high"
+}

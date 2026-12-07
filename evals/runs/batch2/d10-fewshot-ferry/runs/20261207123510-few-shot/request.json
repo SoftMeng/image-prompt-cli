@@ -1,0 +1,9 @@
+{
+  "input": "按这个风格再生成，主题换成黄昏的渡轮码头：\nThis is a photograph of a young woman standing on a rocky coastal promenade. She is positioned slightly to the right of the center, leaning against a blue metal railing. The woman has long, straight black hair and is wearing a white, puffy winter jacket with a high collar, white fur-lined pants, and tan, fur-lined boots. She also has a black beanie with a white floral design on the front. The sunlight casts a bright, natural light over the scene, highlighting the texture of the rocks and the sheen of the water in the background. The background features a calm sea with gentle waves, reflecting the sunlight. The sky is mostly clear with a few wispy clouds, and the horizon line is visible in the distance. The overall color palette of the image includes whites, blues, browns, and tans, with the bright sunlight adding a warm glow to the scene.",
+  "idea": "",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "low"
+}

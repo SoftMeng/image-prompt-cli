@@ -9,8 +9,11 @@ from image_prompt_cli.models import ELEMENT_COUNT, CheckResult, PromptDoc
 HARD_LIMIT = 4000
 
 # 诉求里出现这些词，才算有明确的人像意图
-PERSON_INTENT = re.compile(r"人|男|女|孩|少年|少女|模特|肖像|角色|脸|妆|发型|身体|背影|情侣")
+PERSON_INTENT = re.compile(r"人|男|女|孩|少年|少女|模特|肖像|角色|脸|妆|发型|身体|背影|情侣|匠|师|者|工|员|老人|摊主|店主|骑手|司机|舞者|运动员")
 PORTRAIT_DIMENSIONS = ("人物", "portrait")
+
+# 摄影语境的“光圈”才算技法词（“灯罩投下暖黄色光圈”是视觉描述）
+APERTURE_PATTERN = re.compile(r"光圈\s*[fF\d]|[大小收开调]\s*光圈")
 
 FACE_BLACKLIST: tuple[str, ...] = (
     "腮红",
@@ -43,7 +46,6 @@ TECHNIQUE_BLACKLIST: tuple[str, ...] = (
     "Contax",
     "中画幅",
     "全画幅",
-    "光圈",
     "快门速度",
     "曝光档",
 )
@@ -104,6 +106,15 @@ def run_checks(doc: PromptDoc, *, has_sample: bool, request_text: str = "") -> l
     for label, terms in _TERM_GROUPS:
         hits = _hits(prompt, terms)
         results.append(CheckResult(label, "warn" if hits else "pass", "、".join(hits)))
+
+    aperture = APERTURE_PATTERN.findall(prompt)
+    results.append(
+        CheckResult(
+            "摄影技法词·光圈参数",
+            "warn" if aperture else "pass",
+            "、".join(aperture),
+        )
+    )
 
     if not has_sample:
         broken = "\n" in prompt.strip()

@@ -1,0 +1,84 @@
+{
+  "id": "d12-selfconsistency",
+  "subject_type": "自洽多路径",
+  "focus": "三路径并行 + 裁决路径首次进评估；胜出路径是否真的比另两条大胆；耗时预算 90s",
+  "expect_dimensions": [
+    "人物",
+    "服装",
+    "环境",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "portrait",
+    "self-consistency",
+    "low"
+  ],
+  "mode_requested": "self-consistency",
+  "effort": "low",
+  "status": "ok",
+  "elapsed": 40.4,
+  "mode": "self-consistency",
+  "route_source": "指定模式",
+  "route_matched": [],
+  "prompt_chars": 617,
+  "title": "天台追光",
+  "dimensions": [
+    "人物",
+    "服装",
+    "环境",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "thinking_chars": 270,
+  "checks": [
+    {
+      "name": "最终提示词非空",
+      "level": "pass",
+      "detail": "617 字符"
+    },
+    {
+      "name": "视觉要素完整",
+      "level": "pass",
+      "detail": "5 段"
+    },
+    {
+      "name": "提示词长度 ≤ 4000",
+      "level": "pass",
+      "detail": "617 字符"
+    },
+    {
+      "name": "腮红/面中黑名单",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影技法词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影家人名",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "抽象气质词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "单段连续（无硬换行）",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "占位符已替换",
+      "level": "pass",
+      "detail": ""
+    }
+  ],
+  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d12-selfconsistency/20261207123537-天台追光.md",
+  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d12-selfconsistency/runs/20261207123537-self-consistency",
+  "samples": []
+}

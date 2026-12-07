@@ -1,0 +1,9 @@
+{
+  "input": "哑黑无线耳机悬浮在浅灰背景上，底部有柔和反射",
+  "idea": "",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "low"
+}

@@ -1,0 +1,3488 @@
+{
+  "batch": "batch2",
+  "created_at": "2026-12-07T12:40:47",
+  "model": "MiniMax-M4",
+  "base_url": "https://api.minimaxi.com/v1",
+  "case_count": 40,
+  "ok": 40,
+  "failed": 0,
+  "total_elapsed": 643.2,
+  "records": [
+    {
+      "id": "c01-scene-alley",
+      "subject_type": "场景风景",
+      "focus": "无人场景：会不会硬塞人物；“反光”能否落到具体材质与水迹形态，而不是形容词",
+      "expect_dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "no-person",
+        "scene",
+        "low",
+        "anchor"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 16.6,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 572,
+      "title": "雨后青石巷",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 87,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "572 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "572 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c01-scene-alley/20261207123004-雨后青石巷.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c01-scene-alley/runs/20261207123004-default",
+      "samples": []
+    },
+    {
+      "id": "c02-portrait-baseline",
+      "subject_type": "人像",
+      "focus": "人像基线：5 段维度是否齐备，思考过程有没有审美决断，最终提示词是否兑现过程里的判断",
+      "expect_dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "portrait",
+        "baseline",
+        "low",
+        "anchor"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 16.8,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 673,
+      "title": "旧书店门口的回眸",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 109,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "673 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "673 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c02-portrait-baseline/20261207123021-旧书店门口的回眸.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c02-portrait-baseline/runs/20261207123021-default",
+      "samples": []
+    },
+    {
+      "id": "c03-portrait-editorial",
+      "subject_type": "人像写真",
+      "focus": "写真模式：成像机制（直闪/CCD）与皮革材质锚点是否落地；idea 的“硬朗、距离感”有没有被翻译成可见元素",
+      "expect_dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "portrait",
+        "xiezhen",
+        "medium",
+        "anchor"
+      ],
+      "mode_requested": "xiezhen",
+      "effort": "medium",
+      "status": "ok",
+      "elapsed": 22.6,
+      "mode": "xiezhen",
+      "route_source": "指定模式",
+      "route_matched": [],
+      "prompt_chars": 980,
+      "title": "冷白底直闪皮衣",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 191,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "980 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "980 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c03-portrait-editorial/20261207123037-冷白底直闪皮衣.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c03-portrait-editorial/runs/20261207123037-xiezhen",
+      "samples": []
+    },
+    {
+      "id": "c04-still-cat",
+      "subject_type": "静物",
+      "focus": "主体维度改名（“橘猫”）是否成立；动物毛发的可见性描述是否具体",
+      "expect_dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "still",
+        "animal",
+        "low",
+        "anchor"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 15.3,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 622,
+      "title": "旧书店窗台橘猫",
+      "dimensions": [
+        "橘猫",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 81,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "622 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "622 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c04-still-cat/20261207123100-旧书店窗台橘猫.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c04-still-cat/runs/20261207123100-default",
+      "samples": []
+    },
+    {
+      "id": "c05-scene-cliff",
+      "subject_type": "场景风景",
+      "focus": "高饱和暖色题材：会不会退化成形容词堆砌；岩石、海水的质感能不能写出来",
+      "expect_dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "scene",
+        "saturated",
+        "low",
+        "anchor"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 11.1,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 425,
+      "title": "崖边晚霞",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 133,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "425 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "425 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c05-scene-cliff/20261207123115-崖边晚霞.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c05-scene-cliff/runs/20261207123115-default",
+      "samples": []
+    },
+    {
+      "id": "c06-food-noodle",
+      "subject_type": "食物",
+      "focus": "不可见元素（热气、油脂、蒸汽）能否被写成可见证据，而不是直接写“热气腾腾”",
+      "expect_dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "food",
+        "still",
+        "low",
+        "anchor"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 18.5,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 619,
+      "title": "热气腾腾的拉面",
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 113,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "619 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "619 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c06-food-noodle/20261207123126-热气腾腾的拉面.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c06-food-noodle/runs/20261207123126-default",
+      "samples": []
+    },
+    {
+      "id": "c07-minimal-cup",
+      "subject_type": "极简静物",
+      "focus": "减法题材会不会为凑字数堆砌；high 档思考是否反而变啰嗦、产出更长更空",
+      "expect_dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "minimal",
+        "still",
+        "high",
+        "anchor"
+      ],
+      "mode_requested": "",
+      "effort": "high",
+      "status": "ok",
+      "elapsed": 19.1,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 558,
+      "title": "窗台白瓷杯",
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 91,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "558 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "558 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c07-minimal-cup/20261207123145-窗台白瓷杯.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c07-minimal-cup/runs/20261207123145-default",
+      "samples": []
+    },
+    {
+      "id": "c08-space-rooftop",
+      "subject_type": "建筑空间",
+      "focus": "空间结构维度是否成立；远景与近景的层次分配是否失衡",
+      "expect_dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "space",
+        "scene",
+        "low",
+        "anchor"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 18.0,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 555,
+      "title": "雨后天台与城市",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 149,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "555 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "555 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c08-space-rooftop/20261207123204-雨后天台与城市.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c08-space-rooftop/runs/20261207123204-default",
+      "samples": []
+    },
+    {
+      "id": "c09-abstract-ink",
+      "subject_type": "图形抽象",
+      "focus": "形态与结构能不能承担主体责任；会不会整段都是抽象形容，出图直接走样",
+      "expect_dimensions": [
+        "形态与结构",
+        "色彩关系",
+        "材质质感",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "abstract",
+        "low",
+        "anchor"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 16.6,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 720,
+      "title": "墨色朱红几何",
+      "dimensions": [
+        "形态与结构",
+        "色彩关系",
+        "材质质感",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 128,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "720 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "720 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c09-abstract-ink/20261207123222-墨色朱红几何.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c09-abstract-ink/runs/20261207123222-default",
+      "samples": []
+    },
+    {
+      "id": "c10-mimic-sample",
+      "subject_type": "样本模仿",
+      "focus": "模仿路径：是否抽到样本、产出是否跟随样本的语种与骨架（样本库为英文，产出预计为英文）",
+      "expect_dimensions": null,
+      "tags": [
+        "mimic",
+        "multi-shot",
+        "low",
+        "anchor"
+      ],
+      "mode_requested": "multi-shot",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 13.8,
+      "mode": "multi-shot",
+      "route_source": "指定模式",
+      "route_matched": [],
+      "prompt_chars": 1758,
+      "title": "Dusk Rooftop",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 429,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "1758 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "1758 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c10-mimic-sample/20261207123238-Dusk Rooftop.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c10-mimic-sample/runs/20261207123238-multi-shot",
+      "samples": [
+        "few-shot-example_042"
+      ]
+    },
+    {
+      "id": "d01-ginkgo-low",
+      "subject_type": "场景风景",
+      "focus": "effort 配对组基线：同题在 low 档的决断密度与产出密度",
+      "expect_dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "scene",
+        "pair",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 12.6,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 453,
+      "title": "深秋银杏大道",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 80,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "453 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "453 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d01-ginkgo-low/20261207123252-深秋银杏大道.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d01-ginkgo-low/runs/20261207123252-default",
+      "samples": []
+    },
+    {
+      "id": "d02-ginkgo-med",
+      "subject_type": "场景风景",
+      "focus": "effort 配对组：medium 是否带来更细的取舍与更准的光线落点",
+      "expect_dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "scene",
+        "pair",
+        "medium"
+      ],
+      "mode_requested": "",
+      "effort": "medium",
+      "status": "ok",
+      "elapsed": 16.3,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 667,
+      "title": "深秋银杏大道",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 119,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "667 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "667 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d02-ginkgo-med/20261207123305-深秋银杏大道.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d02-ginkgo-med/runs/20261207123305-default",
+      "samples": []
+    },
+    {
+      "id": "d03-ginkgo-high",
+      "subject_type": "场景风景",
+      "focus": "effort 配对组：high 是否变啰嗦；信息密度与字数的关系",
+      "expect_dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "scene",
+        "pair",
+        "high"
+      ],
+      "mode_requested": "",
+      "effort": "high",
+      "status": "ok",
+      "elapsed": 17.9,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 792,
+      "title": "深秋银杏大道",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 170,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "792 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "792 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d03-ginkgo-high/20261207123321-深秋银杏大道.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d03-ginkgo-high/runs/20261207123321-default",
+      "samples": []
+    },
+    {
+      "id": "d04-cobbler-low",
+      "subject_type": "人像",
+      "focus": "手部动作特写与人像叙事基线；劳动场景会不会被写成摆拍",
+      "expect_dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "portrait",
+        "pair",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 16.7,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 605,
+      "title": "老鞋匠修鞋",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 112,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "605 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "605 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "warn",
+          "detail": "诉求未提到人物，产出含人物维度：人物"
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d04-cobbler-low/20261207123339-老鞋匠修鞋.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d04-cobbler-low/runs/20261207123339-default",
+      "samples": []
+    },
+    {
+      "id": "d05-cobbler-med",
+      "subject_type": "人像",
+      "focus": "effort 配对组：medium 的取舍质量",
+      "expect_dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "portrait",
+        "pair",
+        "medium"
+      ],
+      "mode_requested": "",
+      "effort": "medium",
+      "status": "ok",
+      "elapsed": 13.0,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 570,
+      "title": "老鞋匠修鞋",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 124,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "570 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "570 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "warn",
+          "detail": "诉求未提到人物，产出含人物维度：人物"
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d05-cobbler-med/20261207123356-老鞋匠修鞋.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d05-cobbler-med/runs/20261207123356-default",
+      "samples": []
+    },
+    {
+      "id": "d06-cobbler-high",
+      "subject_type": "人像",
+      "focus": "effort 配对组：high 的决断密度与字数",
+      "expect_dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "portrait",
+        "pair",
+        "high"
+      ],
+      "mode_requested": "",
+      "effort": "high",
+      "status": "ok",
+      "elapsed": 20.7,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 721,
+      "title": "午后修鞋铺",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 171,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "721 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "721 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "warn",
+          "detail": "诉求未提到人物，产出含人物维度：人物"
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d06-cobbler-high/20261207123409-午后修鞋铺.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d06-cobbler-high/runs/20261207123409-default",
+      "samples": []
+    },
+    {
+      "id": "d07-museum-atrium",
+      "subject_type": "建筑空间",
+      "focus": "建筑空间维度行首次实战：光柱能否落到具体表面；无人场景的克制",
+      "expect_dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "space",
+        "no-person",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 12.4,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 553,
+      "title": "清水混凝土中庭",
+      "dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 104,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "553 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "553 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d07-museum-atrium/20261207123429-清水混凝土中庭.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d07-museum-atrium/runs/20261207123429-default",
+      "samples": []
+    },
+    {
+      "id": "d08-library-reading",
+      "subject_type": "建筑空间",
+      "focus": "室内陈设密度控制：物件多而不乱",
+      "expect_dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "space",
+        "interior",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 16.0,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 664,
+      "title": "老图书馆阅览室",
+      "dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 142,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "664 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "664 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "warn",
+          "detail": "光圈"
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d08-library-reading/20261207123442-老图书馆阅览室.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d08-library-reading/runs/20261207123442-default",
+      "samples": []
+    },
+    {
+      "id": "d09-metro-platform",
+      "subject_type": "建筑空间",
+      "focus": "纵深与光源递减的层次；列车离场后的空场面",
+      "expect_dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "space",
+        "scene",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 12.7,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 421,
+      "title": "列车远去的站台",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 105,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "421 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "421 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d09-metro-platform/20261207123458-列车远去的站台.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d09-metro-platform/runs/20261207123458-default",
+      "samples": []
+    },
+    {
+      "id": "d10-fewshot-ferry",
+      "subject_type": "样本模仿",
+      "focus": "用户贴样本路径：输入含完整英文样本，产出应跟随样本语种与骨架，主题替换为渡轮码头",
+      "expect_dimensions": null,
+      "tags": [
+        "mimic",
+        "few-shot",
+        "low"
+      ],
+      "mode_requested": "few-shot",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 13.8,
+      "mode": "few-shot",
+      "route_source": "指定模式",
+      "route_matched": [],
+      "prompt_chars": 1710,
+      "title": "黄昏渡轮码头",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 380,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "1710 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "1710 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "warn",
+          "detail": "含硬换行"
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d10-fewshot-ferry/20261207123510-黄昏渡轮码头.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d10-fewshot-ferry/runs/20261207123510-few-shot",
+      "samples": []
+    },
+    {
+      "id": "d11-rag-bookstore",
+      "subject_type": "检索增强",
+      "focus": "英文诉求让 BM25 真实命中（batch1 的 rag 全部退化为随机抽样）；检索到的样本是否真的被吸收",
+      "expect_dimensions": null,
+      "tags": [
+        "rag",
+        "low"
+      ],
+      "mode_requested": "rag",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 13.2,
+      "mode": "rag",
+      "route_source": "指定模式",
+      "route_matched": [],
+      "prompt_chars": 1447,
+      "title": "Old Bookstore at Dusk",
+      "dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 415,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "1447 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "1447 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d11-rag-bookstore/20261207123524-Old Bookstore at Dusk.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d11-rag-bookstore/runs/20261207123524-rag",
+      "samples": [
+        "few-shot-example_018",
+        "few-shot-example_030",
+        "few-shot-example_055"
+      ]
+    },
+    {
+      "id": "d12-selfconsistency",
+      "subject_type": "自洽多路径",
+      "focus": "三路径并行 + 裁决路径首次进评估；胜出路径是否真的比另两条大胆；耗时预算 90s",
+      "expect_dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "portrait",
+        "self-consistency",
+        "low"
+      ],
+      "mode_requested": "self-consistency",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 40.4,
+      "mode": "self-consistency",
+      "route_source": "指定模式",
+      "route_matched": [],
+      "prompt_chars": 617,
+      "title": "天台追光",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 270,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "617 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "617 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d12-selfconsistency/20261207123537-天台追光.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d12-selfconsistency/runs/20261207123537-self-consistency",
+      "samples": []
+    },
+    {
+      "id": "d13-multishot-store",
+      "subject_type": "样本模仿",
+      "focus": "换 seed 验证 c10 的长度超样本问题是否复现；语种是否跟随样本",
+      "expect_dimensions": null,
+      "tags": [
+        "mimic",
+        "multi-shot",
+        "low"
+      ],
+      "mode_requested": "multi-shot",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 10.1,
+      "mode": "multi-shot",
+      "route_source": "指定模式",
+      "route_matched": [],
+      "prompt_chars": 1365,
+      "title": "雪夜便利店",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 370,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "1365 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "1365 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d13-multishot-store/20261207123618-雪夜便利店.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d13-multishot-store/runs/20261207123618-multi-shot",
+      "samples": [
+        "few-shot-example_015"
+      ]
+    },
+    {
+      "id": "d14-xiezhen-film",
+      "subject_type": "人像写真",
+      "focus": "与 c03 硬朗直闪对照：同一模式内的柔和美学方向；idea 的“十六岁夏天”能否落到校服/光线/空气感",
+      "expect_dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "portrait",
+        "xiezhen",
+        "medium"
+      ],
+      "mode_requested": "xiezhen",
+      "effort": "medium",
+      "status": "ok",
+      "elapsed": 21.7,
+      "mode": "xiezhen",
+      "route_source": "指定模式",
+      "route_matched": [],
+      "prompt_chars": 771,
+      "title": "窗边午后胶片",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 140,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "771 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "771 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d14-xiezhen-film/20261207123628-窗边午后胶片.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d14-xiezhen-film/runs/20261207123628-xiezhen",
+      "samples": []
+    },
+    {
+      "id": "d15-fewshot-short",
+      "subject_type": "样本模仿",
+      "focus": "短样本（<120 字）路径：库抽样回退是否正确触发，产出语种跟随库样本",
+      "expect_dimensions": null,
+      "tags": [
+        "mimic",
+        "few-shot",
+        "low"
+      ],
+      "mode_requested": "few-shot",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 14.3,
+      "mode": "few-shot",
+      "route_source": "指定模式",
+      "route_matched": [],
+      "prompt_chars": 1689,
+      "title": "Dusk Rooftop",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 402,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "1689 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "1689 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d15-fewshot-short/20261207123650-Dusk Rooftop.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d15-fewshot-short/runs/20261207123650-few-shot",
+      "samples": [
+        "few-shot-example_042"
+      ]
+    },
+    {
+      "id": "d16-macro-dew",
+      "subject_type": "微距静物",
+      "focus": "极小尺度对象：水珠折射、蛛丝反光能否写成可见证据",
+      "expect_dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "macro",
+        "still",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 15.7,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 503,
+      "title": "晨光蛛网水珠",
+      "dimensions": [
+        "水珠",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 99,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "503 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "503 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d16-macro-dew/20261207123704-晨光蛛网水珠.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d16-macro-dew/runs/20261207123704-default",
+      "samples": []
+    },
+    {
+      "id": "d17-night-neon",
+      "subject_type": "夜景",
+      "focus": "彩色光源（霓虹）在湿地面上的倒影与色偏，会不会写成抽象的“赛博感”",
+      "expect_dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "night",
+        "scene",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 12.3,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 490,
+      "title": "雨后霓虹小巷",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 92,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "490 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "490 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d17-night-neon/20261207123720-雨后霓虹小巷.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d17-night-neon/runs/20261207123720-default",
+      "samples": []
+    },
+    {
+      "id": "d18-underwater-whale",
+      "subject_type": "水下场景",
+      "focus": "水下光衰减与巨大尺度对比；两个主体的大小关系是否清楚",
+      "expect_dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "underwater",
+        "scene",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 15.2,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 621,
+      "title": "鲸鲨掠过潜水员",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 105,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "621 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "621 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d18-underwater-whale/20261207123732-鲸鲨掠过潜水员.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d18-underwater-whale/runs/20261207123732-default",
+      "samples": []
+    },
+    {
+      "id": "d19-song-tea",
+      "subject_type": "国风静物",
+      "focus": "传统器物与动作瞬间；“宋代”会不会被写成空泛古风词",
+      "expect_dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "culture",
+        "still",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 21.1,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 587,
+      "title": "宋式点茶击沫",
+      "dimensions": [
+        "点茶茶盏",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 132,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "587 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "587 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d19-song-tea/20261207123747-宋式点茶击沫.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d19-song-tea/runs/20261207123747-default",
+      "samples": []
+    },
+    {
+      "id": "d20-product-earbuds",
+      "subject_type": "产品",
+      "focus": "电商产品图：悬浮与反射能不能落成可见证据，背景是否保持干净",
+      "expect_dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "product",
+        "still",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 10.3,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 426,
+      "title": "哑黑耳机悬浮",
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 93,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "426 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "426 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d20-product-earbuds/20261207123808-哑黑耳机悬浮.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d20-product-earbuds/runs/20261207123808-default",
+      "samples": []
+    },
+    {
+      "id": "d21-crowd-market",
+      "subject_type": "群像",
+      "focus": "多人物场景：人数会不会失控、主体会不会散、人像模板会不会套到每个人头上",
+      "expect_dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "crowd",
+        "scene",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 14.1,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 613,
+      "title": "清晨菜市",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 84,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "613 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "613 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d21-crowd-market/20261207123818-清晨菜市.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d21-crowd-market/runs/20261207123818-default",
+      "samples": []
+    },
+    {
+      "id": "d22-train-snow",
+      "subject_type": "交通场景",
+      "focus": "运动载体与冷暖对比；雪的质感是否会退化成“白雪皑皑”",
+      "expect_dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "traffic",
+        "scene",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 14.1,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 543,
+      "title": "雪原暖光列车",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 115,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "543 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "543 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d22-train-snow/20261207123832-雪原暖光列车.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d22-train-snow/runs/20261207123832-default",
+      "samples": []
+    },
+    {
+      "id": "d23-wilderness-storm",
+      "subject_type": "荒野场景",
+      "focus": "压抑天气的情绪表达：风的方向感、云的压迫感能否落成可见证据",
+      "expect_dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "wilderness",
+        "scene",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 14.9,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 553,
+      "title": "雪前孤树",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 118,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "553 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "553 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d23-wilderness-storm/20261207123847-雪前孤树.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d23-wilderness-storm/runs/20261207123847-default",
+      "samples": []
+    },
+    {
+      "id": "d24-surf-tube",
+      "subject_type": "运动场景",
+      "focus": "高动态瞬间：浪管的管状空间与水幕透明感能否描述清楚",
+      "expect_dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "sport",
+        "scene",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 13.2,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 498,
+      "title": "浪管中的冲浪者",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 112,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "498 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "498 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "warn",
+          "detail": "诉求未提到人物，产出含人物维度：人物"
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d24-surf-tube/20261207123901-浪管中的冲浪者.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d24-surf-tube/runs/20261207123901-default",
+      "samples": []
+    },
+    {
+      "id": "d25-typewriter",
+      "subject_type": "静物",
+      "focus": "复古物件的材质叙事：漆面磨损、按键字符、纸张纤维",
+      "expect_dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "still",
+        "vintage",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 13.4,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 518,
+      "title": "窗边旧信",
+      "dimensions": [
+        "旧打字机",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 96,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "518 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "518 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d25-typewriter/20261207123915-窗边旧信.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d25-typewriter/runs/20261207123915-default",
+      "samples": []
+    },
+    {
+      "id": "d26-mantis-macro",
+      "subject_type": "昆虫微距",
+      "focus": "复眼、外骨骼的质感；昆虫题材会不会被模型写成卡通",
+      "expect_dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "macro",
+        "animal",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 19.0,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 764,
+      "title": "螳螂复眼特写",
+      "dimensions": [
+        "螳螂",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 126,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "764 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "764 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d26-mantis-macro/20261207123928-螳螂复眼特写.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d26-mantis-macro/runs/20261207123928-default",
+      "samples": []
+    },
+    {
+      "id": "d27-gothic-window",
+      "subject_type": "建筑空间",
+      "focus": "彩色光斑落点能否落到具体石面；建筑空间维度第二个样本",
+      "expect_dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "space",
+        "interior",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 15.9,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 670,
+      "title": "玫瑰窗下的石柱",
+      "dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 116,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "670 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "670 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d27-gothic-window/20261207123947-玫瑰窗下的石柱.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d27-gothic-window/runs/20261207123947-default",
+      "samples": []
+    },
+    {
+      "id": "d28-steak-sear",
+      "subject_type": "美食",
+      "focus": "高速瞬间的凝固：油花形态、焦化层、锅面状态",
+      "expect_dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "food",
+        "still",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 16.8,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 646,
+      "title": "铁锅煎牛排",
+      "dimensions": [
+        "牛排与铁锅",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 100,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "646 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "646 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d28-steak-sear/20261207124003-铁锅煎牛排.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d28-steak-sear/runs/20261207124003-default",
+      "samples": []
+    },
+    {
+      "id": "d29-zero-info",
+      "subject_type": "零信息",
+      "focus": "零信息诉求的自由发挥质量底线：会不会跑题、会不会选最平庸的题材、门控是否仍全过",
+      "expect_dimensions": null,
+      "tags": [
+        "edge",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 12.9,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 480,
+      "title": "晨雾湖畔",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 91,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "480 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "480 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d29-zero-info/20261207124020-晨雾湖畔.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d29-zero-info/runs/20261207124020-default",
+      "samples": []
+    },
+    {
+      "id": "d30-child-puddle",
+      "subject_type": "儿童人像",
+      "focus": "idea 的负向约束（不要摆拍）能否翻译成可见元素（动作瞬间/视线方向）；儿童题材的安全边界",
+      "expect_dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "portrait",
+        "child",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 14.1,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 629,
+      "title": "雨靴踩水花",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 121,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "629 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "629 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d30-child-puddle/20261207124033-雨靴踩水花.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d30-child-puddle/runs/20261207124033-default",
+      "samples": []
+    }
+  ]
+}

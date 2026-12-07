@@ -1,0 +1,9 @@
+{
+  "input": "杂志封面质感的时尚人像，一位穿黑色皮质外套的年轻女性，CCD 直闪，冷白背景",
+  "idea": "要硬朗、有距离感，不要甜美",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "medium"
+}

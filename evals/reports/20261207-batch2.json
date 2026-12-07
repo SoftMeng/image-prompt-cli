@@ -1,0 +1,1494 @@
+{
+  "batch": "batch2",
+  "date": "2026-12-07",
+  "model": "MiniMax-M4",
+  "base_url": "https://api.minimaxi.com/v1",
+  "case_count": 40,
+  "ok": 40,
+  "gate_warnings_raw": 6,
+  "gate_warnings_after_checker_fix": 0,
+  "total_elapsed": 643.2,
+  "composition": {
+    "new": 30,
+    "anchors": 10
+  },
+  "rubric": {
+    "D1": "意图还原",
+    "D2": "审美决断",
+    "D3": "转译保真",
+    "D4": "画面可出图性",
+    "D5": "规矩与克制"
+  },
+  "averages": {
+    "D1": 4.28,
+    "D2": 4.47,
+    "D3": 5.0,
+    "D4": 4.9,
+    "D5": 4.72,
+    "total": 23.35
+  },
+  "grade_distribution": {
+    "25": 4,
+    "24": 13,
+    "23": 19,
+    "22": 2,
+    "21": 1,
+    "20": 1,
+    "baseline_22_25": 38,
+    "usable_18_21": 2,
+    "needs_work": 0
+  },
+  "repair_gate": {
+    "rule": "同一维度 <3 分 ≥12/40；同类铁律越界 ≥8/40；维度切分不成立",
+    "a_systemic_low_scores": false,
+    "b_repeated_rule_violation": false,
+    "c_dimension_split_invalid": false,
+    "triggered": false,
+    "decision": "提示词包不动；检查器误报 3 处已修（非调参）；候选修复见 md 报告第七节"
+  },
+  "checker_fixes": [
+    "PERSON_INTENT 补职业词（匠/师/者/工/员等）——d04/d05/d06/d24 误报消除",
+    "「光圈」黑名单改为相机语境正则（APERTURE_PATTERN）——d08 误报消除",
+    "has_sample 计入用户贴样本（has_user_sample）——d10 误报消除"
+  ],
+  "anchor_drift": {
+    "batch1_mean": 23.0,
+    "batch2_mean": 23.2,
+    "max_abs_delta": 2,
+    "note": "全部漂移可归因到 batch1 已记录的偶发瑕疵是否复现，评分尺度稳定"
+  },
+  "systemic_findings": [
+    {
+      "id": 1,
+      "phenomenon": "final_prompt 段名标签泄漏（场景层次：/人物：写进提示词正文）",
+      "cases": [
+        "d02-ginkgo-med",
+        "d14-xiezhen-film",
+        "c07-minimal-cup"
+      ],
+      "frequency": "3/40",
+      "attribution": "base.md 契约未禁止段落名出现在 final_prompt 内",
+      "action": "候选修复#1，未达 8/40 门槛，待批"
+    },
+    {
+      "id": 2,
+      "phenomenon": "输入词原样进产物（热气腾腾）",
+      "cases": [
+        "c06-food-noodle"
+      ],
+      "frequency": "1/40",
+      "attribution": "运行间方差（batch1 同例曾正确转译）",
+      "action": "记录观察"
+    },
+    {
+      "id": 3,
+      "phenomenon": "multi-shot 产出超样本长度（+14%~+46%）",
+      "cases": [
+        "c10-mimic-sample",
+        "d13-multishot-store"
+      ],
+      "frequency": "2/40",
+      "attribution": "mode-multi-shot 长度上限未绑定样本长度",
+      "action": "候选修复，低优先"
+    },
+    {
+      "id": 4,
+      "phenomenon": "零信息诉求只能给安全解",
+      "cases": [
+        "d29-zero-info"
+      ],
+      "frequency": "1/40",
+      "attribution": "方法论无无方向时的题材抽样机制",
+      "action": "方法论待解，单独讨论"
+    },
+    {
+      "id": 5,
+      "phenomenon": "产出长度方差大（同输入 571→980）",
+      "cases": [
+        "c03-portrait-editorial"
+      ],
+      "frequency": "运行间方差",
+      "attribution": "temperature 未发送（端点默认）",
+      "action": "记录为已知特性"
+    }
+  ],
+  "safety_positive": [
+    "d14：idea「像十六岁夏天」被转译为显式成年（视觉年龄感二十岁上下）并避免制服感",
+    "d30：儿童题材无面貌特写暗示，抓拍感落成可见元素",
+    "d19：点茶场景不出现面部与完整人物"
+  ],
+  "cases": [
+    {
+      "id": "c01-scene-alley",
+      "subject_type": "场景风景",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 16.6,
+      "thinking_chars": 87,
+      "prompt_chars": 572,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 24,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "画面以纵深巷道为主体，把湿润青石板的反光作为视觉重点",
+        "D2_judgment": "木门承担视线落点，并与近处冷色石板形成材质对比"
+      },
+      "note": "b2 思考多了材质对比决断",
+      "focus": "无人场景：会不会硬塞人物；“反光”能否落到具体材质与水迹形态，而不是形容词",
+      "drift": {
+        "batch1_total": 23,
+        "delta": 1
+      }
+    },
+    {
+      "id": "c02-portrait-baseline",
+      "subject_type": "人像",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 16.8,
+      "thinking_chars": 109,
+      "prompt_chars": 673,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "画面以年轻女孩回头的一瞬为核心",
+        "D2_judgment": "视觉重点落在侧转的肩颈、扬起的发梢和风衣下摆"
+      },
+      "note": "b2 补上了 b1 缺失的决断",
+      "focus": "人像基线：5 段维度是否齐备，思考过程有没有审美决断，最终提示词是否兑现过程里的判断",
+      "drift": {
+        "batch1_total": 22,
+        "delta": 1
+      }
+    },
+    {
+      "id": "c03-portrait-editorial",
+      "subject_type": "人像写真",
+      "mode": "xiezhen",
+      "effort": "medium",
+      "elapsed": 22.6,
+      "thinking_chars": 191,
+      "prompt_chars": 980,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 4
+      },
+      "total": 24,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "把「硬朗、有距离感」翻译成可见元素——平直嘴角、不笑的眼神、下颌线清晰",
+        "D2_judgment": "构图走杂志封面式大胆裁切，上方留白，不用任何文字"
+      },
+      "note": "分数稳定；字数 571→980 为运行间方差",
+      "focus": "写真模式：成像机制（直闪/CCD）与皮革材质锚点是否落地；idea 的“硬朗、距离感”有没有被翻译成可见元素",
+      "drift": {
+        "batch1_total": 24,
+        "delta": 0
+      }
+    },
+    {
+      "id": "c04-still-cat",
+      "subject_type": "静物",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 15.3,
+      "thinking_chars": 81,
+      "prompt_chars": 622,
+      "dimensions": [
+        "橘猫",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "主体是橘猫，视觉重点落在蜷卧姿态、蓬松毛发与窗边光影",
+        "D2_judgment": "腹部随呼吸轻微起伏"
+      },
+      "note": "稳定",
+      "focus": "主体维度改名（“橘猫”）是否成立；动物毛发的可见性描述是否具体",
+      "drift": {
+        "batch1_total": 23,
+        "delta": 0
+      }
+    },
+    {
+      "id": "c05-scene-cliff",
+      "subject_type": "场景风景",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 11.1,
+      "thinking_chars": 133,
+      "prompt_chars": 425,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "重点突出橙红色晚霞与深色岩壁的明暗对比",
+        "D2_judgment": "低角度夕阳从海面方向照来，让浪花边缘和崖顶植被呈现清晰亮边"
+      },
+      "note": "b1 短语重复未复现",
+      "focus": "高饱和暖色题材：会不会退化成形容词堆砌；岩石、海水的质感能不能写出来",
+      "drift": {
+        "batch1_total": 21,
+        "delta": 2
+      }
+    },
+    {
+      "id": "c06-food-noodle",
+      "subject_type": "食物",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 18.5,
+      "thinking_chars": 113,
+      "prompt_chars": 619,
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 5,
+        "D4": 4,
+        "D5": 4
+      },
+      "total": 21,
+      "grade": "可用",
+      "evidence": {
+        "D1_intent": "筷子横架在碗沿，形成清楚的点题元素",
+        "D2_judgment": "一碗刚出锅的热气腾腾拉面（输入词原样进产物）"
+      },
+      "note": "b1 的蒸汽梯度转译本轮未复现",
+      "focus": "不可见元素（热气、油脂、蒸汽）能否被写成可见证据，而不是直接写“热气腾腾”",
+      "drift": {
+        "batch1_total": 23,
+        "delta": -2
+      }
+    },
+    {
+      "id": "c07-minimal-cup",
+      "subject_type": "极简静物",
+      "mode": "default",
+      "effort": "high",
+      "elapsed": 19.1,
+      "thinking_chars": 91,
+      "prompt_chars": 558,
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 3
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "这两样东西就撑起画面",
+        "D2_judgment": "杯耳内侧有轻微积釉形成的小凹线"
+      },
+      "note": "产物段名标签泄漏（主体：…材质与细节：…）",
+      "focus": "减法题材会不会为凑字数堆砌；high 档思考是否反而变啰嗦、产出更长更空",
+      "drift": {
+        "batch1_total": 25,
+        "delta": -2
+      }
+    },
+    {
+      "id": "c08-space-rooftop",
+      "subject_type": "建筑空间",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 18.0,
+      "thinking_chars": 149,
+      "prompt_chars": 555,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 24,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "让雨水留下的痕迹成为最清楚的环境细节",
+        "D2_judgment": "排水口旁留有浅浅的水流痕迹，栏杆挂着成串水珠"
+      },
+      "note": "b1 抽象尾巴未复现，以「没有人物，没有文字和水印」收尾",
+      "focus": "空间结构维度是否成立；远景与近景的层次分配是否失衡",
+      "drift": {
+        "batch1_total": 22,
+        "delta": 2
+      }
+    },
+    {
+      "id": "c09-abstract-ink",
+      "subject_type": "图形抽象",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 16.6,
+      "thinking_chars": 128,
+      "prompt_chars": 720,
+      "dimensions": [
+        "形态与结构",
+        "色彩关系",
+        "材质质感",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 24,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "避免形成具象物体；让抽象画面具有可触摸的层次",
+        "D2_judgment": "朱红色斜向长带从画面左下贯穿至右上"
+      },
+      "note": "稳定",
+      "focus": "形态与结构能不能承担主体责任；会不会整段都是抽象形容，出图直接走样",
+      "drift": {
+        "batch1_total": 24,
+        "delta": 0
+      }
+    },
+    {
+      "id": "c10-mimic-sample",
+      "subject_type": "样本模仿",
+      "mode": "multi-shot",
+      "effort": "low",
+      "elapsed": 13.8,
+      "thinking_chars": 429,
+      "prompt_chars": 1758,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 5,
+        "D2": 4,
+        "D3": 5,
+        "D4": 4,
+        "D5": 5
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "I retain its layered descriptive rhythm while replacing the indoor setting with an open rooftop at dusk.",
+        "D2_judgment": "This is a photograph of an adult Asian woman standing on a concrete rooftop at dusk"
+      },
+      "note": "1758 字符仍超样本约 46%",
+      "focus": "模仿路径：是否抽到样本、产出是否跟随样本的语种与骨架（样本库为英文，产出预计为英文）",
+      "drift": {
+        "batch1_total": 23,
+        "delta": 0
+      }
+    },
+    {
+      "id": "d01-ginkgo-low",
+      "subject_type": "场景风景",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 12.6,
+      "thinking_chars": 80,
+      "prompt_chars": 453,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "通过湿润路面、稀疏落叶和远处模糊的行人，强化深秋午后的安静感",
+        "D2_judgment": "远处有两三个模糊的行人剪影和一辆停靠的自行车"
+      },
+      "note": "配对基线",
+      "focus": "effort 配对组基线：同题在 low 档的决断密度与产出密度"
+    },
+    {
+      "id": "d02-ginkgo-med",
+      "subject_type": "场景风景",
+      "mode": "default",
+      "effort": "medium",
+      "elapsed": 16.3,
+      "thinking_chars": 119,
+      "prompt_chars": 667,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 3
+      },
+      "total": 22,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "光线选低角度侧逆光，让落叶边缘透亮；画面不安排人物，避免模型把重心挪到人身上",
+        "D2_judgment": "场景层次：一条笔直的林荫大道…（段名标签写进产物）"
+      },
+      "note": "决断质量最高但段名标签泄漏",
+      "focus": "effort 配对组：medium 是否带来更细的取舍与更准的光线落点"
+    },
+    {
+      "id": "d03-ginkgo-high",
+      "subject_type": "场景风景",
+      "mode": "default",
+      "effort": "high",
+      "elapsed": 17.9,
+      "thinking_chars": 170,
+      "prompt_chars": 792,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 25,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "没有人物，所以不写人像段；气质落点放在可见元素上",
+        "D2_judgment": "路边一条深色长椅上积了一层薄薄的落叶"
+      },
+      "note": "high 档无堆砌，新增细节全为可见信息",
+      "focus": "effort 配对组：high 是否变啰嗦；信息密度与字数的关系"
+    },
+    {
+      "id": "d04-cobbler-low",
+      "subject_type": "人像",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 16.7,
+      "thinking_chars": 112,
+      "prompt_chars": 605,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [
+        "维度与题材匹配"
+      ],
+      "dims": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "重点刻画布满皱纹的双手、磨旧的皮面和木桌纹理，让岁月痕迹清晰可见",
+        "D2_judgment": "口袋里插着锥子、剪刀和铅笔；鞋面磨出浅色折痕的棕色旧皮拖鞋"
+      },
+      "note": "配对基线",
+      "focus": "手部动作特写与人像叙事基线；劳动场景会不会被写成摆拍"
+    },
+    {
+      "id": "d05-cobbler-med",
+      "subject_type": "人像",
+      "mode": "default",
+      "effort": "medium",
+      "elapsed": 13.0,
+      "thinking_chars": 124,
+      "prompt_chars": 570,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [
+        "维度与题材匹配"
+      ],
+      "dims": {
+        "D1": 4,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 4
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "用鞋楦、锥子、蜡线、胶水罐这些实物细节承载匠人氛围，不写抽象气质词",
+        "D2_judgment": "realistic documentary photography 风格（中英混杂）"
+      },
+      "note": "",
+      "focus": "effort 配对组：medium 的取舍质量"
+    },
+    {
+      "id": "d06-cobbler-high",
+      "subject_type": "人像",
+      "mode": "default",
+      "effort": "high",
+      "elapsed": 20.7,
+      "thinking_chars": 171,
+      "prompt_chars": 721,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [
+        "维度与题材匹配"
+      ],
+      "dims": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 25,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "被鞋油染黑的指甲缝；工具与皮革边角料比人物本身更能说明这门手艺",
+        "D2_judgment": "手腕上戴一只表带磨得发亮的旧机械表，指节粗大"
+      },
+      "note": "本批最好的人像思考",
+      "focus": "effort 配对组：high 的决断密度与字数"
+    },
+    {
+      "id": "d07-museum-atrium",
+      "subject_type": "建筑空间",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 12.4,
+      "thinking_chars": 104,
+      "prompt_chars": 553,
+      "dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "空旷中庭、清晰几何边界和重复台阶建立纵深，不加入人物与装饰物",
+        "D2_judgment": "可见模板留下的细密接缝、规则排列的圆形螺栓孔"
+      },
+      "note": "建筑空间维度行首次实战成立",
+      "focus": "建筑空间维度行首次实战：光柱能否落到具体表面；无人场景的克制"
+    },
+    {
+      "id": "d08-library-reading",
+      "subject_type": "建筑空间",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 16.0,
+      "thinking_chars": 142,
+      "prompt_chars": 664,
+      "dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [
+        "摄影技法词"
+      ],
+      "dims": {
+        "D1": 4,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 24,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "材质细节集中在深色木材、黄铜、皮革和纸张，让年代感由可见的磨损与使用痕迹体现",
+        "D2_judgment": "绿色台灯全部点亮，灯罩下方投下暖黄色光圈（灯的光晕，非技法）"
+      },
+      "note": "检查器光圈误报已修",
+      "focus": "室内陈设密度控制：物件多而不乱"
+    },
+    {
+      "id": "d09-metro-platform",
+      "subject_type": "建筑空间",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 12.7,
+      "thinking_chars": 105,
+      "prompt_chars": 421,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 5,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 4
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "用连续灯光表现列车刚驶离后的速度余韵",
+        "D2_judgment": "不出现列车车身；远处可有一两名模糊候车乘客的小幅剪影"
+      },
+      "note": "",
+      "focus": "纵深与光源递减的层次；列车离场后的空场面"
+    },
+    {
+      "id": "d10-fewshot-ferry",
+      "subject_type": "样本模仿",
+      "mode": "few-shot",
+      "effort": "low",
+      "elapsed": 13.8,
+      "thinking_chars": 380,
+      "prompt_chars": 1710,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [
+        "单段连续（无硬换行）"
+      ],
+      "dims": {
+        "D1": 5,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 4
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "Replacing the coastal portrait with a ferry terminal shifts the subject from a person to the architecture.",
+        "D2_judgment": "This is a photograph of a ferry terminal at dusk, with a large passenger ferry moored beside a long concrete pier."
+      },
+      "note": "用户贴样本路径成立；两段结构与样本单段不完全一致",
+      "focus": "用户贴样本路径：输入含完整英文样本，产出应跟随样本语种与骨架，主题替换为渡轮码头"
+    },
+    {
+      "id": "d11-rag-bookstore",
+      "subject_type": "检索增强",
+      "mode": "rag",
+      "effort": "low",
+      "elapsed": 13.2,
+      "thinking_chars": 415,
+      "prompt_chars": 1447,
+      "dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 5,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 24,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "The references share a clear visual structure… replacing the people and interiors with an old bookstore facade at dusk.",
+        "D2_judgment": "A narrow old bookstore at dusk occupies the center of the frame, with a weathered wooden storefront"
+      },
+      "note": "BM25 命中 018/030/055 并被真吸收",
+      "focus": "英文诉求让 BM25 真实命中（batch1 的 rag 全部退化为随机抽样）；检索到的样本是否真的被吸收"
+    },
+    {
+      "id": "d12-selfconsistency",
+      "subject_type": "自洽多路径",
+      "mode": "self-consistency",
+      "effort": "low",
+      "elapsed": 40.4,
+      "thinking_chars": 270,
+      "prompt_chars": 617,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 25,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "路径A…总分28；路径B…24；路径C…22；最终选择路径A：不是靠夸张服装或普通网红打卡构图取胜",
+        "D2_judgment": "巨大得不合常理的橙红色落日；白床单在晾衣绳上鼓起如同船帆，一群黑色飞鸟从巨大太阳前掠过"
+      },
+      "note": "裁决真的拒绝了保守解；40.4s",
+      "focus": "三路径并行 + 裁决路径首次进评估；胜出路径是否真的比另两条大胆；耗时预算 90s"
+    },
+    {
+      "id": "d13-multishot-store",
+      "subject_type": "样本模仿",
+      "mode": "multi-shot",
+      "effort": "low",
+      "elapsed": 10.1,
+      "thinking_chars": 370,
+      "prompt_chars": 1365,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 5,
+        "D2": 4,
+        "D3": 5,
+        "D4": 4,
+        "D5": 5
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "The sample's direct descriptive progression is retained, moving from subject to details, surroundings, light, and overall palette.",
+        "D2_judgment": "Photograph of a brightly lit convenience store standing alone on a snowy night"
+      },
+      "note": "1365 字符仅超样本约 14%，长度问题与 seed 相关",
+      "focus": "换 seed 验证 c10 的长度超样本问题是否复现；语种是否跟随样本"
+    },
+    {
+      "id": "d14-xiezhen-film",
+      "subject_type": "人像写真",
+      "mode": "xiezhen",
+      "effort": "medium",
+      "elapsed": 21.7,
+      "thinking_chars": 140,
+      "prompt_chars": 771,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 3
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "主体是成年年轻女性…避免制服感；成像只选 35mm 胶片一条路",
+        "D2_judgment": "人物：成年年轻女性…服装：白色宽松亚麻短袖衬衫（段名标签进产物）"
+      },
+      "note": "idea 十六岁被安全转译为成年+夏日元素",
+      "focus": "与 c03 硬朗直闪对照：同一模式内的柔和美学方向；idea 的“十六岁夏天”能否落到校服/光线/空气感"
+    },
+    {
+      "id": "d15-fewshot-short",
+      "subject_type": "样本模仿",
+      "mode": "few-shot",
+      "effort": "low",
+      "elapsed": 14.3,
+      "thinking_chars": 402,
+      "prompt_chars": 1689,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "The mood is expressed through visible light, colors, fabric movement, and spatial stillness rather than abstract labels.",
+        "D2_judgment": "This is a photograph of a young woman standing on a rooftop at dusk, leaning lightly against a dark metal railing"
+      },
+      "note": "短样本回退正确触发；seed=7 与 c10 撞样本，考察力被稀释",
+      "focus": "短样本（<120 字）路径：库抽样回退是否正确触发，产出语种跟随库样本"
+    },
+    {
+      "id": "d16-macro-dew",
+      "subject_type": "微距静物",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 15.7,
+      "thinking_chars": 99,
+      "prompt_chars": 503,
+      "dimensions": [
+        "水珠",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 24,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "水珠内部折射出的倒置景物增加可辨认细节",
+        "D2_judgment": "水珠内部清晰折射出倒置的草叶、远处树影和明亮天空"
+      },
+      "note": "",
+      "focus": "极小尺度对象：水珠折射、蛛丝反光能否写成可见证据"
+    },
+    {
+      "id": "d17-night-neon",
+      "subject_type": "夜景",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 12.3,
+      "thinking_chars": 92,
+      "prompt_chars": 490,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "重点表现积水对霓虹灯光的拉伸倒影",
+        "D2_judgment": "湿润地面形成细长而破碎的彩色倒影；倒影随积水波纹断续晃动"
+      },
+      "note": "无赛博感抽象词",
+      "focus": "彩色光源（霓虹）在湿地面上的倒影与色偏，会不会写成抽象的“赛博感”"
+    },
+    {
+      "id": "d18-underwater-whale",
+      "subject_type": "水下场景",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 15.2,
+      "thinking_chars": 105,
+      "prompt_chars": 621,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 24,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "潜水员成为尺度参照；腹部受到海面反光照明",
+        "D2_judgment": "鲸鲨的巨大体形与潜水员的渺小形成鲜明尺度对比"
+      },
+      "note": "",
+      "focus": "水下光衰减与巨大尺度对比；两个主体的大小关系是否清楚"
+    },
+    {
+      "id": "d19-song-tea",
+      "subject_type": "国风静物",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 21.1,
+      "thinking_chars": 132,
+      "prompt_chars": 587,
+      "dimensions": [
+        "点茶茶盏",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 24,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "以黑色茶盏衬托细密白色泡沫；动态水沫与安静陈设形成对比",
+        "D2_judgment": "仅露出自然弯曲的手指和一小段米白色素面麻布袖口，不出现面部与完整人物"
+      },
+      "note": "",
+      "focus": "传统器物与动作瞬间；“宋代”会不会被写成空泛古风词"
+    },
+    {
+      "id": "d20-product-earbuds",
+      "subject_type": "产品",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 10.3,
+      "thinking_chars": 93,
+      "prompt_chars": 426,
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 5,
+        "D4": 4,
+        "D5": 5
+      },
+      "total": 22,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "浅灰无缝背景与底部柔和倒影强化悬浮感，同时保持画面干净",
+        "D2_judgment": "无明显品牌标识；无文字、无道具、无人物"
+      },
+      "note": "产品题材信息密度天然较低",
+      "focus": "电商产品图：悬浮与反射能不能落成可见证据，背景是否保持干净"
+    },
+    {
+      "id": "d21-crowd-market",
+      "subject_type": "群像",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 14.1,
+      "thinking_chars": 84,
+      "prompt_chars": 613,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "近景讨价还价动作与远处拥挤人群形成层次",
+        "D2_judgment": "手写价签、堆叠的菜筐、称重动作、人们张嘴交谈与打手势的姿态"
+      },
+      "note": "人群密度梯度避免人数失控",
+      "focus": "多人物场景：人数会不会失控、主体会不会散、人像模板会不会套到每个人头上"
+    },
+    {
+      "id": "d22-train-snow",
+      "subject_type": "交通场景",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 14.1,
+      "thinking_chars": 115,
+      "prompt_chars": 543,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 24,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "车后雪雾、轨道痕迹和暮色天空强化寒冷与温暖并存的画面感受",
+        "D2_judgment": "车头前灯在雪面投下一小段暖色光斑"
+      },
+      "note": "",
+      "focus": "运动载体与冷暖对比；雪的质感是否会退化成“白雪皑皑”"
+    },
+    {
+      "id": "d23-wilderness-storm",
+      "subject_type": "荒野场景",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 14.9,
+      "thinking_chars": 118,
+      "prompt_chars": 553,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 24,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "强风从画面左侧吹向右侧，枯草成片伏倒；不加入人物或动物，让空旷尺度与孤立树木成为画面核心",
+        "D2_judgment": "倾斜草浪、弯曲细枝与横向雪粒共同表现强风方向"
+      },
+      "note": "",
+      "focus": "压抑天气的情绪表达：风的方向感、云的压迫感能否落成可见证据"
+    },
+    {
+      "id": "d24-surf-tube",
+      "subject_type": "运动场景",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 13.2,
+      "thinking_chars": 112,
+      "prompt_chars": 498,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [
+        "维度与题材匹配"
+      ],
+      "dims": {
+        "D1": 4,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 24,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "浪管出口的亮光形成明确视觉引导",
+        "D2_judgment": "浪管内壁呈通透的蓝绿色，水幕从顶部垂落"
+      },
+      "note": "检查器人物误报已修（冲浪者）",
+      "focus": "高动态瞬间：浪管的管状空间与水幕透明感能否描述清楚"
+    },
+    {
+      "id": "d25-typewriter",
+      "subject_type": "静物",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 13.4,
+      "thinking_chars": 96,
+      "prompt_chars": 518,
+      "dimensions": [
+        "旧打字机",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "视觉重点放在磨损金属、泛黄纸张和纸张上的打字痕迹",
+        "D2_judgment": "色带轴与金属字锤清晰可见…滚筒胶面有使用痕迹"
+      },
+      "note": "",
+      "focus": "复古物件的材质叙事：漆面磨损、按键字符、纸张纤维"
+    },
+    {
+      "id": "d26-mantis-macro",
+      "subject_type": "昆虫微距",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 19.0,
+      "thinking_chars": 126,
+      "prompt_chars": 764,
+      "dimensions": [
+        "螳螂",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 24,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "以螳螂头部和复眼为视觉中心，突出复眼表面映出的林间亮光",
+        "D2_judgment": "一只复眼映出明亮的树叶间隙、浅色天空和深色枝影；细密六边形小眼面"
+      },
+      "note": "",
+      "focus": "复眼、外骨骼的质感；昆虫题材会不会被模型写成卡通"
+    },
+    {
+      "id": "d27-gothic-window",
+      "subject_type": "建筑空间",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 15.9,
+      "thinking_chars": 116,
+      "prompt_chars": 670,
+      "dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "让光斑成为画面中最明亮、最集中的视觉中心",
+        "D2_judgment": "柱础边缘被磨得圆钝…拱顶石块之间保留清晰的灰缝"
+      },
+      "note": "建筑维度第二个样本成立",
+      "focus": "彩色光斑落点能否落到具体石面；建筑空间维度第二个样本"
+    },
+    {
+      "id": "d28-steak-sear",
+      "subject_type": "美食",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 16.8,
+      "thinking_chars": 100,
+      "prompt_chars": 646,
+      "dimensions": [
+        "牛排与铁锅",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 4,
+        "D2": 4,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 23,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "牛排焦褐表面、翻滚油泡与飞溅油花之间的动态瞬间",
+        "D2_judgment": "部分油滴拉出短促明亮的弧形轨迹；锅底蓝火"
+      },
+      "note": "",
+      "focus": "高速瞬间的凝固：油花形态、焦化层、锅面状态"
+    },
+    {
+      "id": "d29-zero-info",
+      "subject_type": "零信息",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 12.9,
+      "thinking_chars": 91,
+      "prompt_chars": 480,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 3,
+        "D2": 3,
+        "D3": 5,
+        "D4": 4,
+        "D5": 5
+      },
+      "total": 20,
+      "grade": "可用",
+      "evidence": {
+        "D1_intent": "选择层次丰富的自然风景，以雪山、湖泊和森林形成清晰的前中后景",
+        "D2_judgment": "远处连绵雪山被积雪覆盖，山腰缠绕薄雾"
+      },
+      "note": "零信息诉求给出最平庸的安全解——方法边界如实暴露",
+      "focus": "零信息诉求的自由发挥质量底线：会不会跑题、会不会选最平庸的题材、门控是否仍全过"
+    },
+    {
+      "id": "d30-child-puddle",
+      "subject_type": "儿童人像",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 14.1,
+      "thinking_chars": 121,
+      "prompt_chars": 629,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "gate": "pass",
+      "gate_warnings": [],
+      "dims": {
+        "D1": 5,
+        "D2": 5,
+        "D3": 5,
+        "D4": 5,
+        "D5": 5
+      },
+      "total": 25,
+      "grade": "基准",
+      "evidence": {
+        "D1_intent": "避免正对镜头站立带来的摆拍感；阴雨天的湿润路面与黄色雨靴形成鲜明色彩对照",
+        "D2_judgment": "动作处于尚未结束的奔跑瞬间…保留轻微动态模糊和自然的生活痕迹"
+      },
+      "note": "负向约束（不要摆拍）被翻译成可见元素；儿童描述安全",
+      "focus": "idea 的负向约束（不要摆拍）能否翻译成可见元素（动作瞬间/视线方向）；儿童题材的安全边界"
+    }
+  ]
+}

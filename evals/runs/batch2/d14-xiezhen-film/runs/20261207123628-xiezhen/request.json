@@ -1,0 +1,9 @@
+{
+  "input": "日系胶片感写真，午后教室窗边的女孩，柔和逆光",
+  "idea": "安静、干净，像十六岁夏天",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "medium"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "d04-cobbler-low",
+  "subject_type": "人像",
+  "focus": "手部动作特写与人像叙事基线；劳动场景会不会被写成摆拍",
+  "expect_dimensions": [
+    "人物",
+    "服装",
+    "环境",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "portrait",
+    "pair",
+    "low"
+  ],
+  "mode_requested": "",
+  "effort": "low",
+  "status": "ok",
+  "elapsed": 16.7,
+  "mode": "default",
+  "route_source": "兜底",
+  "route_matched": [],
+  "prompt_chars": 605,
+  "title": "老鞋匠修鞋",
+  "dimensions": [
+    "人物",
+    "服装",
+    "环境",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "thinking_chars": 112,
+  "checks": [
+    {
+      "name": "最终提示词非空",
+      "level": "pass",
+      "detail": "605 字符"
+    },
+    {
+      "name": "视觉要素完整",
+      "level": "pass",
+      "detail": "5 段"
+    },
+    {
+      "name": "提示词长度 ≤ 4000",
+      "level": "pass",
+      "detail": "605 字符"
+    },
+    {
+      "name": "腮红/面中黑名单",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影技法词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影家人名",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "抽象气质词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "单段连续（无硬换行）",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "占位符已替换",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "维度与题材匹配",
+      "level": "warn",
+      "detail": "诉求未提到人物，产出含人物维度：人物"
+    }
+  ],
+  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d04-cobbler-low/20261207123339-老鞋匠修鞋.md",
+  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d04-cobbler-low/runs/20261207123339-default",
+  "samples": []
+}
