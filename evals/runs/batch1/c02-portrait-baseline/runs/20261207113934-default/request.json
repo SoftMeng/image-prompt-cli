@@ -1,0 +1,9 @@
+{
+  "input": "一位穿米色风衣的女孩在旧书店门口回头",
+  "idea": "",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "low"
+}

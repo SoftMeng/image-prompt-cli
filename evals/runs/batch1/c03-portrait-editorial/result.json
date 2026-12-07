@@ -1,0 +1,84 @@
+{
+  "id": "c03-portrait-editorial",
+  "subject_type": "人像写真",
+  "focus": "写真模式：成像机制（直闪/CCD）与皮革材质锚点是否落地；idea 的“硬朗、距离感”有没有被翻译成可见元素",
+  "expect_dimensions": [
+    "人物",
+    "服装",
+    "环境",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "portrait",
+    "xiezhen",
+    "medium"
+  ],
+  "mode_requested": "xiezhen",
+  "effort": "medium",
+  "status": "ok",
+  "elapsed": 27.6,
+  "mode": "xiezhen",
+  "route_source": "指定模式",
+  "route_matched": [],
+  "prompt_chars": 571,
+  "title": "冷白直闪皮衣封面",
+  "dimensions": [
+    "人物",
+    "服装",
+    "环境",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "thinking_chars": 152,
+  "checks": [
+    {
+      "name": "最终提示词非空",
+      "level": "pass",
+      "detail": "571 字符"
+    },
+    {
+      "name": "视觉要素完整",
+      "level": "pass",
+      "detail": "5 段"
+    },
+    {
+      "name": "提示词长度 ≤ 4000",
+      "level": "pass",
+      "detail": "571 字符"
+    },
+    {
+      "name": "腮红/面中黑名单",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影技法词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "摄影家人名",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "抽象气质词",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "单段连续（无硬换行）",
+      "level": "pass",
+      "detail": ""
+    },
+    {
+      "name": "占位符已替换",
+      "level": "pass",
+      "detail": ""
+    }
+  ],
+  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch1/c03-portrait-editorial/20261207113949-冷白直闪皮衣封面.md",
+  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch1/c03-portrait-editorial/runs/20261207113949-xiezhen",
+  "samples": []
+}

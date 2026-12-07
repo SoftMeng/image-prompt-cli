@@ -1,0 +1,9 @@
+{
+  "input": "黄昏的海边悬崖，礁石与浪花，天空被晚霞烧成橙红",
+  "idea": "",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "low"
+}

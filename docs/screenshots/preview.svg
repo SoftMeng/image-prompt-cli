@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="442" viewBox="0 0 860 442" role="img" aria-label="image-prompt-cli 终端执行预览">
+  <rect width="860" height="442" fill="#0d1117"/>
+  <rect x="0" y="0" width="860" height="44" fill="#161b22"/>
+  <line x1="0" y1="44" x2="860" y2="44" stroke="#30363d" stroke-width="1"/>
+  <circle cx="24" cy="22" r="5" fill="#ff7b72"/>
+  <circle cx="44" cy="22" r="5" fill="#d29922"/>
+  <circle cx="64" cy="22" r="5" fill="#7ee787"/>
+  <text x="430" y="27" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">image-prompt — zsh</text>
+  <text x="28" y="104" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">$ image-prompt --workspace ./out \</text>
+  <text x="28" y="128" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">    --input '雨天的城市街头，一位穿米色风衣的女孩撑着黑伞' \</text>
+  <text x="28" y="152" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">    --idea '清冷孤独的调子'</text>
+  <text x="28" y="176" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14"></text>
+  <text x="28" y="200" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">模式 default（兜底）｜思考深度 low</text>
+  <text x="28" y="224" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">中间产物 out/runs/20261207143022-default</text>
+  <text x="28" y="248" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14"></text>
+  <text x="28" y="272" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">交付物 out/20261207143022-雨街独行者.md</text>
+  <text x="28" y="296" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">提示词 538 字符｜模型 MiniMax-M4｜思考深度 low</text>
+  <text x="28" y="320" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14"></text>
+  <text x="28" y="344" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">  最终提示词  ▸  阴雨午后的城市商业街，一名二十岁左右的东亚女孩</text>
+  <text x="28" y="368" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">  独自走在湿亮的人行道上，浅麦色皮肤，黑色及肩直发，发梢被细雨</text>
+  <text x="28" y="392" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">  微微打湿，黑色长柄雨伞撑在头顶，透明伞面布满细小水珠…</text>
+</svg>

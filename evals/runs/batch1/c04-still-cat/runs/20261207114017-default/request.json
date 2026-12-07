@@ -1,0 +1,9 @@
+{
+  "input": "一只橘猫趴在旧书店的窗台上打盹",
+  "idea": "",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "low"
+}

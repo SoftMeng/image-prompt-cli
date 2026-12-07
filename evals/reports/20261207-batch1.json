@@ -1,0 +1,306 @@
+{
+  "batch": "batch1",
+  "date": "2026-12-07",
+  "model": "MiniMax-M4",
+  "base_url": "https://api.minimaxi.com/v1",
+  "case_count": 10,
+  "ok": 10,
+  "gate_warnings": 0,
+  "total_elapsed": 163.3,
+  "rubric": {
+    "D1": "意图还原（输入→过程）",
+    "D2": "审美决断（过程质量）",
+    "D3": "转译保真（过程→输出）",
+    "D4": "画面可出图性（产物质量）",
+    "D5": "规矩与克制（铁律 + 不冗余）"
+  },
+  "scale": {"excellent": "22-25", "usable": "18-21", "needs_work": "13-17", "fail": "0-12"},
+  "averages": {"D1": 4.3, "D2": 4.1, "D3": 5.0, "D4": 4.9, "D5": 4.7, "total": 23.0},
+  "cases": [
+    {
+      "id": "c01-scene-alley",
+      "subject_type": "场景风景",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 15.0,
+      "thinking_chars": 101,
+      "prompt_chars": 439,
+      "dimensions": ["场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感"],
+      "gate": "pass",
+      "dims": {"D1": 4, "D2": 4, "D3": 5, "D4": 5, "D5": 5},
+      "total": 23,
+      "evidence": {
+        "D1": "画面以雨后清晨的窄巷为主体，重点表现湿润青石板上的倒影与远处半开的木门",
+        "D2": "光线采用清晨自然天光，让水面反光、墙面水痕和门内暗部形成明暗层次",
+        "D3": "低机位平视的纵深全景…视线沿巷道中轴落向远处半开的木门",
+        "D4": "湿润表面映出两侧墙体、屋檐、阴云天空和远处木门的倒影",
+        "D5": "场景安静无人，无文字、无招牌，写实电影剧照质感"
+      },
+      "strongest": "把「反光」拆成墙面水痕、地面积水、门内暗部三处可见证据",
+      "weakest": "思考过程是复述 + 手段列举，没有一句「为什么放弃别的做法」"
+    },
+    {
+      "id": "c02-portrait-baseline",
+      "subject_type": "人像",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 14.7,
+      "thinking_chars": 79,
+      "prompt_chars": 559,
+      "dimensions": ["人物", "服装", "环境", "构图镜头", "氛围质感"],
+      "gate": "pass",
+      "dims": {"D1": 4, "D2": 3, "D3": 5, "D4": 5, "D5": 5},
+      "total": 22,
+      "evidence": {
+        "D1": "画面以人物回眸动作和旧书店门口的陈旧细节为双重重点",
+        "D2": "斜向日光、堆叠旧书和磨损木门共同建立安静温暖的故事感",
+        "D3": "米色风衣与深色旧书、墨绿门框形成清楚的颜色区分",
+        "D4": "帆布袋为褪色的墨绿色，袋口露出几本不同厚度、书脊颜色各异的旧书",
+        "D5": "单段连续，无抽象词与技法词"
+      },
+      "strongest": "仅凭四个字的输入加出帆布袋＋旧书＋磨亮台阶的叙事道具链",
+      "weakest": "思考过程 79 字，三行里没有一处判断"
+    },
+    {
+      "id": "c03-portrait-editorial",
+      "subject_type": "人像写真",
+      "mode": "xiezhen",
+      "effort": "medium",
+      "elapsed": 27.6,
+      "thinking_chars": 152,
+      "prompt_chars": 571,
+      "dimensions": ["人物", "服装", "环境", "构图镜头", "氛围质感"],
+      "gate": "pass",
+      "dims": {"D1": 5, "D2": 5, "D3": 5, "D4": 5, "D5": 4},
+      "total": 24,
+      "evidence": {
+        "D1": "诉求要硬朗、有距离感，所以放弃甜美元素，改用冷欲猫系妆与平直表情来立住人物",
+        "D2": "直闪能在皮面上打出块状硬高光，把「硬」做实",
+        "D3": "哑光冷调暗红唇；下巴微抬，目光平直直视镜头，嘴角平直没有笑意",
+        "D4": "皮面有细密荔枝纹与硬折痕，直闪下出现块状高光",
+        "D5": "结尾 13 条「不要塑料皮肤/不要全脸连续油膜/…」负面清单占约 1/6 篇幅"
+      },
+      "strongest": "全批唯一把 idea 变成显式取舍并贯穿妆面、材质、光位、构图",
+      "weakest": "负面清单过长，且多数文生图模型不读取 prompt 正文里的否定句"
+    },
+    {
+      "id": "c04-still-cat",
+      "subject_type": "静物",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 16.8,
+      "thinking_chars": 109,
+      "prompt_chars": 651,
+      "dimensions": ["橘猫", "材质与细节", "环境", "构图镜头", "氛围质感"],
+      "gate": "pass",
+      "dims": {"D1": 4, "D2": 4, "D3": 5, "D4": 5, "D5": 5},
+      "total": 23,
+      "evidence": {
+        "D1": "画面以熟睡的橘猫为唯一主体，将视觉重点落在蜷缩姿态、柔软毛发与窗边暖光上",
+        "D2": "近景构图保留窗外亮部与室内暗部，让安静、温暖的氛围由可见细节自然呈现",
+        "D3": "橘猫横卧在画面中央偏下的位置…窗外景物明显虚化",
+        "D4": "橘色皮毛分布着深浅相间的条纹…腹部、胸口与爪尖偏奶白色",
+        "D5": "无越界；一只小道具，没有把所有道具塞进画面"
+      },
+      "strongest": "毛发写到「腹部、胸口与爪尖偏奶白色」这种可出图的分区",
+      "weakest": "过程有方向没有取舍"
+    },
+    {
+      "id": "c05-scene-cliff",
+      "subject_type": "场景风景",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 11.7,
+      "thinking_chars": 75,
+      "prompt_chars": 450,
+      "dimensions": ["场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感"],
+      "gate": "pass",
+      "dims": {"D1": 4, "D2": 3, "D3": 5, "D4": 5, "D5": 4},
+      "total": 21,
+      "evidence": {
+        "D1": "以海边悬崖与晚霞为核心，保留礁石、浪花和海面的层次",
+        "D2": "视觉重点放在橙红天空与深色岩壁的冷暖对比",
+        "D3": "背光岩面保持深褐与蓝黑色，海面反射细碎橙金色光带",
+        "D4": "白色浪花撞击岩壁后向上飞溅，泡沫沿礁石缝隙回流",
+        "D5": "「宽幅远景」与「海边悬崖」在最终提示词里各重复一次"
+      },
+      "strongest": "面对最容易出抽象词的晚霞输入，用泡沫回流、弧形白线、金橙亮边把饱和度落成物理证据",
+      "weakest": "思考 75 字为全批最短，且最终提示词有重复短语"
+    },
+    {
+      "id": "c06-food-noodle",
+      "subject_type": "食物",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 13.9,
+      "thinking_chars": 81,
+      "prompt_chars": 515,
+      "dimensions": ["拉面", "材质与细节", "环境", "构图镜头", "氛围质感"],
+      "gate": "pass",
+      "dims": {"D1": 4, "D2": 4, "D3": 5, "D4": 5, "D5": 5},
+      "total": 23,
+      "evidence": {
+        "D1": "深色木质桌面与暖色侧光衬托汤色和蒸汽，不加入人物及多余餐具",
+        "D2": "筷子横架在碗沿，形成清晰稳定的视觉引导",
+        "D3": "白色热气从汤面中央连续上升，靠近碗口处较浓，向画面上方逐渐变淡",
+        "D4": "叉烧边缘有轻微焦色，溏心蛋蛋黄呈浓稠橙黄色",
+        "D5": "无越界"
+      },
+      "strongest": "把「热气腾腾」转成形态与梯度，而不是重复输入里的词",
+      "weakest": "无实质问题"
+    },
+    {
+      "id": "c07-minimal-cup",
+      "subject_type": "极简静物",
+      "mode": "default",
+      "effort": "high",
+      "elapsed": 19.8,
+      "thinking_chars": 126,
+      "prompt_chars": 631,
+      "dimensions": ["主体", "材质与细节", "环境", "构图镜头", "氛围质感"],
+      "gate": "pass",
+      "dims": {"D1": 5, "D2": 5, "D3": 5, "D4": 5, "D5": 5},
+      "total": 25,
+      "evidence": {
+        "D1": "主体只有一只白瓷杯和一段窗台，其余全部留白",
+        "D2": "极简不写成气质词，翻译成纯色墙面、无装饰线条、画面里只有三样东西",
+        "D3": "釉面光滑，无花纹、无描边、无任何图案",
+        "D4": "杯底露出一小圈无釉的素烧瓷胎，质地略粗糙",
+        "D5": "无越界；high 档没有堆砌"
+      },
+      "strongest": "全批唯一在过程里就把抽象词翻译掉，产出端严格兑现",
+      "weakest": "无实质问题"
+    },
+    {
+      "id": "c08-space-rooftop",
+      "subject_type": "建筑空间",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 14.2,
+      "thinking_chars": 90,
+      "prompt_chars": 533,
+      "dimensions": ["场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感"],
+      "gate": "pass",
+      "dims": {"D1": 4, "D2": 4, "D3": 5, "D4": 5, "D5": 4},
+      "total": 22,
+      "evidence": {
+        "D1": "以雨后积水倒映天空作为视觉重点，把远处天际线压成层次分明的背景",
+        "D2": "近处湿润地面、栏杆和排水痕迹负责交代天气留下的具体痕迹",
+        "D3": "远处城市天际线由高低错落的写字楼、公寓楼和电视塔组成，建筑逐渐融入潮湿薄雾",
+        "D4": "带锈迹的金属栏杆、混凝土女儿墙、几根细长天线和一座关闭的楼梯间小屋",
+        "D5": "结尾「写实摄影画面，细节丰富，层次清晰」是自我表扬式抽象词"
+      },
+      "strongest": "把「雨后」翻译成一整套具体痕迹（水痕、落叶、水珠、锈迹、泡沫）",
+      "weakest": "结尾用抽象词自我表扬，与前面的具体描述自相矛盾"
+    },
+    {
+      "id": "c09-abstract-ink",
+      "subject_type": "图形抽象",
+      "mode": "default",
+      "effort": "low",
+      "elapsed": 17.3,
+      "thinking_chars": 111,
+      "prompt_chars": 715,
+      "dimensions": ["形态与结构", "色彩关系", "材质质感", "构图镜头", "氛围质感"],
+      "gate": "pass",
+      "dims": {"D1": 4, "D2": 5, "D3": 5, "D4": 5, "D5": 5},
+      "total": 24,
+      "evidence": {
+        "D1": "重点表现黑色与朱红的交错、叠压和切割关系",
+        "D2": "墨色区域使用浓淡、晕染与干湿边缘形成可见变化，朱红则以平整色块形成鲜明对比",
+        "D3": "朱红保持饱和、厚重，不出现发光渐变",
+        "D4": "可见水墨晕染、颜料沉积、细碎飞白、刷痕和干裂边缘",
+        "D5": "无越界"
+      },
+      "strongest": "抽象题材没有被「意境」「留白韵味」污染，而是给出纸、墨、刮刀、堆积这些物理细节",
+      "weakest": "无实质问题"
+    },
+    {
+      "id": "c10-mimic-sample",
+      "subject_type": "样本模仿",
+      "mode": "multi-shot",
+      "effort": "low",
+      "elapsed": 12.3,
+      "thinking_chars": 333,
+      "prompt_chars": 1804,
+      "dimensions": ["人物", "服装", "环境", "构图镜头", "氛围质感"],
+      "gate": "pass",
+      "sample": "few-shot-example_042",
+      "output_language": "en",
+      "dims": {"D1": 5, "D2": 4, "D3": 5, "D4": 4, "D5": 5},
+      "total": 23,
+      "evidence": {
+        "D1": "I retain that visible-detail sequence while replacing the indoor setting with an open rooftop at dusk.",
+        "D2": "The visual focus is warm backlight outlining the figure, with rooftop structures and distant city lights providing depth.",
+        "D3": "casting warm orange side-back light, long shadows across the concrete, and a bright rim along her hair and shoulders",
+        "D4": "This is a photograph of a young adult Asian woman standing on a rooftop at dusk",
+        "D5": "单段连续，无抽象词与技法词"
+      },
+      "strongest": "模仿路径的语种与段落骨架跟随了样本，而不是按 base.md 默认中文",
+      "weakest": "长度超出被模仿样本约 50%，multi-shot 的「≤2000、最优 ≤1500」没被真正执行"
+    }
+  ],
+  "systemic_findings": [
+    {
+      "id": 1,
+      "phenomenon": "思考过程偏「复述 + 手段列举」，缺少「放弃了什么／为什么选这个而不是那个」的取舍",
+      "cases": ["c02-portrait-baseline", "c05-scene-cliff"],
+      "frequency": "2/10",
+      "attribution": "base.md 输出契约只要求「说清为什么这么选：主题意图、视觉重点、气质落点」，未对取舍给判据或示例",
+      "severity": "中"
+    },
+    {
+      "id": 2,
+      "phenomenon": "最终提示词出现自我表扬式抽象尾巴（「细节丰富，层次清晰」）",
+      "cases": ["c08-space-rooftop"],
+      "frequency": "1/10",
+      "attribution": "base.md 写作铁律约束了「不写抽象词」，但未约束结尾评价句",
+      "severity": "低"
+    },
+    {
+      "id": 3,
+      "phenomenon": "同一短语在最终提示词中重复",
+      "cases": ["c05-scene-cliff"],
+      "frequency": "1/10",
+      "attribution": "最终提示词由 5 段拼接而成，无去重约束",
+      "severity": "低"
+    },
+    {
+      "id": 4,
+      "phenomenon": "写真模式把 13 条负面清单塞进提示词正文",
+      "cases": ["c03-portrait-editorial"],
+      "frequency": "1/10（模式必然）",
+      "attribution": "mode-xiezhen.md 的「负面约束词（默认追加）」",
+      "severity": "中（结构性）"
+    },
+    {
+      "id": 5,
+      "phenomenon": "multi-shot 产出长度超出被模仿样本约 50%",
+      "cases": ["c10-mimic-sample"],
+      "frequency": "1/10",
+      "attribution": "mode-multi-shot.md 的「按 2000 字符硬上限压缩」未约束到样本长度",
+      "severity": "低"
+    },
+    {
+      "id": 6,
+      "phenomenon": "建筑空间维度行本批未被验证",
+      "cases": ["c08-space-rooftop"],
+      "frequency": "覆盖缺口",
+      "attribution": "缺一个纯建筑室内题材用例",
+      "severity": "—"
+    }
+  ],
+  "repair_gate": {
+    "rule": "同一维度 ≥4/10 例低于 3 分 / ≥3 例同一类铁律越界 / 某主体类型维度切分不成立",
+    "a_systemic_low_scores": false,
+    "b_repeated_rule_violation": false,
+    "c_dimension_split_invalid": false,
+    "triggered": false,
+    "decision": "本轮不动提示词包；候选改动见报告第五节，需用户点头才做"
+  },
+  "observations": [
+    "思考过程字数与 D2 强相关：75–90 字的三例 D2 为 3–4，111–152 字的四例 D2 为 4–5",
+    "effort 档位对产出的影响本批无法归因：唯一高档位用例 c07 同时是减法题材，其 631 字落在 low 档 439–715 区间内；需要同题不同档位的配对用例",
+    "multi-shot 用例的产出语种为英文，跟随样本库语种，属设计行为"
+  ]
+}
