@@ -1,0 +1,10 @@
+{
+  "mode": "multi-shot",
+  "label": "多样本思维链",
+  "source": "指定模式",
+  "matched": [],
+  "samples": [
+    "few-shot-example_015"
+  ],
+  "retrieval": null
+}

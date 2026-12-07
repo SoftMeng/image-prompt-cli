@@ -1,0 +1,9 @@
+{
+  "input": "哥特教堂内部，玫瑰花窗的光斑洒在石柱上",
+  "idea": "",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "low"
+}

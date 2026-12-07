@@ -11,7 +11,7 @@ Python ≥3.11，运行时依赖仅 typer / rich / httpx / pydantic，命令名 
 
 ## 角色与权限边界
 
-- 可改：`src/`、`tests/`、`tools/`、`evals/`、`docs/`、`README.md`
+- 可改：`src/`、`tests/`、`tools/`、`evals/`、`e2e_tests/`、`docs/`、`README.md`
 - 不可手改：`src/image_prompt_cli/prompts/mode-*.md`、`src/image_prompt_cli/examples/`——派生产物。唯一改法：改 `~/.claude/skills/image-cot-gen` → 跑 `python3 tools/sync_prompts.py`
 - 例外：`prompts/base.md` 是 CLI 自有层可直改；`prompts/subject-dimensions.md` 以 skill 为源
 - 禁止引入：langchain / chromadb / onnxruntime / torch（rag 已降级为 BM25 词法检索）
@@ -26,6 +26,8 @@ Python ≥3.11，运行时依赖仅 typer / rich / httpx / pydantic，命令名 
 - 渐进式：一次任务只内聚一个职责，不大水漫灌
 - 文档整洁：只写可执行规则；注释是结论，不记录推理过程
 - 不重复造轮子：优先语言与生态的成熟方案
+- 评估资产分工：`tests/` 离线管功能、`evals/` 研究评估、`e2e_tests/` 交付验收；评估结论只有达到门槛（见 `evals/README.md`）才允许改提示词包——不为提高分数调参
+- e2e 断言读产物不读实现：断言基于 `e2e_workspace/` 的交付物与 `response_raw.txt`，改 CLI 内部不会让断言跟着漂移
 
 ## 架构边界（改代码前必读）
 
@@ -39,7 +41,7 @@ Python ≥3.11，运行时依赖仅 typer / rich / httpx / pydantic，命令名 
 | 门控两级：fail 阻断交付、warn 只告警 | 超 4000 字符只提醒不重写（源方法论规则） |
 | `sections` 恒 5 项，段落名不做白名单 | 段名按主体类型自适应，"橘猫""拉面"都是合法主体段名 |
 | 输出解析只走 `parse_json_object` | 剥 `<think>` 与围栏 + 括号兜底；结构违约重试 1 次 |
-| `tests/` 必须离线 | 打真实端点的验证放 `evals/` |
+| `tests/` 必须离线 | 打真实端点的验证放 `evals/`（研究评估）与 `e2e_tests/`（交付验收） |
 
 详细契约（按需读）：
 - @docs/constraint/cli-contract.md — 参数、默认值、产物布局、退出码
@@ -52,6 +54,7 @@ Python ≥3.11，运行时依赖仅 typer / rich / httpx / pydantic，命令名 
 - 改端点行为：`llm/client.py` → 降级链补分支 → 假 transport 单测 → 更新 llm-contract.md
 - 新增 CLI 参数：`models.RequestSpec` → `cli.py` → `pipeline/run.py` 串参 → `request.json` 回显 → 更新 cli-contract.md
 - 新增评估用例：`evals/cases.json` 写明 `focus`（想暴露什么缺陷）→ 单独跑该例 → 达门槛才改包
+- 新增验收样本：`e2e_tests/matrix.json` 加一条 → `e2e_tests/run_e2e.py --only <id>` → 产物与 `summary.json` 随仓库入库
 - 改门控：`checks.py` → 同步 prompt-pack.md 门控表 → 回归 `tests/test_checks.py`
 
 ## 命令
@@ -64,6 +67,8 @@ Python ≥3.11，运行时依赖仅 typer / rich / httpx / pydantic，命令名 
 .venv/bin/image-prompt --workspace /tmp/ws --input "…" --dry-run  # 免额度看路由与提示词
 MY_OPENAI_MODEL_NAME=MiniMax-M4 .venv/bin/python evals/run.py --batch batchN      # 真实端点跑批
 .venv/bin/python evals/run.py --only <case-id>                    # 只跑单个用例
+MY_OPENAI_MODEL_NAME=MiniMax-M4 .venv/bin/python e2e_tests/run_e2e.py           # e2e 验收（30 例矩阵）
+.venv/bin/python e2e_tests/run_e2e.py --only <case-id>                          # 单例验收
 ```
 
 ## 编码规范
@@ -94,7 +99,9 @@ src/image_prompt_cli/
   pipeline/                      # assemble / parse / render / checks / retrieval / samples / consistency / run
   cli.py                         # 参数层
 tools/                           # sync_prompts / package / placeholder_art
-evals/                           # 用例 + 跑批脚本 + 报告（打真实端点）
+evals/                           # 研究评估：用例 + 跑批 + 报告（打真实端点）
+e2e_tests/                       # 交付验收：30 样本矩阵 + 12 条断言 + fixtures
+e2e_workspace/                   # 验收产物（交付物 + result.json + summary.json），随仓库入库
 tests/                           # 离线 pytest
 docs/constraint/                 # 契约文档
 ```

@@ -1,0 +1,76 @@
+{
+  "id": "e08-format-json",
+  "focus": "json 结构完整可解析",
+  "tags": [
+    "format",
+    "json"
+  ],
+  "mode": "auto",
+  "effort": "low",
+  "output_format": "json",
+  "passed": true,
+  "exit_code": 0,
+  "prompt_chars": 453,
+  "dimensions": [
+    "场景层次",
+    "光线与时间",
+    "画面元素",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "checks": [
+    {
+      "name": "A1 退出码为 0",
+      "ok": true,
+      "detail": "exit=0 "
+    },
+    {
+      "name": "A2 交付物存在且非空",
+      "ok": true,
+      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e08-format-json/20261207133740-凌晨便利店货架.json"
+    },
+    {
+      "name": "A9 json 结构完整",
+      "ok": true,
+      "detail": "字段齐全且 sections 为 5 项"
+    },
+    {
+      "name": "A4 五个视觉要素齐全",
+      "ok": true,
+      "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+    },
+    {
+      "name": "A5 提示词长度合规",
+      "ok": true,
+      "detail": "453 字符"
+    },
+    {
+      "name": "A6 无段名标签泄漏",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A7 无黑名单与技法词",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A8 单段连续",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A11 参考图在思考过程中被说明",
+      "ok": true,
+      "detail": "非多模态样本，豁免"
+    },
+    {
+      "name": "A12 质量门控无 fail 项",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "elapsed": 12.0,
+  "stdout_tail": "│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e08-format-j\nson/20261207133740-凌晨便利店货架.json\n提示词 453 字符｜模型 MiniMax-M4｜思考深度 low",
+  "stderr_tail": ""
+}

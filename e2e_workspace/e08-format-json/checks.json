@@ -1,0 +1,62 @@
+[
+  {
+    "name": "最终提示词非空",
+    "level": "pass",
+    "detail": "453 字符"
+  },
+  {
+    "name": "视觉要素完整",
+    "level": "pass",
+    "detail": "5 段"
+  },
+  {
+    "name": "提示词长度 ≤ 4000",
+    "level": "pass",
+    "detail": "453 字符"
+  },
+  {
+    "name": "腮红/面中黑名单",
+    "level": "pass",
+    "detail": ""
+  },
+  {
+    "name": "摄影技法词",
+    "level": "pass",
+    "detail": ""
+  },
+  {
+    "name": "摄影家人名",
+    "level": "pass",
+    "detail": ""
+  },
+  {
+    "name": "抽象气质词",
+    "level": "pass",
+    "detail": ""
+  },
+  {
+    "name": "摄影技法词·光圈参数",
+    "level": "pass",
+    "detail": ""
+  },
+  {
+    "name": "段名标签泄漏",
+    "level": "pass",
+    "detail": ""
+  },
+  {
+    "name": "单段连续（无硬换行）",
+    "level": "pass",
+    "detail": ""
+  },
+  {
+    "name": "占位符已替换",
+    "level": "pass",
+    "detail": ""
+  },
+  {
+    "name": "维度与题材匹配",
+    "level": "pass",
+    "detail": ""
+  }
+]

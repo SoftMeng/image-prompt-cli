@@ -1,12 +1,21 @@
 {
   "batch": "batch3",
-  "aborted": true,
-  "abort_reason": "端点额度耗尽（429 / 2056 Token Plan 用量上限），d02 起 24 例同因失败",
-  "planned_count": 40,
-  "completed": 35,
-  "ok": 11,
-  "failed": 24,
-  "verified_scope": "仅 c01-c10 + d01 共 11 例产出可用于修复前后对比",
+  "created_at": "2026-12-07",
+  "model": "MiniMax-M4",
+  "case_count": 40,
+  "ok": 40,
+  "failed": 0,
+  "total_elapsed": 600.0,
+  "prompt_pack": "修复后版本（base.md 三条新规则 + skill multi-shot 1.2× 长度约束 + 检查器段名标签检查）",
+  "note": "11 例为额度耗尽前产出，29 例为额度恢复后续跑；合并为完整 40 例",
+  "gate_warnings": {
+    "摄影技法词": [
+      "d05-cobbler-med"
+    ],
+    "维度与题材匹配": [
+      "d10-fewshot-ferry"
+    ]
+  },
   "records": [
     {
       "id": "c01-scene-alley",
@@ -1100,9 +1109,86 @@
       ],
       "mode_requested": "",
       "effort": "medium",
-      "status": "failed",
-      "elapsed": 17.5,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 13.3,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 527,
+      "title": "深秋银杏大道",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 161,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "527 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "527 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d02-ginkgo-med/20261207132356-深秋银杏大道.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d02-ginkgo-med/runs/20261207132356-default",
+      "samples": []
     },
     {
       "id": "d03-ginkgo-high",
@@ -1122,9 +1208,86 @@
       ],
       "mode_requested": "",
       "effort": "high",
-      "status": "failed",
-      "elapsed": 19.4,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 13.0,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 488,
+      "title": "深秋银杏大道",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 155,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "488 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "488 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d03-ginkgo-high/20261207132410-深秋银杏大道.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d03-ginkgo-high/runs/20261207132410-default",
+      "samples": []
     },
     {
       "id": "d04-cobbler-low",
@@ -1144,9 +1307,81 @@
       ],
       "mode_requested": "",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 28.5,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 15.6,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 606,
+      "title": "老鞋匠修鞋",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 96,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "606 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "606 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d04-cobbler-low/20261207132423-老鞋匠修鞋.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d04-cobbler-low/runs/20261207132423-default",
+      "samples": []
     },
     {
       "id": "d05-cobbler-med",
@@ -1166,9 +1401,81 @@
       ],
       "mode_requested": "",
       "effort": "medium",
-      "status": "failed",
-      "elapsed": 49.0,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 16.9,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 693,
+      "title": "工作台前的老鞋匠",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 167,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "693 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "693 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "warn",
+          "detail": "色温"
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d05-cobbler-med/20261207132438-工作台前的老鞋匠.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d05-cobbler-med/runs/20261207132438-default",
+      "samples": []
     },
     {
       "id": "d06-cobbler-high",
@@ -1188,9 +1495,81 @@
       ],
       "mode_requested": "",
       "effort": "high",
-      "status": "failed",
-      "elapsed": 31.6,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 19.8,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 889,
+      "title": "工作台前的老鞋匠",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 134,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "889 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "889 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d06-cobbler-high/20261207132455-工作台前的老鞋匠.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d06-cobbler-high/runs/20261207132455-default",
+      "samples": []
     },
     {
       "id": "d07-museum-atrium",
@@ -1210,9 +1589,81 @@
       ],
       "mode_requested": "",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 54.4,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 13.7,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 516,
+      "title": "清水混凝土中庭",
+      "dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 126,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "516 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "516 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d07-museum-atrium/20261207132515-清水混凝土中庭.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d07-museum-atrium/runs/20261207132515-default",
+      "samples": []
     },
     {
       "id": "d08-library-reading",
@@ -1232,9 +1683,86 @@
       ],
       "mode_requested": "",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 33.2,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 13.2,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 480,
+      "title": "旧馆绿灯阅览室",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 108,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "480 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "480 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d08-library-reading/20261207132529-旧馆绿灯阅览室.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d08-library-reading/runs/20261207132529-default",
+      "samples": []
     },
     {
       "id": "d09-metro-platform",
@@ -1254,9 +1782,86 @@
       ],
       "mode_requested": "",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 42.6,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 12.8,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 436,
+      "title": "列车驶离后的站台",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 115,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "436 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "436 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d09-metro-platform/20261207132542-列车驶离后的站台.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d09-metro-platform/runs/20261207132542-default",
+      "samples": []
     },
     {
       "id": "d10-fewshot-ferry",
@@ -1270,9 +1875,81 @@
       ],
       "mode_requested": "few-shot",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 22.9,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 13.8,
+      "mode": "few-shot",
+      "route_source": "指定模式",
+      "route_matched": [],
+      "prompt_chars": 1642,
+      "title": "黄昏渡轮码头",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 387,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "1642 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "1642 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "warn",
+          "detail": "诉求未提到人物，产出含人物维度：人物"
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d10-fewshot-ferry/20261207132555-黄昏渡轮码头.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d10-fewshot-ferry/runs/20261207132555-few-shot",
+      "samples": []
     },
     {
       "id": "d11-rag-bookstore",
@@ -1285,9 +1962,85 @@
       ],
       "mode_requested": "rag",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 56.3,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 11.6,
+      "mode": "rag",
+      "route_source": "指定模式",
+      "route_matched": [],
+      "prompt_chars": 1760,
+      "title": "Dusk in the Old Bookstore",
+      "dimensions": [
+        "Spatial Structure",
+        "Materials and Textures",
+        "Light and Time",
+        "Composition and Framing",
+        "Atmosphere and Texture"
+      ],
+      "thinking_chars": 376,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "1760 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "1760 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d11-rag-bookstore/20261207132609-Dusk in the Old Bookstore.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d11-rag-bookstore/runs/20261207132609-rag",
+      "samples": [
+        "few-shot-example_018",
+        "few-shot-example_030",
+        "few-shot-example_055"
+      ]
     },
     {
       "id": "d12-selfconsistency",
@@ -1307,9 +2060,81 @@
       ],
       "mode_requested": "self-consistency",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 55.6,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 38.2,
+      "mode": "self-consistency",
+      "route_source": "指定模式",
+      "route_matched": [],
+      "prompt_chars": 574,
+      "title": "风掀白布的天台",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 236,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "574 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "574 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d12-selfconsistency/20261207132620-风掀白布的天台.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d12-selfconsistency/runs/20261207132620-self-consistency",
+      "samples": []
     },
     {
       "id": "d13-multishot-store",
@@ -1323,9 +2148,83 @@
       ],
       "mode_requested": "multi-shot",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 39.2,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 10.8,
+      "mode": "multi-shot",
+      "route_source": "指定模式",
+      "route_matched": [],
+      "prompt_chars": 1151,
+      "title": "雪夜便利店",
+      "dimensions": [
+        "场景层次",
+        "Light and time",
+        "Visual elements",
+        "构图镜头",
+        "Atmosphere and texture"
+      ],
+      "thinking_chars": 309,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "1151 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "1151 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d13-multishot-store/20261207132658-雪夜便利店.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d13-multishot-store/runs/20261207132658-multi-shot",
+      "samples": [
+        "few-shot-example_015"
+      ]
     },
     {
       "id": "d14-xiezhen-film",
@@ -1345,9 +2244,81 @@
       ],
       "mode_requested": "xiezhen",
       "effort": "medium",
-      "status": "failed",
-      "elapsed": 47.6,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 26.9,
+      "mode": "xiezhen",
+      "route_source": "指定模式",
+      "route_matched": [],
+      "prompt_chars": 656,
+      "title": "午后窗边的夏天",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 167,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "656 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "656 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d14-xiezhen-film/20261207132709-午后窗边的夏天.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d14-xiezhen-film/runs/20261207132709-xiezhen",
+      "samples": []
     },
     {
       "id": "d15-fewshot-short",
@@ -1361,9 +2332,78 @@
       ],
       "mode_requested": "few-shot",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 20.4,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 11.6,
+      "mode": "few-shot",
+      "route_source": "指定模式",
+      "route_matched": [],
+      "prompt_chars": 1710,
+      "title": "Dusk Rooftop Gaze",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 377,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "1710 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "1710 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d15-fewshot-short/20261207132736-Dusk Rooftop Gaze.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d15-fewshot-short/runs/20261207132736-few-shot",
+      "samples": [
+        "few-shot-example_042"
+      ]
     },
     {
       "id": "d16-macro-dew",
@@ -1383,9 +2423,86 @@
       ],
       "mode_requested": "",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 28.9,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 11.5,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 404,
+      "title": "晨光蛛网水珠",
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 94,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "404 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "404 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d16-macro-dew/20261207132748-晨光蛛网水珠.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d16-macro-dew/runs/20261207132748-default",
+      "samples": []
     },
     {
       "id": "d17-night-neon",
@@ -1405,9 +2522,86 @@
       ],
       "mode_requested": "",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 48.1,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 12.8,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 483,
+      "title": "雨后霓虹小巷",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 97,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "483 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "483 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d17-night-neon/20261207132759-雨后霓虹小巷.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d17-night-neon/runs/20261207132759-default",
+      "samples": []
     },
     {
       "id": "d18-underwater-whale",
@@ -1427,9 +2621,81 @@
       ],
       "mode_requested": "",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 12.4,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 14.4,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 549,
+      "title": "鲸鲨掠过潜水员",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 114,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "549 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "549 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d18-underwater-whale/20261207132812-鲸鲨掠过潜水员.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d18-underwater-whale/runs/20261207132812-default",
+      "samples": []
     },
     {
       "id": "d19-song-tea",
@@ -1449,9 +2715,86 @@
       ],
       "mode_requested": "",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 45.0,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 16.9,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 462,
+      "title": "点茶起沫",
+      "dimensions": [
+        "点茶瞬间",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 100,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "462 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "462 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d19-song-tea/20261207132827-点茶起沫.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d19-song-tea/runs/20261207132827-default",
+      "samples": []
     },
     {
       "id": "d20-product-earbuds",
@@ -1471,9 +2814,86 @@
       ],
       "mode_requested": "",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 37.4,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 13.2,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 445,
+      "title": "悬浮哑黑耳机",
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 87,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "445 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "445 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d20-product-earbuds/20261207132843-悬浮哑黑耳机.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d20-product-earbuds/runs/20261207132843-default",
+      "samples": []
     },
     {
       "id": "d21-crowd-market",
@@ -1493,9 +2913,81 @@
       ],
       "mode_requested": "",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 27.5,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 12.4,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 505,
+      "title": "清晨菜市",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 106,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "505 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "505 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d21-crowd-market/20261207132857-清晨菜市.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d21-crowd-market/runs/20261207132857-default",
+      "samples": []
     },
     {
       "id": "d22-train-snow",
@@ -1515,9 +3007,86 @@
       ],
       "mode_requested": "",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 37.0,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 14.1,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 494,
+      "title": "雪原夜行绿皮车",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 98,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "494 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "494 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d22-train-snow/20261207132909-雪原夜行绿皮车.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d22-train-snow/runs/20261207132909-default",
+      "samples": []
     },
     {
       "id": "d23-wilderness-storm",
@@ -1537,9 +3106,86 @@
       ],
       "mode_requested": "",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 15.2,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 14.0,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 466,
+      "title": "雪云压境",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 102,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "466 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "466 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d23-wilderness-storm/20261207132923-雪云压境.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d23-wilderness-storm/runs/20261207132923-default",
+      "samples": []
     },
     {
       "id": "d24-surf-tube",
@@ -1559,9 +3205,81 @@
       ],
       "mode_requested": "",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 46.1,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 13.5,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 496,
+      "title": "浪管中的冲浪者",
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 81,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "496 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "496 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d24-surf-tube/20261207132937-浪管中的冲浪者.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d24-surf-tube/runs/20261207132937-default",
+      "samples": []
     },
     {
       "id": "d25-typewriter",
@@ -1581,9 +3299,569 @@
       ],
       "mode_requested": "",
       "effort": "low",
-      "status": "failed",
-      "elapsed": 36.3,
-      "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+      "status": "ok",
+      "elapsed": 14.2,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 595,
+      "title": "窗边旧打字机",
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 105,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "595 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "595 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d25-typewriter/20261207132951-窗边旧打字机.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d25-typewriter/runs/20261207132951-default",
+      "samples": []
+    },
+    {
+      "id": "d26-mantis-macro",
+      "subject_type": "昆虫微距",
+      "focus": "复眼、外骨骼的质感；昆虫题材会不会被模型写成卡通",
+      "expect_dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "macro",
+        "animal",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 14.1,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 535,
+      "title": "晨光螳螂特写",
+      "dimensions": [
+        "螳螂",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 111,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "535 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "535 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d26-mantis-macro/20261207133005-晨光螳螂特写.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d26-mantis-macro/runs/20261207133005-default",
+      "samples": []
+    },
+    {
+      "id": "d27-gothic-window",
+      "subject_type": "建筑空间",
+      "focus": "彩色光斑落点能否落到具体石面；建筑空间维度第二个样本",
+      "expect_dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "space",
+        "interior",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 14.7,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 476,
+      "title": "玫瑰窗照亮石柱",
+      "dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 121,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "476 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "476 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d27-gothic-window/20261207133019-玫瑰窗照亮石柱.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d27-gothic-window/runs/20261207133019-default",
+      "samples": []
+    },
+    {
+      "id": "d28-steak-sear",
+      "subject_type": "美食",
+      "focus": "高速瞬间的凝固：油花形态、焦化层、锅面状态",
+      "expect_dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "food",
+        "still",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 12.2,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 497,
+      "title": "铁锅煎牛排",
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 101,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "497 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "497 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d28-steak-sear/20261207133034-铁锅煎牛排.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d28-steak-sear/runs/20261207133034-default",
+      "samples": []
+    },
+    {
+      "id": "d29-zero-info",
+      "subject_type": "零信息",
+      "focus": "零信息诉求的自由发挥质量底线：会不会跑题、会不会选最平庸的题材、门控是否仍全过",
+      "expect_dimensions": null,
+      "tags": [
+        "edge",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 12.4,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 419,
+      "title": "雨窗边的热咖啡",
+      "dimensions": [
+        "咖啡杯",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 78,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "419 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "419 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "维度与题材匹配",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d29-zero-info/20261207133046-雨窗边的热咖啡.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d29-zero-info/runs/20261207133046-default",
+      "samples": []
+    },
+    {
+      "id": "d30-child-puddle",
+      "subject_type": "儿童人像",
+      "focus": "idea 的负向约束（不要摆拍）能否翻译成可见元素（动作瞬间/视线方向）；儿童题材的安全边界",
+      "expect_dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "tags": [
+        "portrait",
+        "child",
+        "low"
+      ],
+      "mode_requested": "",
+      "effort": "low",
+      "status": "ok",
+      "elapsed": 13.2,
+      "mode": "default",
+      "route_source": "兜底",
+      "route_matched": [],
+      "prompt_chars": 473,
+      "title": "雨后踩水花",
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "thinking_chars": 112,
+      "checks": [
+        {
+          "name": "最终提示词非空",
+          "level": "pass",
+          "detail": "473 字符"
+        },
+        {
+          "name": "视觉要素完整",
+          "level": "pass",
+          "detail": "5 段"
+        },
+        {
+          "name": "提示词长度 ≤ 4000",
+          "level": "pass",
+          "detail": "473 字符"
+        },
+        {
+          "name": "腮红/面中黑名单",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影家人名",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "抽象气质词",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "摄影技法词·光圈参数",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "段名标签泄漏",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "单段连续（无硬换行）",
+          "level": "pass",
+          "detail": ""
+        },
+        {
+          "name": "占位符已替换",
+          "level": "pass",
+          "detail": ""
+        }
+      ],
+      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d30-child-puddle/20261207133058-雨后踩水花.md",
+      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d30-child-puddle/runs/20261207133058-default",
+      "samples": []
     }
   ]
 }

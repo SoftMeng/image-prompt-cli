@@ -6,3 +6,6 @@ build/
 dist/
 .env
 .pytest_cache/
+
+# e2e 中间产物：可再生，验收证据只留交付物与断言结果
+e2e_workspace/**/runs/

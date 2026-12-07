@@ -83,6 +83,18 @@ def _hits(text: str, terms: tuple[str, ...]) -> list[str]:
     return [term for term in terms if term.lower() in lowered]
 
 
+def banned_terms(text: str) -> list[str]:
+    """返回文本命中的禁用词与摄影技法词。"""
+    hits = (
+        _hits(text, FACE_BLACKLIST)
+        + _hits(text, TECHNIQUE_BLACKLIST)
+        + _hits(text, PHOTOGRAPHER_BLACKLIST)
+        + _hits(text, ABSTRACT_BLACKLIST)
+        + APERTURE_PATTERN.findall(text)
+    )
+    return sorted(set(hits))
+
+
 def run_checks(doc: PromptDoc, *, has_sample: bool, request_text: str = "") -> list[CheckResult]:
     """逐项检查产出；fail 阻断交付，warn 只告警。"""
     prompt = doc.final_prompt

@@ -1,0 +1,9 @@
+{
+  "input": "雪原上行驶的绿皮火车，车窗透出暖光",
+  "idea": "",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "low"
+}

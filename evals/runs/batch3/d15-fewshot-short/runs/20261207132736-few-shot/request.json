@@ -1,0 +1,9 @@
+{
+  "input": "模仿这段提示词：黄昏天台上，穿白裙的女孩凭栏远眺",
+  "idea": "",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "low"
+}

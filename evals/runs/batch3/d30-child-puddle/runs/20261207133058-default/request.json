@@ -1,0 +1,9 @@
+{
+  "input": "孩子穿着黄色雨靴踩水洼，水花溅起",
+  "idea": "抓拍感，不要摆拍",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "low"
+}

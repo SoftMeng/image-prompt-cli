@@ -1,0 +1,2431 @@
+{
+  "suite": "e2e",
+  "created_at": "2026-12-07T14:35:00",
+  "model": "MiniMax-M3",
+  "model_note": "e01–e26（除 e06）产物来自 MiniMax-M4（20261207 首跑）；e06、e27–e30 来自 MiniMax-M3（修复 A10 多段解析后补跑）。本 summary 由逐例 result.json 重建。",
+  "base_url": "https://api.minimaxi.com/v1",
+  "planned": 30,
+  "executed": 30,
+  "passed": 30,
+  "failed": 0,
+  "aborted": "",
+  "assertions": 12,
+  "results": [
+    {
+      "id": "e01-mode-default",
+      "focus": "默认模式路径 + 人群密度控制",
+      "tags": [
+        "mode",
+        "default"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 421,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e01-mode-default/20261207133530-暴雨天桥.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "421 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 12.0,
+      "stdout_tail": " │\n│ 段名标签泄漏         │ pass │          │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e01-mode-def\nault/20261207133530-暴雨天桥.md\n提示词 421 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e02-mode-xiezhen",
+      "focus": "写真成像机制与妆面锚点",
+      "tags": [
+        "mode",
+        "xiezhen"
+      ],
+      "mode": "xiezhen",
+      "effort": "medium",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 852,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e02-mode-xiezhen/20261207133542-逆光花田回眸.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['人物', '服装', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "852 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 20.4,
+      "stdout_tail": "段名标签泄漏         │ pass │          │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e02-mode-xie\nzhen/20261207133542-逆光花田回眸.md\n提示词 852 字符｜模型 MiniMax-M4｜思考深度 medium",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e03-mode-fewshot",
+      "focus": "用户贴样本路径：语种与骨架跟随样本",
+      "tags": [
+        "mode",
+        "few-shot"
+      ],
+      "mode": "few-shot",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 1499,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e03-mode-fewshot/20261207133603-清晨渔港.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['人物', '服装', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "1499 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": "有参考样本，豁免"
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 11.3,
+      "stdout_tail": "                                   │\n│ 维度与题材匹配      │ warn │ 诉求未提到人物，产出含人物维度：人物 │\n└─────────────────────┴──────┴──────────────────────────────────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e03-mode-few\nshot/20261207133603-清晨渔港.md\n提示词 1499 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e04-mode-multishot",
+      "focus": "库抽样模仿路径",
+      "tags": [
+        "mode",
+        "multi-shot"
+      ],
+      "mode": "multi-shot",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 1424,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e04-mode-multishot/20261207133614-老式理发店.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "1424 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": "有参考样本，豁免"
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 9.5,
+      "stdout_tail": "标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n│ 维度与题材匹配      │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e04-mode-mul\ntishot/20261207133614-老式理发店.md\n提示词 1424 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e05-mode-rag",
+      "focus": "英文诉求让 BM25 真实命中",
+      "tags": [
+        "mode",
+        "rag"
+      ],
+      "mode": "rag",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 1628,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e05-mode-rag/20261207133623-Rainy Night Market.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "1628 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": "有参考样本，豁免"
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 11.7,
+      "stdout_tail": "     │ pass │           │\n│ 占位符已替换        │ pass │           │\n│ 维度与题材匹配      │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e05-mode-rag\n/20261207133623-Rainy Night Market.md\n提示词 1628 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e06-mode-selfconsistency",
+      "focus": "三路径并行 + 裁决（4 次调用）",
+      "tags": [
+        "mode",
+        "self-consistency"
+      ],
+      "mode": "self-consistency",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 517,
+      "dimensions": [
+        "废车",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e06-mode-selfconsistency/20261207142750-沙海落日遗车.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 出现在原始响应的某一段中（自洽模式赢家为三路径之一）"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['废车', '材质与细节', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "517 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 111.5,
+      "stdout_tail": "（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e06-mode-sel\nfconsistency/20261207142750-沙海落日遗车.md\n提示词 506 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e07-format-txt",
+      "focus": "txt 只输出提示词正文",
+      "tags": [
+        "format",
+        "txt"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "txt",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 513,
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e07-format-txt/20261207133726-木桌上的旧怀表.txt"
+        },
+        {
+          "name": "A10 txt 内容等于最终提示词",
+          "ok": true,
+          "detail": "txt 513 字符 vs final_prompt 513 字符"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['主体', '材质与细节', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "513 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 13.9,
+      "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e07-format-t\nxt/20261207133726-木桌上的旧怀表.txt\n提示词 513 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e08-format-json",
+      "focus": "json 结构完整可解析",
+      "tags": [
+        "format",
+        "json"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "json",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 453,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e08-format-json/20261207133740-凌晨便利店货架.json"
+        },
+        {
+          "name": "A9 json 结构完整",
+          "ok": true,
+          "detail": "字段齐全且 sections 为 5 项"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "453 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 12.0,
+      "stdout_tail": "│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e08-format-j\nson/20261207133740-凌晨便利店货架.json\n提示词 453 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e09-filename-custom",
+      "focus": "自定义文件名模板渲染",
+      "tags": [
+        "filename"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 476,
+      "dimensions": [
+        "老式电话亭",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e09-filename-custom/default-20261207-雨中的老电话亭.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['老式电话亭', '材质与细节', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "476 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 16.3,
+      "stdout_tail": "连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e09-filename\n-custom/default-20261207-雨中的老电话亭.md\n提示词 476 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e10-effort-medium",
+      "focus": "medium 档",
+      "tags": [
+        "effort",
+        "medium"
+      ],
+      "mode": "auto",
+      "effort": "medium",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 540,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e10-effort-medium/20261207133808-山谷晨炊.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "540 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 17.0,
+      "stdout_tail": "│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e10-effort-m\nedium/20261207133808-山谷晨炊.md\n提示词 540 字符｜模型 MiniMax-M4｜思考深度 medium",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e11-effort-high",
+      "focus": "high 档",
+      "tags": [
+        "effort",
+        "high"
+      ],
+      "mode": "auto",
+      "effort": "high",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 480,
+      "dimensions": [
+        "山间木桥",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e11-effort-high/20261207133825-雪后山间木桥.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['山间木桥', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "480 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 18.0,
+      "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e11-effort-h\nigh/20261207133825-雪后山间木桥.md\n提示词 480 字符｜模型 MiniMax-M4｜思考深度 high",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e12-effort-xhigh",
+      "focus": "xhigh 档",
+      "tags": [
+        "effort",
+        "xhigh"
+      ],
+      "mode": "auto",
+      "effort": "xhigh",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 688,
+      "dimensions": [
+        "黑猫",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e12-effort-xhigh/20261207133843-古董钟柜顶的黑猫.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['黑猫', '材质与细节', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "688 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 21.8,
+      "stdout_tail": "单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e12-effort-x\nhigh/20261207133843-古董钟柜顶的黑猫.md\n提示词 688 字符｜模型 MiniMax-M4｜思考深度 xhigh",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e13-effort-max",
+      "focus": "max 档（最慢）",
+      "tags": [
+        "effort",
+        "max"
+      ],
+      "mode": "auto",
+      "effort": "max",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 685,
+      "dimensions": [
+        "搪瓷杯",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e13-effort-max/20261207133905-冬夜窗台的搪瓷杯.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['搪瓷杯', '材质与细节', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "685 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 71.6,
+      "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e13-effort-m\nax/20261207133905-冬夜窗台的搪瓷杯.md\n提示词 685 字符｜模型 MiniMax-M4｜思考深度 max",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e14-multimodal-one",
+      "focus": "单参考图：思考过程需说明参考图作用",
+      "tags": [
+        "multimodal"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 532,
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e14-multimodal-one/20261207134016-蓝紫旧木椅.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['主体', '材质与细节', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "532 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "思考过程提及参考图"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 16.1,
+      "stdout_tail": "\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e14-multimod\nal-one/20261207134016-蓝紫旧木椅.md\n提示词 532 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e15-multimodal-two",
+      "focus": "双参考图：两张图承担不同作用",
+      "tags": [
+        "multimodal"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 474,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e15-multimodal-two/20261207134033-暖色街角花摊.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "474 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "思考过程提及参考图"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 19.1,
+      "stdout_tail": "│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e15-multimod\nal-two/20261207134033-暖色街角花摊.md\n提示词 474 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e16-zero-info",
+      "focus": "零信息诉求：应选具体日常题材而非套版风光",
+      "tags": [
+        "edge"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 464,
+      "dimensions": [
+        "橘子汽水",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e16-zero-info/20261207134052-窗边橘子汽水.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['橘子汽水', '材质与细节', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "464 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 13.1,
+      "stdout_tail": "   │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e16-zero-inf\no/20261207134052-窗边橘子汽水.md\n提示词 464 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e17-english",
+      "focus": "英文诉求",
+      "tags": [
+        "edge",
+        "language"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 571,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e17-english/20261207134105-凌晨三点的拉面馆.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "571 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 14.6,
+      "stdout_tail": "   │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e17-english/\n20261207134105-凌晨三点的拉面馆.md\n提示词 571 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e18-long-input",
+      "focus": "长输入多约束：比例/时间/禁用项都要落地",
+      "tags": [
+        "edge",
+        "long"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 740,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e18-long-input/20261207134119-旧铺里的老木匠.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['人物', '服装', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "740 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 21.4,
+      "stdout_tail": "   │\n│ 摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e18-long-inp\nut/20261207134119-旧铺里的老木匠.md\n提示词 740 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e19-special-chars",
+      "focus": "引号/百分号/井号/换行等特殊字符",
+      "tags": [
+        "edge",
+        "chars"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 399,
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e19-special-chars/20261207134141-地毯上的棉袜.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['主体', '材质与细节', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "399 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 12.1,
+      "stdout_tail": "\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e19-special-\nchars/20261207134141-地毯上的棉袜.md\n提示词 399 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e20-idea-positive",
+      "focus": "正向 idea 落地为可见元素",
+      "tags": [
+        "idea",
+        "positive"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 620,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e20-idea-positive/20261207134153-午后靠窗的咖啡馆.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "620 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 19.3,
+      "stdout_tail": " 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e20-idea-pos\nitive/20261207134153-午后靠窗的咖啡馆.md\n提示词 620 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e21-idea-negative",
+      "focus": "负向 idea 落地（不凭空加人、不写字）",
+      "tags": [
+        "idea",
+        "negative"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 434,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e21-idea-negative/20261207134212-海边灯塔.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "434 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 11.8,
+      "stdout_tail": " │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e21-idea-neg\native/20261207134212-海边灯塔.md\n提示词 434 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e22-architecture",
+      "focus": "建筑空间维度",
+      "tags": [
+        "subject",
+        "architecture"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 514,
+      "dimensions": [
+        "空间结构",
+        "材料与肌理",
+        "光线与时间",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e22-architecture/20261207134224-白盒美术馆旋梯.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['空间结构', '材料与肌理', '光线与时间', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "514 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 13.2,
+      "stdout_tail": "\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e22-architec\nture/20261207134224-白盒美术馆旋梯.md\n提示词 514 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e23-food",
+      "focus": "食物的可见细节",
+      "tags": [
+        "subject",
+        "food"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 492,
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e23-food/20261207134237-刚出炉的蒜香面包.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['主体', '材质与细节', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "492 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 13.7,
+      "stdout_tail": "      │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e23-food/202\n61207134237-刚出炉的蒜香面包.md\n提示词 492 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e24-macro",
+      "focus": "微距尺度",
+      "tags": [
+        "subject",
+        "macro"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 477,
+      "dimensions": [
+        "主体",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e24-macro/20261207134251-蜜蜂停在三叶草上.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['主体', '材质与细节', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "477 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 16.7,
+      "stdout_tail": "     │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e24-macro/20\n261207134251-蜜蜂停在三叶草上.md\n提示词 477 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e25-night",
+      "focus": "夜景",
+      "tags": [
+        "subject",
+        "night"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 499,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e25-night/20261207134308-凌晨高架.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "499 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 13.8,
+      "stdout_tail": "         │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e25-night/20\n261207134308-凌晨高架.md\n提示词 499 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e26-underwater",
+      "focus": "水下光衰减",
+      "tags": [
+        "subject",
+        "underwater"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 530,
+      "dimensions": [
+        "神仙鱼",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e26-underwater/20261207134321-珊瑚礁里的神仙鱼.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['神仙鱼', '材质与细节', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "530 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 13.6,
+      "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e26-underwat\ner/20261207134321-珊瑚礁里的神仙鱼.md\n提示词 530 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e27-abstract",
+      "focus": "图形抽象",
+      "tags": [
+        "subject",
+        "abstract"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 594,
+      "dimensions": [
+        "形态与结构",
+        "色彩关系",
+        "材质质感",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e27-abstract/20261207142238-冷灰与暖铜的流体.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['形态与结构', '色彩关系', '材质质感', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "594 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 58.8,
+      "stdout_tail": "  │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e27-abstract\n/20261207142238-冷灰与暖铜的流体.md\n提示词 594 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e28-crowd",
+      "focus": "群像与空间",
+      "tags": [
+        "subject",
+        "crowd"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 740,
+      "dimensions": [
+        "场景层次",
+        "光线与时间",
+        "画面元素",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e28-crowd/20261207142337-教堂管风琴现场.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "740 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 28.3,
+      "stdout_tail": "      │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e28-crowd/20\n261207142337-教堂管风琴现场.md\n提示词 740 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e29-wildlife",
+      "focus": "野生动物毛发与环境",
+      "tags": [
+        "subject",
+        "wildlife"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 705,
+      "dimensions": [
+        "雪豹",
+        "材质与细节",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e29-wildlife/20261207142405-岩上歇息的雪豹.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['雪豹', '材质与细节', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "705 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 42.0,
+      "stdout_tail": "   │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e29-wildlife\n/20261207142405-岩上歇息的雪豹.md\n提示词 705 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stderr_tail": ""
+    },
+    {
+      "id": "e30-motion",
+      "focus": "高动态瞬间",
+      "tags": [
+        "subject",
+        "motion"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 573,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e30-motion/20261207142447-斜坡腾空少年.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 是否出现在交付物中"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['人物', '服装', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "573 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 26.9,
+      "stdout_tail": "     │\n│ 段名标签泄漏         │ pass │          │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e30-motion/2\n0261207142447-斜坡腾空少年.md\n提示词 573 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stderr_tail": ""
+    }
+  ]
+}
