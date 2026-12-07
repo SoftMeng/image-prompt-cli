@@ -102,8 +102,8 @@ def resolve_reasoning_effort(
     cli_value: str = "",
     explicit: Path | None = None,
     environ: dict[str, str] | None = None,
-) -> str:
-    """思考深度：命令行优先，其次 .env/env 变量，缺省 low。"""
+) -> str | None:
+    """思考深度：命令行优先，其次 .env/env 变量，缺省 low；none 表示不向端点发送该字段。"""
     env = os.environ if environ is None else environ
     candidates: list[tuple[str, str]] = []
     if cli_value.strip():
@@ -129,4 +129,4 @@ def resolve_reasoning_effort(
             f"{origin} 的 reasoning_effort 取值非法：{value}"
             f"（可选 {'/'.join(REASONING_EFFORTS)}）"
         )
-    return value
+    return None if value == "none" else value

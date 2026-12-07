@@ -11,7 +11,7 @@
 | `--output-filename-format` | 字符串 | 否 | `${yyyyMMddHHmmss}-${desc}` | 见下方占位符 |
 | `--idea` | 字符串 | 否 | 空 | 意图澄清，注入 user prompt；含多样性类关键词时会影响模式路由 |
 | `--mode` | 枚举 | 否 | 空 | 强制指定模式，缺省按关键词自动路由 |
-| `--reasoning-effort` | 枚举 | 否 | `low` | 模型思考深度 `low/medium/high/xhigh/max`。优先级：命令行 > `MY_REASONING_EFFORT` > `.env` 同名变量 > `low`。**生效取值**非法 → 退出码 2；低优先级来源里的非法取值被忽略（命令行的显式值优先，不阻塞运行） |
+| `--reasoning-effort` | 枚举 | 否 | `low` | 模型思考深度 `low/medium/high/xhigh/max/none`。`none` 不向端点发送该字段（如 M3 无需此参数）。优先级：命令行 > `MY_REASONING_EFFORT` > `.env` 同名变量 > `low`。**生效取值**非法 → 退出码 2；低优先级来源里的非法取值被忽略（命令行的显式值优先，不阻塞运行） |
 | `--env-file` | 路径 | 否 | 空 | 额外的 .env 文件，指定后不再回退候选路径 |
 | `--seed` | 整数 | 否 | 空 | 随机种子，复现 multi-shot 抽样与 rag 兜底抽样 |
 | `--dry-run` | 开关 | 否 | 关 | 只打印模式、命中依据与完整提示词，不调用模型 |

@@ -43,7 +43,7 @@ def generate(
     idea: str = typer.Option("", "--idea", help="意图澄清，例如让模型自由设计、增加多样性"),
     mode: str = typer.Option("", "--mode", help="强制指定模式，缺省按关键词自动路由"),
     reasoning_effort: str = typer.Option(
-        "", "--reasoning-effort", help="模型思考深度：low/medium/high/xhigh/max，缺省 low"
+        "", "--reasoning-effort", help="模型思考深度：low/medium/high/xhigh/max/none，none 不发送该字段，缺省 low"
     ),
     env_file: Path = typer.Option(None, "--env-file", help="额外的 .env 文件路径"),
     seed: int = typer.Option(None, "--seed", help="随机种子，用于复现抽样"),
@@ -103,7 +103,7 @@ def generate(
     console.print(
         f"[cyan]模式[/cyan] {prepared.route.mode}（{prepared.route.source}）"
         f"{'｜命中：' + '、'.join(prepared.route.matched) if prepared.route.matched else ''}"
-        f"｜[cyan]思考深度[/cyan] {effort}"
+        f"｜[cyan]思考深度[/cyan] {effort or 'none（不发送）'}"
     )
     if prepared.samples:
         console.print(
@@ -156,7 +156,7 @@ def generate(
     console.print(f"[green]交付物[/green] {result.output_path}")
     console.print(
         f"[dim]提示词 {len(result.doc.final_prompt)} 字符｜模型 {result.meta['model']}"
-        f"｜思考深度 {result.meta['reasoning_effort']}[/dim]"
+        f"｜思考深度 {result.meta['reasoning_effort'] or 'none'}[/dim]"
     )
     raise typer.Exit(EXIT_OK)
 

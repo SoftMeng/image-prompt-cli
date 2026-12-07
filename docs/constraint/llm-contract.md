@@ -12,7 +12,7 @@
 
 | 字段 | 取值 | 说明 |
 |---|---|---|
-| `reasoning_effort` | `low` / `medium` / `high` / `xhigh` / `max` | 缺省 `low`。实测 MiniMax-M4 / M3 接受并严格校验这五个值，非法值返回 400 |
+| `reasoning_effort` | `low` / `medium` / `high` / `xhigh` / `max` / 不发送 | 缺省 `low`。`none` 档不发送该字段（M3 等不需要此参数的端点）。实测 MiniMax-M4 / M3 接受并严格校验前五个值，非法值返回 400 |
 | `reasoning_split` | `true` | 推理内容进 `reasoning_content`，`content` 不再带 `<think>` 前缀，JSON 解析更干净。M4 必须为 true 或省略，传 false 返回 400 |
 
 不传 `reasoning_effort` 时模型按最大深度思考——显式传 `low` 是真实的成本与时延杠杆。同题实测（M4）：`low` 13.6s / 451 字符，`max` 44.4s / 610 字符。
@@ -66,4 +66,4 @@
 2. `.env` 文件，候选顺序：显式 `--env-file` → 可执行文件同目录 → 当前工作目录
 3. 三者缺任一 → 配置错误，退出码 2
 
-思考深度单独解析（`resolve_reasoning_effort`）：命令行 `--reasoning-effort` → 环境变量 `MY_REASONING_EFFORT` → `.env` 同名变量 → `low`。取值不在 `low/medium/high/xhigh/max` 内 → 配置错误，退出码 2。
+思考深度单独解析（`resolve_reasoning_effort`）：命令行 `--reasoning-effort` → 环境变量 `MY_REASONING_EFFORT` → `.env` 同名变量 → `low`。取值不在 `low/medium/high/xhigh/max/none` 内 → 配置错误，退出码 2；`none` 解析为 `None`，请求体不含该字段，`request.json`/`meta` 回显 `null`。

@@ -7,7 +7,7 @@ MODEL_API_KEY = "MY_OPENAI_API_KEY"
 MODEL_NAME = "MY_OPENAI_MODEL_NAME"
 
 REASONING_EFFORT = "MY_REASONING_EFFORT"
-REASONING_EFFORTS: tuple[str, ...] = ("low", "medium", "high", "xhigh", "max")
+REASONING_EFFORTS: tuple[str, ...] = ("low", "medium", "high", "xhigh", "max", "none")
 DEFAULT_REASONING_EFFORT = "low"
 
 REQUIRED_MODEL_VARS: tuple[str, ...] = (MODEL_BASE_URL, MODEL_API_KEY, MODEL_NAME)

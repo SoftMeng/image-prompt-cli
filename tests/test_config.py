@@ -152,10 +152,11 @@ def test_resolve_reasoning_effort_prefers_cli_over_environ(tmp_path):
 
 
 def test_resolve_reasoning_effort_accepts_every_allowed_value(tmp_path):
-    """五个合法取值都能解析。"""
+    """合法取值都能解析；none 归一为 None（不发送该字段）。"""
     env_file = write_effort_env(tmp_path / ".env")
     for value in REASONING_EFFORTS:
-        assert resolve_reasoning_effort(value, explicit=env_file, environ={}) == value
+        effort = resolve_reasoning_effort(value, explicit=env_file, environ={})
+        assert effort == (None if value == "none" else value)
 
 
 def test_resolve_reasoning_effort_rejects_invalid_cli_value(tmp_path):

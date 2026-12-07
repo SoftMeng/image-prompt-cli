@@ -82,3 +82,14 @@ def test_default_reasoning_effort_is_low(
 
     assert result.exit_code == 0
     assert llm_stub.calls[0]["body"]["reasoning_effort"] == "low"
+
+
+def test_reasoning_effort_none_omits_field(
+    runner, tmp_path, env_file, llm_stub, make_doc_payload, dumps
+):
+    """--reasoning-effort none 时请求体不含 reasoning_effort 字段。"""
+    llm_stub.queue(dumps(make_doc_payload()))
+    result = invoke(runner, tmp_path, env_file, "--reasoning-effort", "none")
+
+    assert result.exit_code == 0
+    assert "reasoning_effort" not in llm_stub.calls[0]["body"]

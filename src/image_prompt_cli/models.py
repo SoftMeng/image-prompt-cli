@@ -105,7 +105,7 @@ class RequestSpec:
     idea: str = ""
     mode: str = ""
     seed: int | None = None
-    reasoning_effort: str = "low"
+    reasoning_effort: str | None = "low"
 
 
 @dataclass
