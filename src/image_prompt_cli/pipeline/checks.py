@@ -15,6 +15,11 @@ PORTRAIT_DIMENSIONS = ("人物", "portrait")
 # 摄影语境的“光圈”才算技法词（“灯罩投下暖黄色光圈”是视觉描述）
 APERTURE_PATTERN = re.compile(r"光圈\s*[fF\d]|[大小收开调]\s*光圈")
 
+# 段名标签泄漏：JSON 段落名被照搬进提示词正文（“场景层次：…”）
+LABEL_LEAK_PATTERN = re.compile(
+    r"(人物|服装|环境|构图镜头|氛围质感|场景层次|光线与时间|画面元素|空间结构|材料与肌理|材质与细节|色彩关系|材质质感|形态与结构|主体)\s*[：:]"
+)
+
 FACE_BLACKLIST: tuple[str, ...] = (
     "腮红",
     "胭脂",
@@ -113,6 +118,15 @@ def run_checks(doc: PromptDoc, *, has_sample: bool, request_text: str = "") -> l
             "摄影技法词·光圈参数",
             "warn" if aperture else "pass",
             "、".join(aperture),
+        )
+    )
+
+    labels = sorted(set(LABEL_LEAK_PATTERN.findall(prompt)))
+    results.append(
+        CheckResult(
+            "段名标签泄漏",
+            "warn" if labels else "pass",
+            "、".join(label + "：" for label in labels),
         )
     )
 

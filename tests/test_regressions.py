@@ -224,3 +224,40 @@ def test_user_pasted_sample_counts_as_sample(tmp_path):
 
     assert prepared.samples == []
     assert has_user_sample(prepared.request.input)
+
+
+def test_dimension_label_leak_warns():
+    """段名标签被照搬进 final_prompt 要告警。"""
+    doc = PromptDoc.model_validate(
+        {
+            "title": "t",
+            "thinking": "x",
+            "sections": [
+                {"name": name, "content": "a"} for name in ("场景层次", "光线与时间", "画面元素", "构图镜头", "氛围质感")
+            ],
+            "final_prompt": "场景层次：一条银杏大道向远处延伸，光线与时间：深秋午后",
+        }
+    )
+
+    results = {check.name: check for check in run_checks(doc, has_sample=False)}
+
+    assert results["段名标签泄漏"].level == "warn"
+    assert "场景层次" in results["段名标签泄漏"].detail
+
+
+def test_prose_with_colon_not_from_dimensions_passes():
+    """正文里的普通冒号句不触发段名标签告警。"""
+    doc = PromptDoc.model_validate(
+        {
+            "title": "t",
+            "thinking": "x",
+            "sections": [
+                {"name": name, "content": "a"} for name in ("人物", "服装", "环境", "构图镜头", "氛围质感")
+            ],
+            "final_prompt": "她记住这句话：安静地走，别回头",
+        }
+    )
+
+    results = {check.name: check for check in run_checks(doc, has_sample=False)}
+
+    assert results["段名标签泄漏"].level == "pass"
