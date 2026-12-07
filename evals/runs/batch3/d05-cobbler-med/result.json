@@ -1,0 +1,22 @@
+{
+  "id": "d05-cobbler-med",
+  "subject_type": "人像",
+  "focus": "effort 配对组：medium 的取舍质量",
+  "expect_dimensions": [
+    "人物",
+    "服装",
+    "环境",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "portrait",
+    "pair",
+    "medium"
+  ],
+  "mode_requested": "",
+  "effort": "medium",
+  "status": "failed",
+  "elapsed": 49.0,
+  "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+}

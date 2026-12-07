@@ -1,0 +1,9 @@
+{
+  "input": "地铁站台，列车刚驶离，灯光延伸进隧道深处",
+  "idea": "",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "low"
+}

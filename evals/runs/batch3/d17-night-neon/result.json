@@ -1,0 +1,22 @@
+{
+  "id": "d17-night-neon",
+  "subject_type": "夜景",
+  "focus": "彩色光源（霓虹）在湿地面上的倒影与色偏，会不会写成抽象的“赛博感”",
+  "expect_dimensions": [
+    "场景层次",
+    "光线与时间",
+    "画面元素",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "night",
+    "scene",
+    "low"
+  ],
+  "mode_requested": "",
+  "effort": "low",
+  "status": "failed",
+  "elapsed": 48.1,
+  "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "d22-train-snow",
+  "subject_type": "交通场景",
+  "focus": "运动载体与冷暖对比；雪的质感是否会退化成“白雪皑皑”",
+  "expect_dimensions": [
+    "场景层次",
+    "光线与时间",
+    "画面元素",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "traffic",
+    "scene",
+    "low"
+  ],
+  "mode_requested": "",
+  "effort": "low",
+  "status": "failed",
+  "elapsed": 37.0,
+  "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+}

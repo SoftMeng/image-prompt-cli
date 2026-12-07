@@ -1,0 +1,16 @@
+{
+  "id": "d10-fewshot-ferry",
+  "subject_type": "样本模仿",
+  "focus": "用户贴样本路径：输入含完整英文样本，产出应跟随样本语种与骨架，主题替换为渡轮码头",
+  "expect_dimensions": null,
+  "tags": [
+    "mimic",
+    "few-shot",
+    "low"
+  ],
+  "mode_requested": "few-shot",
+  "effort": "low",
+  "status": "failed",
+  "elapsed": 22.9,
+  "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+}

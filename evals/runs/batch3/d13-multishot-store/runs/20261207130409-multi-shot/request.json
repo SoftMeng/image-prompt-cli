@@ -1,0 +1,9 @@
+{
+  "input": "多样本随机抽取模仿：雪夜里亮着灯的便利店",
+  "idea": "",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 42,
+  "reasoning_effort": "low"
+}

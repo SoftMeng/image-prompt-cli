@@ -1,0 +1,15 @@
+{
+  "id": "d11-rag-bookstore",
+  "subject_type": "检索增强",
+  "focus": "英文诉求让 BM25 真实命中（batch1 的 rag 全部退化为随机抽样）；检索到的样本是否真的被吸收",
+  "expect_dimensions": null,
+  "tags": [
+    "rag",
+    "low"
+  ],
+  "mode_requested": "rag",
+  "effort": "low",
+  "status": "failed",
+  "elapsed": 56.3,
+  "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+}

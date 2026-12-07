@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
 from image_prompt_cli.config import resolve_config, resolve_reasoning_effort
-from image_prompt_cli.llm.client import LLMError
+from image_prompt_cli.llm.client import LLMError, LLMTimeout, LLMUnavailable
 from image_prompt_cli.models import RequestSpec
 from image_prompt_cli.pipeline.run import RunError, execute, prepare
 
@@ -60,6 +60,15 @@ def run_case(case: dict, batch_dir: Path, config) -> dict:
     try:
         prepared = prepare(request)
         result = execute(prepared, config)
+    except (LLMUnavailable, LLMTimeout) as exc:
+        record.update(
+            {
+                "status": "endpoint_unavailable",
+                "elapsed": round(time.time() - started, 1),
+                "error": f"{type(exc).__name__}: {exc}",
+            }
+        )
+        return record
     except (RunError, LLMError, ValueError) as exc:
         record.update(
             {
@@ -112,6 +121,7 @@ def main() -> int:
 
     config = resolve_config()
     records: list[dict] = []
+    aborted = ""
     for index, case in enumerate(cases, 1):
         print(f"[{index}/{len(cases)}] {case['id']} …", flush=True)
         record = run_case(case, batch_dir, config)
@@ -125,6 +135,10 @@ def main() -> int:
             f"｜{record.get('prompt_chars', 0)} 字符"
             f"｜维度 {record.get('dimensions')}"
         )
+        if record["status"] == "endpoint_unavailable":
+            aborted = record.get("error", "")
+            print(f"[中止] 端点不可用，剩余 {len(cases) - index} 例跳过：{aborted}")
+            break
 
     index = {
         "batch": batch,
@@ -132,6 +146,8 @@ def main() -> int:
         "model": config.model,
         "base_url": config.base_url,
         "case_count": len(records),
+        "planned_count": len(cases),
+        "aborted": aborted,
         "ok": sum(1 for record in records if record["status"] == "ok"),
         "failed": sum(1 for record in records if record["status"] != "ok"),
         "total_elapsed": round(sum(record.get("elapsed", 0) for record in records), 1),

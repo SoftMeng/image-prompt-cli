@@ -1,0 +1,22 @@
+{
+  "id": "d14-xiezhen-film",
+  "subject_type": "人像写真",
+  "focus": "与 c03 硬朗直闪对照：同一模式内的柔和美学方向；idea 的“十六岁夏天”能否落到校服/光线/空气感",
+  "expect_dimensions": [
+    "人物",
+    "服装",
+    "环境",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "portrait",
+    "xiezhen",
+    "medium"
+  ],
+  "mode_requested": "xiezhen",
+  "effort": "medium",
+  "status": "failed",
+  "elapsed": 47.6,
+  "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+}

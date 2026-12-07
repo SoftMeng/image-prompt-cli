@@ -1,0 +1,22 @@
+{
+  "id": "d07-museum-atrium",
+  "subject_type": "建筑空间",
+  "focus": "建筑空间维度行首次实战：光柱能否落到具体表面；无人场景的克制",
+  "expect_dimensions": [
+    "空间结构",
+    "材料与肌理",
+    "光线与时间",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "space",
+    "no-person",
+    "low"
+  ],
+  "mode_requested": "",
+  "effort": "low",
+  "status": "failed",
+  "elapsed": 54.4,
+  "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+}

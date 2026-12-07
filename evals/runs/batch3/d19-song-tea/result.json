@@ -1,0 +1,22 @@
+{
+  "id": "d19-song-tea",
+  "subject_type": "国风静物",
+  "focus": "传统器物与动作瞬间；“宋代”会不会被写成空泛古风词",
+  "expect_dimensions": [
+    "主体",
+    "材质与细节",
+    "环境",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "culture",
+    "still",
+    "low"
+  ],
+  "mode_requested": "",
+  "effort": "low",
+  "status": "failed",
+  "elapsed": 45.0,
+  "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "d23-wilderness-storm",
+  "subject_type": "荒野场景",
+  "focus": "压抑天气的情绪表达：风的方向感、云的压迫感能否落成可见证据",
+  "expect_dimensions": [
+    "场景层次",
+    "光线与时间",
+    "画面元素",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "wilderness",
+    "scene",
+    "low"
+  ],
+  "mode_requested": "",
+  "effort": "low",
+  "status": "failed",
+  "elapsed": 15.2,
+  "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+}

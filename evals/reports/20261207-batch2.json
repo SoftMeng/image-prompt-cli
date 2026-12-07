@@ -44,7 +44,8 @@
     "b_repeated_rule_violation": false,
     "c_dimension_split_invalid": false,
     "triggered": false,
-    "decision": "提示词包不动；检查器误报 3 处已修（非调参）；候选修复见 md 报告第七节"
+    "decision": "提示词包不动；检查器误报 3 处已修（非调参）；候选修复见 md 报告第七节",
+    "note": "最高频缺陷 4/40（初稿误记 3/40），仍低于 8/40 门槛"
   },
   "checker_fixes": [
     "PERSON_INTENT 补职业词（匠/师/者/工/员等）——d04/d05/d06/d24 误报消除",
@@ -64,11 +65,13 @@
       "cases": [
         "d02-ginkgo-med",
         "d14-xiezhen-film",
-        "c07-minimal-cup"
+        "c07-minimal-cup",
+        "c03-portrait-editorial"
       ],
-      "frequency": "3/40",
+      "frequency": "4/40",
       "attribution": "base.md 契约未禁止段落名出现在 final_prompt 内",
-      "action": "候选修复#1，未达 8/40 门槛，待批"
+      "action": "候选修复#1，未达 8/40 门槛，待批",
+      "note": "初稿记为 3/40，机械扫描复查发现 c03 亦存在泄漏，已更正"
     },
     {
       "id": 2,

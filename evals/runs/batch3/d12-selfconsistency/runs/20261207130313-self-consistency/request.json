@@ -1,0 +1,9 @@
+{
+  "input": "黄昏天台上的女孩，别保守，给我三路径选最出彩的",
+  "idea": "",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "low"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "d08-library-reading",
+  "subject_type": "建筑空间",
+  "focus": "室内陈设密度控制：物件多而不乱",
+  "expect_dimensions": [
+    "空间结构",
+    "材料与肌理",
+    "光线与时间",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "tags": [
+    "space",
+    "interior",
+    "low"
+  ],
+  "mode_requested": "",
+  "effort": "low",
+  "status": "failed",
+  "elapsed": 33.2,
+  "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+}

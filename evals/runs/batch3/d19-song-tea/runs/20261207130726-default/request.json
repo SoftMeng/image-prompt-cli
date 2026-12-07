@@ -1,0 +1,9 @@
+{
+  "input": "宋代点茶，茶筅击打茶沫的瞬间",
+  "idea": "",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "low"
+}

@@ -1,0 +1,9 @@
+{
+  "input": "极简：一只白瓷杯放在窗台上，柔和的侧光",
+  "idea": "",
+  "input_images": [],
+  "output_format": "md",
+  "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+  "seed": 7,
+  "reasoning_effort": "high"
+}

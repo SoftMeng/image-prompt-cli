@@ -16,7 +16,7 @@ import httpx
 from image_prompt_cli.models import LLMConfig
 
 _ACCESS_DENIED = ("401", "403", "access denied", "forbidden", "unauthorized", "not authorized")
-_QUOTA_EXHAUSTED = ("2056", "用量上限", "quota", "insufficient", "余额不足")
+_QUOTA_EXHAUSTED = ("2056", "用量上限", "quota", "insufficient", "余额不足", "token plan")
 _RATE_LIMITED = ("429", "rate limit", "ratelimit", "too many requests")
 _UNSUPPORTED_FIELDS = (
     "response_format",
@@ -136,6 +136,8 @@ class LLMClient:
                         break
                     raise LLMError(f"端点拒绝请求（400）：{message}")
                 if response.status_code == 429 or self._matches(message, _RATE_LIMITED):
+                    if self._matches(message, _QUOTA_EXHAUSTED):
+                        raise LLMUnavailable(f"额度耗尽：{message}")
                     self._backoff()
                     break
                 if response.status_code >= 500:

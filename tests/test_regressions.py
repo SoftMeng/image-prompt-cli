@@ -261,3 +261,20 @@ def test_prose_with_colon_not_from_dimensions_passes():
     results = {check.name: check for check in run_checks(doc, has_sample=False)}
 
     assert results["段名标签泄漏"].level == "pass"
+
+
+def test_quota_exhaustion_429_raises_unavailable_without_retry(http_script, fake_config):
+    """额度耗尽（429 + 2056/用量上限）立即报不可用，不做无意义重试。"""
+    from image_prompt_cli.llm.client import LLMClient, LLMUnavailable
+
+    http_script.queue(
+        http_script.error(429, "已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)")
+    )
+    client = LLMClient(fake_config)
+    try:
+        with pytest.raises(LLMUnavailable):
+            client.chat("系统", "用户")
+    finally:
+        client.close()
+
+    assert http_script.call_count == 1

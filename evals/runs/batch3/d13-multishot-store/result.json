@@ -1,0 +1,16 @@
+{
+  "id": "d13-multishot-store",
+  "subject_type": "样本模仿",
+  "focus": "换 seed 验证 c10 的长度超样本问题是否复现；语种是否跟随样本",
+  "expect_dimensions": null,
+  "tags": [
+    "mimic",
+    "multi-shot",
+    "low"
+  ],
+  "mode_requested": "multi-shot",
+  "effort": "low",
+  "status": "failed",
+  "elapsed": 39.2,
+  "error": "LLMError: 调用失败：429 已达到 Token Plan 用量上限：请升级 Token Plan 套餐或购买积分补充用量。 (2056)"
+}
