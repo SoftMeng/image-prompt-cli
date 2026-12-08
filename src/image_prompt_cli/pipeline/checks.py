@@ -9,7 +9,10 @@ from image_prompt_cli.models import ELEMENT_COUNT, CheckResult, PromptDoc
 HARD_LIMIT = 4000
 
 # 诉求里出现这些词，才算有明确的人像意图
-PERSON_INTENT = re.compile(r"人|男|女|孩|少年|少女|模特|肖像|角色|脸|妆|发型|身体|背影|情侣|匠|师|者|工|员|老人|摊主|店主|骑手|司机|舞者|运动员")
+PERSON_INTENT = re.compile(
+    r"人|男|女|孩|少年|少女|模特|肖像|角色|脸|妆|发型|身体|背影|情侣|匠|师|者|工|员|老人|摊主|店主|骑手|司机|舞者|运动员"
+    r"|\b(woman|women|man|men|girl|boys?|lady|ladies|female|male|model|person|people|bride|groom|dancer)\b"
+)
 PORTRAIT_DIMENSIONS = ("人物", "portrait")
 
 # 摄影语境的“光圈”才算技法词（“灯罩投下暖黄色光圈”是视觉描述）

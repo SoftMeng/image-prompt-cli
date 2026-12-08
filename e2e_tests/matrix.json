@@ -488,5 +488,19 @@
     "has_sample_context": false,
     "tags": ["subject", "portrait", "night", "neon", "english"],
     "focus": "霓虹夜景 + 高对比未来感：亮面皮革与拉链材质反光、彩光对撞照明，抽象姿态词是否转译成具体动作"
+  },
+  {
+    "id": "e36-lollipop-street",
+    "input": "photograph of an asian woman with fair skin and long,wavy black hair,standing outdoors on a tiled pavement,she is holding a large,colorful,swirl-patterned lollipop with yellow,green,and red stripes in her right hand,close to her mouth,she is wearing a dark blue,knitted cardigan with a zipper and a black top underneath,her eyes are slightly almond-shaped,and she has light makeup with pinkish-red lipstick,she is looking slightly to the left with a subtle smile,a small,simple silver stud earring is visible in her left ear,the background consists of grey and beige tiles,",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+    "input_images": [],
+    "expect_ref_image": false,
+    "has_sample_context": false,
+    "tags": ["subject", "portrait", "outdoor", "english", "prop"],
+    "focus": "彩色道具主体（旋纹棒棒糖）+ 粗针织开衫纹理 + 户外散射光 + 视线偏离镜头与微表情"
   }
 ]

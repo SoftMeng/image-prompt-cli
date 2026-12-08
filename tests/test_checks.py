@@ -153,6 +153,30 @@ def test_person_dimension_passes_when_request_mentions_person(make_doc):
     assert item is None or item.level == "pass"
 
 
+def test_person_dimension_passes_for_english_person_request(make_doc):
+    """英文诉求提到人物时不误报。"""
+    results = run_checks(
+        make_doc(),
+        has_sample=False,
+        request_text="photograph of an asian woman holding a lollipop on a tiled pavement",
+    )
+    item = next((one for one in results if one.name == "维度与题材匹配"), None)
+    assert item is None or item.level == "pass"
+
+
+def test_person_dimension_warns_for_english_non_person_request(make_doc):
+    """英文诉求无人像词时仍应告警。"""
+    item = find(
+        run_checks(
+            make_doc(),
+            has_sample=False,
+            request_text="a ceramic bowl on a wooden table, soft daylight",
+        ),
+        "维度与题材匹配",
+    )
+    assert item.level == "warn"
+
+
 def test_dimension_match_passes_without_person_dimension(make_doc):
     """产出不含人物维度时该项判 pass。"""
     doc = make_doc(sections=CUSTOM_SECTIONS)
