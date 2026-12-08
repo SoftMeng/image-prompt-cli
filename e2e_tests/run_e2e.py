@@ -216,6 +216,36 @@ def run_case(case: dict, keep: bool) -> dict:
     return result
 
 
+def build_summary(matrix_cases: list[dict], aborted: str) -> dict:
+    """summary 由工作区逐例 result.json 派生，--only 补跑不会丢掉既有记录。"""
+    previous: dict = {}
+    summary_path = WORKSPACE / "summary.json"
+    if summary_path.is_file():
+        previous = json.loads(summary_path.read_text(encoding="utf-8"))
+    results: list[dict] = []
+    for case in matrix_cases:
+        path = WORKSPACE / case["id"] / "result.json"
+        if path.is_file():
+            results.append(json.loads(path.read_text(encoding="utf-8")))
+    summary = {
+        "suite": "e2e",
+        "created_at": datetime.now().isoformat(timespec="seconds"),
+        "model": os.environ.get("MY_OPENAI_MODEL_NAME", ""),
+        "base_url": os.environ.get("MY_OPENAI_PROXY_URL", ""),
+        "planned": len(matrix_cases),
+        "executed": len(results),
+        "passed": sum(1 for item in results if item["passed"]),
+        "failed": sum(1 for item in results if not item["passed"]),
+        "aborted": aborted,
+        "assertions": 12,
+        "assertions_executed": sum(len(item["checks"]) for item in results),
+        "results": results,
+    }
+    if previous.get("model_note"):
+        summary["model_note"] = previous["model_note"]
+    return summary
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="image-prompt-cli e2e 验收测试")
     parser.add_argument("--only", default="", help="只跑指定用例 id，逗号分隔")
@@ -229,6 +259,7 @@ def main() -> int:
         return 2
 
     cases = load_matrix()
+    matrix_cases = cases
     if args.only:
         wanted = {item.strip() for item in args.only.split(",") if item.strip()}
         cases = [case for case in cases if case["id"] in wanted]
@@ -237,12 +268,10 @@ def main() -> int:
         return 2
 
     WORKSPACE.mkdir(parents=True, exist_ok=True)
-    results: list[dict] = []
     aborted = ""
     for index, case in enumerate(cases, 1):
         print(f"[{index}/{len(cases)}] {case['id']} …", flush=True)
         result = run_case(case, args.keep)
-        results.append(result)
         failed = [item["name"] for item in result["checks"] if not item["ok"]]
         status = "PASS" if result["passed"] else "FAIL"
         print(
@@ -254,19 +283,7 @@ def main() -> int:
             print(f"[中止] 端点不可用，剩余 {len(cases) - index} 例跳过")
             break
 
-    summary = {
-        "suite": "e2e",
-        "created_at": datetime.now().isoformat(timespec="seconds"),
-        "model": os.environ.get("MY_OPENAI_MODEL_NAME", ""),
-        "base_url": os.environ.get("MY_OPENAI_PROXY_URL", ""),
-        "planned": len(cases),
-        "executed": len(results),
-        "passed": sum(1 for item in results if item["passed"]),
-        "failed": sum(1 for item in results if not item["passed"]),
-        "aborted": aborted,
-        "assertions": 12,
-        "results": results,
-    }
+    summary = build_summary(matrix_cases, aborted)
     (WORKSPACE / "summary.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8"
     )

@@ -418,5 +418,19 @@
     "has_sample_context": false,
     "tags": ["subject", "motion"],
     "focus": "高动态瞬间"
+  },
+  {
+    "id": "e31-fineart-portrait",
+    "input": "Cinematic fine-art portrait, half-body framing from just above the navel upward, one narrow light beam, half face sunk in shadow. Cold white skin tones, hyper-detailed skin texture, shallow depth of field, painterly expressive brushwork along the light-dark boundary, vertical long-scroll framing, film still quality, native photographic realism, no over-smoothed beauty retouching.\n\n角色与面部细节 一名年轻亚洲女性，同一张脸，冷白细腻肌肤，五官精致立体，高颧骨，尖下巴，下颌线紧致清晰；细长眉形，眉心微收；眼尾上扬的黑色细长眼线，哑光深色眼影，眼底一点冷调高光；双唇烈焰正红，唇线锐利，唇面水润高光，中央一道镜面反光；皮肤冷白半哑光，可见细微毛孔与粉质底妆纹理。表情清冷疏离，嘴唇微启；身材纤细，腰线极窄，腹部平坦紧实。\n\n发型 乌黑垂直长发，自然重力垂落无风；一侧发丝贴面颊垂下，另一侧发束越过肩头垂到胸前，发丝根根分明，末端略散。\n\n穿搭 黑色贴身吊带衫，细肩带，贴合胸腰轮廓；衣料哑光带一点丝光反射的弹力面料；露出锁骨、肩颈、双臂与腰侧。\n\n姿态 侧坐在一张看不见的矮台边缘，双腿并拢斜向画面右侧，一只手臂撑在身后支撑身体，另一只手抬起，用指尖轻触自己的下唇，睫毛低垂，头略低；窄光束从画面左上方斜落，擦过她的手指、鼻梁与一侧锁骨，手指的影子投在脸颊上。\n\n光影 主光为一道窄束光，从画面左上方倾斜射入，落在左颧骨、鼻梁边缘、唇峰与手指上，形成锐利明暗交界；右侧面部、颈部右侧与身体右侧落入柔和暗部，暗部保留极弱轮廓可辨；黑色衣物在暗部几乎融入背景。\n\n背景与画面限制 背景纯净深黑，边缘渐变到全暗；焦点落在面部与唇部，肩部、发梢末端与腹部边缘逐渐虚化；画面无任何文字、字幕、水印或边框。",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+    "input_images": [],
+    "expect_ref_image": false,
+    "has_sample_context": false,
+    "tags": ["subject", "portrait", "long-spec", "mixed-language"],
+    "focus": "长规格转译：英文提示头 + 中文分段规格，6 段规格压成恒定 5 段要素"
   }
 ]
