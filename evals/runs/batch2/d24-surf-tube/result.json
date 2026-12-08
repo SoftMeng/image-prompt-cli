@@ -83,7 +83,7 @@
       "detail": "诉求未提到人物，产出含人物维度：人物"
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d24-surf-tube/20261207123901-浪管中的冲浪者.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d24-surf-tube/runs/20261207123901-default",
+  "deliverable": "<repo>/evals/runs/batch2/d24-surf-tube/20261207123901-浪管中的冲浪者.md",
+  "run_dir": "<repo>/evals/runs/batch2/d24-surf-tube/runs/20261207123901-default",
   "samples": []
 }

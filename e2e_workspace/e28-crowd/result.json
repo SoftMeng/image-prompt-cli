@@ -27,7 +27,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e28-crowd/20261207142337-教堂管风琴现场.md"
+      "detail": "<repo>/e2e_workspace/e28-crowd/20261207142337-教堂管风琴现场.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -76,6 +76,6 @@
     }
   ],
   "elapsed": 28.3,
-  "stdout_tail": "      │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e28-crowd/20\n261207142337-教堂管风琴现场.md\n提示词 740 字符｜模型 MiniMax-M3｜思考深度 low",
+  "stdout_tail": "      │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e28-crowd/20\n261207142337-教堂管风琴现场.md\n提示词 740 字符｜模型 MiniMax-M3｜思考深度 low",
   "stderr_tail": ""
 }

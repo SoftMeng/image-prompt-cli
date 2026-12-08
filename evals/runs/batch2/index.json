@@ -94,8 +94,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c01-scene-alley/20261207123004-雨后青石巷.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c01-scene-alley/runs/20261207123004-default",
+      "deliverable": "<repo>/evals/runs/batch2/c01-scene-alley/20261207123004-雨后青石巷.md",
+      "run_dir": "<repo>/evals/runs/batch2/c01-scene-alley/runs/20261207123004-default",
       "samples": []
     },
     {
@@ -179,8 +179,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c02-portrait-baseline/20261207123021-旧书店门口的回眸.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c02-portrait-baseline/runs/20261207123021-default",
+      "deliverable": "<repo>/evals/runs/batch2/c02-portrait-baseline/20261207123021-旧书店门口的回眸.md",
+      "run_dir": "<repo>/evals/runs/batch2/c02-portrait-baseline/runs/20261207123021-default",
       "samples": []
     },
     {
@@ -264,8 +264,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c03-portrait-editorial/20261207123037-冷白底直闪皮衣.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c03-portrait-editorial/runs/20261207123037-xiezhen",
+      "deliverable": "<repo>/evals/runs/batch2/c03-portrait-editorial/20261207123037-冷白底直闪皮衣.md",
+      "run_dir": "<repo>/evals/runs/batch2/c03-portrait-editorial/runs/20261207123037-xiezhen",
       "samples": []
     },
     {
@@ -354,8 +354,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c04-still-cat/20261207123100-旧书店窗台橘猫.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c04-still-cat/runs/20261207123100-default",
+      "deliverable": "<repo>/evals/runs/batch2/c04-still-cat/20261207123100-旧书店窗台橘猫.md",
+      "run_dir": "<repo>/evals/runs/batch2/c04-still-cat/runs/20261207123100-default",
       "samples": []
     },
     {
@@ -444,8 +444,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c05-scene-cliff/20261207123115-崖边晚霞.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c05-scene-cliff/runs/20261207123115-default",
+      "deliverable": "<repo>/evals/runs/batch2/c05-scene-cliff/20261207123115-崖边晚霞.md",
+      "run_dir": "<repo>/evals/runs/batch2/c05-scene-cliff/runs/20261207123115-default",
       "samples": []
     },
     {
@@ -534,8 +534,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c06-food-noodle/20261207123126-热气腾腾的拉面.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c06-food-noodle/runs/20261207123126-default",
+      "deliverable": "<repo>/evals/runs/batch2/c06-food-noodle/20261207123126-热气腾腾的拉面.md",
+      "run_dir": "<repo>/evals/runs/batch2/c06-food-noodle/runs/20261207123126-default",
       "samples": []
     },
     {
@@ -624,8 +624,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c07-minimal-cup/20261207123145-窗台白瓷杯.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c07-minimal-cup/runs/20261207123145-default",
+      "deliverable": "<repo>/evals/runs/batch2/c07-minimal-cup/20261207123145-窗台白瓷杯.md",
+      "run_dir": "<repo>/evals/runs/batch2/c07-minimal-cup/runs/20261207123145-default",
       "samples": []
     },
     {
@@ -714,8 +714,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c08-space-rooftop/20261207123204-雨后天台与城市.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c08-space-rooftop/runs/20261207123204-default",
+      "deliverable": "<repo>/evals/runs/batch2/c08-space-rooftop/20261207123204-雨后天台与城市.md",
+      "run_dir": "<repo>/evals/runs/batch2/c08-space-rooftop/runs/20261207123204-default",
       "samples": []
     },
     {
@@ -803,8 +803,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c09-abstract-ink/20261207123222-墨色朱红几何.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c09-abstract-ink/runs/20261207123222-default",
+      "deliverable": "<repo>/evals/runs/batch2/c09-abstract-ink/20261207123222-墨色朱红几何.md",
+      "run_dir": "<repo>/evals/runs/batch2/c09-abstract-ink/runs/20261207123222-default",
       "samples": []
     },
     {
@@ -877,8 +877,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c10-mimic-sample/20261207123238-Dusk Rooftop.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c10-mimic-sample/runs/20261207123238-multi-shot",
+      "deliverable": "<repo>/evals/runs/batch2/c10-mimic-sample/20261207123238-Dusk Rooftop.md",
+      "run_dir": "<repo>/evals/runs/batch2/c10-mimic-sample/runs/20261207123238-multi-shot",
       "samples": [
         "few-shot-example_042"
       ]
@@ -968,8 +968,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d01-ginkgo-low/20261207123252-深秋银杏大道.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d01-ginkgo-low/runs/20261207123252-default",
+      "deliverable": "<repo>/evals/runs/batch2/d01-ginkgo-low/20261207123252-深秋银杏大道.md",
+      "run_dir": "<repo>/evals/runs/batch2/d01-ginkgo-low/runs/20261207123252-default",
       "samples": []
     },
     {
@@ -1057,8 +1057,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d02-ginkgo-med/20261207123305-深秋银杏大道.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d02-ginkgo-med/runs/20261207123305-default",
+      "deliverable": "<repo>/evals/runs/batch2/d02-ginkgo-med/20261207123305-深秋银杏大道.md",
+      "run_dir": "<repo>/evals/runs/batch2/d02-ginkgo-med/runs/20261207123305-default",
       "samples": []
     },
     {
@@ -1146,8 +1146,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d03-ginkgo-high/20261207123321-深秋银杏大道.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d03-ginkgo-high/runs/20261207123321-default",
+      "deliverable": "<repo>/evals/runs/batch2/d03-ginkgo-high/20261207123321-深秋银杏大道.md",
+      "run_dir": "<repo>/evals/runs/batch2/d03-ginkgo-high/runs/20261207123321-default",
       "samples": []
     },
     {
@@ -1235,8 +1235,8 @@
           "detail": "诉求未提到人物，产出含人物维度：人物"
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d04-cobbler-low/20261207123339-老鞋匠修鞋.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d04-cobbler-low/runs/20261207123339-default",
+      "deliverable": "<repo>/evals/runs/batch2/d04-cobbler-low/20261207123339-老鞋匠修鞋.md",
+      "run_dir": "<repo>/evals/runs/batch2/d04-cobbler-low/runs/20261207123339-default",
       "samples": []
     },
     {
@@ -1324,8 +1324,8 @@
           "detail": "诉求未提到人物，产出含人物维度：人物"
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d05-cobbler-med/20261207123356-老鞋匠修鞋.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d05-cobbler-med/runs/20261207123356-default",
+      "deliverable": "<repo>/evals/runs/batch2/d05-cobbler-med/20261207123356-老鞋匠修鞋.md",
+      "run_dir": "<repo>/evals/runs/batch2/d05-cobbler-med/runs/20261207123356-default",
       "samples": []
     },
     {
@@ -1413,8 +1413,8 @@
           "detail": "诉求未提到人物，产出含人物维度：人物"
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d06-cobbler-high/20261207123409-午后修鞋铺.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d06-cobbler-high/runs/20261207123409-default",
+      "deliverable": "<repo>/evals/runs/batch2/d06-cobbler-high/20261207123409-午后修鞋铺.md",
+      "run_dir": "<repo>/evals/runs/batch2/d06-cobbler-high/runs/20261207123409-default",
       "samples": []
     },
     {
@@ -1497,8 +1497,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d07-museum-atrium/20261207123429-清水混凝土中庭.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d07-museum-atrium/runs/20261207123429-default",
+      "deliverable": "<repo>/evals/runs/batch2/d07-museum-atrium/20261207123429-清水混凝土中庭.md",
+      "run_dir": "<repo>/evals/runs/batch2/d07-museum-atrium/runs/20261207123429-default",
       "samples": []
     },
     {
@@ -1586,8 +1586,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d08-library-reading/20261207123442-老图书馆阅览室.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d08-library-reading/runs/20261207123442-default",
+      "deliverable": "<repo>/evals/runs/batch2/d08-library-reading/20261207123442-老图书馆阅览室.md",
+      "run_dir": "<repo>/evals/runs/batch2/d08-library-reading/runs/20261207123442-default",
       "samples": []
     },
     {
@@ -1675,8 +1675,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d09-metro-platform/20261207123458-列车远去的站台.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d09-metro-platform/runs/20261207123458-default",
+      "deliverable": "<repo>/evals/runs/batch2/d09-metro-platform/20261207123458-列车远去的站台.md",
+      "run_dir": "<repo>/evals/runs/batch2/d09-metro-platform/runs/20261207123458-default",
       "samples": []
     },
     {
@@ -1758,8 +1758,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d10-fewshot-ferry/20261207123510-黄昏渡轮码头.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d10-fewshot-ferry/runs/20261207123510-few-shot",
+      "deliverable": "<repo>/evals/runs/batch2/d10-fewshot-ferry/20261207123510-黄昏渡轮码头.md",
+      "run_dir": "<repo>/evals/runs/batch2/d10-fewshot-ferry/runs/20261207123510-few-shot",
       "samples": []
     },
     {
@@ -1835,8 +1835,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d11-rag-bookstore/20261207123524-Old Bookstore at Dusk.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d11-rag-bookstore/runs/20261207123524-rag",
+      "deliverable": "<repo>/evals/runs/batch2/d11-rag-bookstore/20261207123524-Old Bookstore at Dusk.md",
+      "run_dir": "<repo>/evals/runs/batch2/d11-rag-bookstore/runs/20261207123524-rag",
       "samples": [
         "few-shot-example_018",
         "few-shot-example_030",
@@ -1923,8 +1923,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d12-selfconsistency/20261207123537-天台追光.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d12-selfconsistency/runs/20261207123537-self-consistency",
+      "deliverable": "<repo>/evals/runs/batch2/d12-selfconsistency/20261207123537-天台追光.md",
+      "run_dir": "<repo>/evals/runs/batch2/d12-selfconsistency/runs/20261207123537-self-consistency",
       "samples": []
     },
     {
@@ -2001,8 +2001,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d13-multishot-store/20261207123618-雪夜便利店.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d13-multishot-store/runs/20261207123618-multi-shot",
+      "deliverable": "<repo>/evals/runs/batch2/d13-multishot-store/20261207123618-雪夜便利店.md",
+      "run_dir": "<repo>/evals/runs/batch2/d13-multishot-store/runs/20261207123618-multi-shot",
       "samples": [
         "few-shot-example_015"
       ]
@@ -2087,8 +2087,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d14-xiezhen-film/20261207123628-窗边午后胶片.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d14-xiezhen-film/runs/20261207123628-xiezhen",
+      "deliverable": "<repo>/evals/runs/batch2/d14-xiezhen-film/20261207123628-窗边午后胶片.md",
+      "run_dir": "<repo>/evals/runs/batch2/d14-xiezhen-film/runs/20261207123628-xiezhen",
       "samples": []
     },
     {
@@ -2160,8 +2160,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d15-fewshot-short/20261207123650-Dusk Rooftop.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d15-fewshot-short/runs/20261207123650-few-shot",
+      "deliverable": "<repo>/evals/runs/batch2/d15-fewshot-short/20261207123650-Dusk Rooftop.md",
+      "run_dir": "<repo>/evals/runs/batch2/d15-fewshot-short/runs/20261207123650-few-shot",
       "samples": [
         "few-shot-example_042"
       ]
@@ -2251,8 +2251,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d16-macro-dew/20261207123704-晨光蛛网水珠.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d16-macro-dew/runs/20261207123704-default",
+      "deliverable": "<repo>/evals/runs/batch2/d16-macro-dew/20261207123704-晨光蛛网水珠.md",
+      "run_dir": "<repo>/evals/runs/batch2/d16-macro-dew/runs/20261207123704-default",
       "samples": []
     },
     {
@@ -2340,8 +2340,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d17-night-neon/20261207123720-雨后霓虹小巷.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d17-night-neon/runs/20261207123720-default",
+      "deliverable": "<repo>/evals/runs/batch2/d17-night-neon/20261207123720-雨后霓虹小巷.md",
+      "run_dir": "<repo>/evals/runs/batch2/d17-night-neon/runs/20261207123720-default",
       "samples": []
     },
     {
@@ -2429,8 +2429,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d18-underwater-whale/20261207123732-鲸鲨掠过潜水员.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d18-underwater-whale/runs/20261207123732-default",
+      "deliverable": "<repo>/evals/runs/batch2/d18-underwater-whale/20261207123732-鲸鲨掠过潜水员.md",
+      "run_dir": "<repo>/evals/runs/batch2/d18-underwater-whale/runs/20261207123732-default",
       "samples": []
     },
     {
@@ -2518,8 +2518,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d19-song-tea/20261207123747-宋式点茶击沫.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d19-song-tea/runs/20261207123747-default",
+      "deliverable": "<repo>/evals/runs/batch2/d19-song-tea/20261207123747-宋式点茶击沫.md",
+      "run_dir": "<repo>/evals/runs/batch2/d19-song-tea/runs/20261207123747-default",
       "samples": []
     },
     {
@@ -2607,8 +2607,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d20-product-earbuds/20261207123808-哑黑耳机悬浮.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d20-product-earbuds/runs/20261207123808-default",
+      "deliverable": "<repo>/evals/runs/batch2/d20-product-earbuds/20261207123808-哑黑耳机悬浮.md",
+      "run_dir": "<repo>/evals/runs/batch2/d20-product-earbuds/runs/20261207123808-default",
       "samples": []
     },
     {
@@ -2691,8 +2691,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d21-crowd-market/20261207123818-清晨菜市.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d21-crowd-market/runs/20261207123818-default",
+      "deliverable": "<repo>/evals/runs/batch2/d21-crowd-market/20261207123818-清晨菜市.md",
+      "run_dir": "<repo>/evals/runs/batch2/d21-crowd-market/runs/20261207123818-default",
       "samples": []
     },
     {
@@ -2780,8 +2780,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d22-train-snow/20261207123832-雪原暖光列车.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d22-train-snow/runs/20261207123832-default",
+      "deliverable": "<repo>/evals/runs/batch2/d22-train-snow/20261207123832-雪原暖光列车.md",
+      "run_dir": "<repo>/evals/runs/batch2/d22-train-snow/runs/20261207123832-default",
       "samples": []
     },
     {
@@ -2869,8 +2869,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d23-wilderness-storm/20261207123847-雪前孤树.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d23-wilderness-storm/runs/20261207123847-default",
+      "deliverable": "<repo>/evals/runs/batch2/d23-wilderness-storm/20261207123847-雪前孤树.md",
+      "run_dir": "<repo>/evals/runs/batch2/d23-wilderness-storm/runs/20261207123847-default",
       "samples": []
     },
     {
@@ -2958,8 +2958,8 @@
           "detail": "诉求未提到人物，产出含人物维度：人物"
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d24-surf-tube/20261207123901-浪管中的冲浪者.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d24-surf-tube/runs/20261207123901-default",
+      "deliverable": "<repo>/evals/runs/batch2/d24-surf-tube/20261207123901-浪管中的冲浪者.md",
+      "run_dir": "<repo>/evals/runs/batch2/d24-surf-tube/runs/20261207123901-default",
       "samples": []
     },
     {
@@ -3047,8 +3047,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d25-typewriter/20261207123915-窗边旧信.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d25-typewriter/runs/20261207123915-default",
+      "deliverable": "<repo>/evals/runs/batch2/d25-typewriter/20261207123915-窗边旧信.md",
+      "run_dir": "<repo>/evals/runs/batch2/d25-typewriter/runs/20261207123915-default",
       "samples": []
     },
     {
@@ -3136,8 +3136,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d26-mantis-macro/20261207123928-螳螂复眼特写.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d26-mantis-macro/runs/20261207123928-default",
+      "deliverable": "<repo>/evals/runs/batch2/d26-mantis-macro/20261207123928-螳螂复眼特写.md",
+      "run_dir": "<repo>/evals/runs/batch2/d26-mantis-macro/runs/20261207123928-default",
       "samples": []
     },
     {
@@ -3225,8 +3225,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d27-gothic-window/20261207123947-玫瑰窗下的石柱.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d27-gothic-window/runs/20261207123947-default",
+      "deliverable": "<repo>/evals/runs/batch2/d27-gothic-window/20261207123947-玫瑰窗下的石柱.md",
+      "run_dir": "<repo>/evals/runs/batch2/d27-gothic-window/runs/20261207123947-default",
       "samples": []
     },
     {
@@ -3314,8 +3314,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d28-steak-sear/20261207124003-铁锅煎牛排.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d28-steak-sear/runs/20261207124003-default",
+      "deliverable": "<repo>/evals/runs/batch2/d28-steak-sear/20261207124003-铁锅煎牛排.md",
+      "run_dir": "<repo>/evals/runs/batch2/d28-steak-sear/runs/20261207124003-default",
       "samples": []
     },
     {
@@ -3396,8 +3396,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d29-zero-info/20261207124020-晨雾湖畔.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d29-zero-info/runs/20261207124020-default",
+      "deliverable": "<repo>/evals/runs/batch2/d29-zero-info/20261207124020-晨雾湖畔.md",
+      "run_dir": "<repo>/evals/runs/batch2/d29-zero-info/runs/20261207124020-default",
       "samples": []
     },
     {
@@ -3480,8 +3480,8 @@
           "detail": ""
         }
       ],
-      "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d30-child-puddle/20261207124033-雨靴踩水花.md",
-      "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d30-child-puddle/runs/20261207124033-default",
+      "deliverable": "<repo>/evals/runs/batch2/d30-child-puddle/20261207124033-雨靴踩水花.md",
+      "run_dir": "<repo>/evals/runs/batch2/d30-child-puddle/runs/20261207124033-default",
       "samples": []
     }
   ]

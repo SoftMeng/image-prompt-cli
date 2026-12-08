@@ -30,7 +30,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e36-lollipop-street/20261208112029-Colorful Lollipop Portrait.md"
+      "detail": "<repo>/e2e_workspace/e36-lollipop-street/20261208112029-Colorful Lollipop Portrait.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -79,6 +79,6 @@
     }
   ],
   "elapsed": 36.6,
-  "stdout_tail": "        │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e36-lollipop\n-street/20261208112029-Colorful Lollipop Portrait.md\n提示词 1677 字符｜模型 MiniMax-M3｜思考深度 low",
+  "stdout_tail": "        │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e36-lollipop\n-street/20261208112029-Colorful Lollipop Portrait.md\n提示词 1677 字符｜模型 MiniMax-M3｜思考深度 low",
   "stderr_tail": ""
 }

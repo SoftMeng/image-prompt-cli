@@ -28,6 +28,7 @@ Python ≥3.11，运行时依赖仅 typer / rich / httpx / pydantic，命令名 
 - 不重复造轮子：优先语言与生态的成熟方案
 - 评估资产分工：`tests/` 离线管功能、`evals/` 研究评估、`e2e_tests/` 交付验收；评估结论只有达到门槛（见 `evals/README.md`）才允许改提示词包——不为提高分数调参
 - e2e 断言读产物不读实现：断言基于 `e2e_workspace/` 的交付物与 `response_raw.txt`，改 CLI 内部不会让断言跟着漂移
+- 入库产物脱敏：写产物前用 `tools/local_paths.py` 把本机绝对路径换成 `<repo>`；`tests/test_artifacts.py` 守门，不得出现用户主目录路径
 
 ## 架构边界（改代码前必读）
 

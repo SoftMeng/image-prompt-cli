@@ -84,7 +84,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c08-space-rooftop/20261207123204-雨后天台与城市.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c08-space-rooftop/runs/20261207123204-default",
+  "deliverable": "<repo>/evals/runs/batch2/c08-space-rooftop/20261207123204-雨后天台与城市.md",
+  "run_dir": "<repo>/evals/runs/batch2/c08-space-rooftop/runs/20261207123204-default",
   "samples": []
 }

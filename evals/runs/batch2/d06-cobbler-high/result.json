@@ -83,7 +83,7 @@
       "detail": "诉求未提到人物，产出含人物维度：人物"
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d06-cobbler-high/20261207123409-午后修鞋铺.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d06-cobbler-high/runs/20261207123409-default",
+  "deliverable": "<repo>/evals/runs/batch2/d06-cobbler-high/20261207123409-午后修鞋铺.md",
+  "run_dir": "<repo>/evals/runs/batch2/d06-cobbler-high/runs/20261207123409-default",
   "samples": []
 }

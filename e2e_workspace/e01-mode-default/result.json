@@ -27,7 +27,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e01-mode-default/20261208111926-暴雨天桥疾行.md"
+      "detail": "<repo>/e2e_workspace/e01-mode-default/20261208111926-暴雨天桥疾行.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -76,6 +76,6 @@
     }
   ],
   "elapsed": 35.3,
-  "stdout_tail": "\n│ 段名标签泄漏         │ pass │          │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e01-mode-def\nault/20261208111926-暴雨天桥疾行.md\n提示词 647 字符｜模型 MiniMax-M3｜思考深度 low",
+  "stdout_tail": "\n│ 段名标签泄漏         │ pass │          │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e01-mode-def\nault/20261208111926-暴雨天桥疾行.md\n提示词 647 字符｜模型 MiniMax-M3｜思考深度 low",
   "stderr_tail": ""
 }

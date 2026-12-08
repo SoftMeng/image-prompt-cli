@@ -78,7 +78,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d12-selfconsistency/20261207123537-天台追光.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d12-selfconsistency/runs/20261207123537-self-consistency",
+  "deliverable": "<repo>/evals/runs/batch2/d12-selfconsistency/20261207123537-天台追光.md",
+  "run_dir": "<repo>/evals/runs/batch2/d12-selfconsistency/runs/20261207123537-self-consistency",
   "samples": []
 }

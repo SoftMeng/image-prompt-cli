@@ -94,7 +94,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/c05-scene-cliff/20261207125535-暮色悬崖.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/c05-scene-cliff/runs/20261207125535-default",
+  "deliverable": "<repo>/evals/runs/batch3/c05-scene-cliff/20261207125535-暮色悬崖.md",
+  "run_dir": "<repo>/evals/runs/batch3/c05-scene-cliff/runs/20261207125535-default",
   "samples": []
 }

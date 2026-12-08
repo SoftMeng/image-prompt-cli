@@ -67,8 +67,8 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d15-fewshot-short/20261207123650-Dusk Rooftop.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d15-fewshot-short/runs/20261207123650-few-shot",
+  "deliverable": "<repo>/evals/runs/batch2/d15-fewshot-short/20261207123650-Dusk Rooftop.md",
+  "run_dir": "<repo>/evals/runs/batch2/d15-fewshot-short/runs/20261207123650-few-shot",
   "samples": [
     "few-shot-example_042"
   ]

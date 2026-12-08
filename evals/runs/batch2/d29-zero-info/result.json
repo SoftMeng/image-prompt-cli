@@ -76,7 +76,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d29-zero-info/20261207124020-晨雾湖畔.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d29-zero-info/runs/20261207124020-default",
+  "deliverable": "<repo>/evals/runs/batch2/d29-zero-info/20261207124020-晨雾湖畔.md",
+  "run_dir": "<repo>/evals/runs/batch2/d29-zero-info/runs/20261207124020-default",
   "samples": []
 }

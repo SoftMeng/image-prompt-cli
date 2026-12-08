@@ -78,7 +78,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d14-xiezhen-film/20261207123628-窗边午后胶片.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d14-xiezhen-film/runs/20261207123628-xiezhen",
+  "deliverable": "<repo>/evals/runs/batch2/d14-xiezhen-film/20261207123628-窗边午后胶片.md",
+  "run_dir": "<repo>/evals/runs/batch2/d14-xiezhen-film/runs/20261207123628-xiezhen",
   "samples": []
 }

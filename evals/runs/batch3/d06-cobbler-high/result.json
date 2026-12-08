@@ -88,7 +88,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d06-cobbler-high/20261207132455-工作台前的老鞋匠.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d06-cobbler-high/runs/20261207132455-default",
+  "deliverable": "<repo>/evals/runs/batch3/d06-cobbler-high/20261207132455-工作台前的老鞋匠.md",
+  "run_dir": "<repo>/evals/runs/batch3/d06-cobbler-high/runs/20261207132455-default",
   "samples": []
 }

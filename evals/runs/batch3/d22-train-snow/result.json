@@ -93,7 +93,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d22-train-snow/20261207132909-雪原夜行绿皮车.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d22-train-snow/runs/20261207132909-default",
+  "deliverable": "<repo>/evals/runs/batch3/d22-train-snow/20261207132909-雪原夜行绿皮车.md",
+  "run_dir": "<repo>/evals/runs/batch3/d22-train-snow/runs/20261207132909-default",
   "samples": []
 }

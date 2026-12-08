@@ -86,7 +86,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d29-zero-info/20261207133046-雨窗边的热咖啡.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d29-zero-info/runs/20261207133046-default",
+  "deliverable": "<repo>/evals/runs/batch3/d29-zero-info/20261207133046-雨窗边的热咖啡.md",
+  "run_dir": "<repo>/evals/runs/batch3/d29-zero-info/runs/20261207133046-default",
   "samples": []
 }

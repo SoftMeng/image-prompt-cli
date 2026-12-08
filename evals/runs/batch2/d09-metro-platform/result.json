@@ -83,7 +83,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d09-metro-platform/20261207123458-列车远去的站台.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d09-metro-platform/runs/20261207123458-default",
+  "deliverable": "<repo>/evals/runs/batch2/d09-metro-platform/20261207123458-列车远去的站台.md",
+  "run_dir": "<repo>/evals/runs/batch2/d09-metro-platform/runs/20261207123458-default",
   "samples": []
 }

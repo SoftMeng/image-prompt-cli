@@ -83,7 +83,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch1/c06-food-noodle/20261207114045-热气腾腾的拉面.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch1/c06-food-noodle/runs/20261207114045-default",
+  "deliverable": "<repo>/evals/runs/batch1/c06-food-noodle/20261207114045-热气腾腾的拉面.md",
+  "run_dir": "<repo>/evals/runs/batch1/c06-food-noodle/runs/20261207114045-default",
   "samples": []
 }

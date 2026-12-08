@@ -93,7 +93,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d20-product-earbuds/20261207132843-悬浮哑黑耳机.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d20-product-earbuds/runs/20261207132843-default",
+  "deliverable": "<repo>/evals/runs/batch3/d20-product-earbuds/20261207132843-悬浮哑黑耳机.md",
+  "run_dir": "<repo>/evals/runs/batch3/d20-product-earbuds/runs/20261207132843-default",
   "samples": []
 }

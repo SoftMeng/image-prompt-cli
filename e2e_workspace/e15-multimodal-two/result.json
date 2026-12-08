@@ -26,7 +26,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e15-multimodal-two/20261207134033-暖色街角花摊.md"
+      "detail": "<repo>/e2e_workspace/e15-multimodal-two/20261207134033-暖色街角花摊.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -75,6 +75,6 @@
     }
   ],
   "elapsed": 19.1,
-  "stdout_tail": "│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e15-multimod\nal-two/20261207134033-暖色街角花摊.md\n提示词 474 字符｜模型 MiniMax-M4｜思考深度 low",
+  "stdout_tail": "│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e15-multimod\nal-two/20261207134033-暖色街角花摊.md\n提示词 474 字符｜模型 MiniMax-M4｜思考深度 low",
   "stderr_tail": ""
 }

@@ -94,7 +94,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/c01-scene-alley/20261207125433-雨后青石巷.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/c01-scene-alley/runs/20261207125433-default",
+  "deliverable": "<repo>/evals/runs/batch3/c01-scene-alley/20261207125433-雨后青石巷.md",
+  "run_dir": "<repo>/evals/runs/batch3/c01-scene-alley/runs/20261207125433-default",
   "samples": []
 }

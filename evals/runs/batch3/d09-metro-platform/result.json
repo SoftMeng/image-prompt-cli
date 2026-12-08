@@ -93,7 +93,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d09-metro-platform/20261207132542-列车驶离后的站台.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d09-metro-platform/runs/20261207132542-default",
+  "deliverable": "<repo>/evals/runs/batch3/d09-metro-platform/20261207132542-列车驶离后的站台.md",
+  "run_dir": "<repo>/evals/runs/batch3/d09-metro-platform/runs/20261207132542-default",
   "samples": []
 }

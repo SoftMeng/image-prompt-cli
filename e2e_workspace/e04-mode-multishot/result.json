@@ -27,7 +27,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e04-mode-multishot/20261207133614-老式理发店.md"
+      "detail": "<repo>/e2e_workspace/e04-mode-multishot/20261207133614-老式理发店.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -76,6 +76,6 @@
     }
   ],
   "elapsed": 9.5,
-  "stdout_tail": "标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n│ 维度与题材匹配      │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e04-mode-mul\ntishot/20261207133614-老式理发店.md\n提示词 1424 字符｜模型 MiniMax-M4｜思考深度 low",
+  "stdout_tail": "标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n│ 维度与题材匹配      │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e04-mode-mul\ntishot/20261207133614-老式理发店.md\n提示词 1424 字符｜模型 MiniMax-M4｜思考深度 low",
   "stderr_tail": ""
 }

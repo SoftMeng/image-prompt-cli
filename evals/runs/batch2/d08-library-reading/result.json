@@ -83,7 +83,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d08-library-reading/20261207123442-老图书馆阅览室.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d08-library-reading/runs/20261207123442-default",
+  "deliverable": "<repo>/evals/runs/batch2/d08-library-reading/20261207123442-老图书馆阅览室.md",
+  "run_dir": "<repo>/evals/runs/batch2/d08-library-reading/runs/20261207123442-default",
   "samples": []
 }

@@ -89,7 +89,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/c02-portrait-baseline/20261207125445-旧书店门口的回眸.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/c02-portrait-baseline/runs/20261207125445-default",
+  "deliverable": "<repo>/evals/runs/batch3/c02-portrait-baseline/20261207125445-旧书店门口的回眸.md",
+  "run_dir": "<repo>/evals/runs/batch3/c02-portrait-baseline/runs/20261207125445-default",
   "samples": []
 }

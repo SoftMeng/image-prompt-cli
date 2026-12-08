@@ -93,7 +93,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d16-macro-dew/20261207132748-晨光蛛网水珠.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d16-macro-dew/runs/20261207132748-default",
+  "deliverable": "<repo>/evals/runs/batch3/d16-macro-dew/20261207132748-晨光蛛网水珠.md",
+  "run_dir": "<repo>/evals/runs/batch3/d16-macro-dew/runs/20261207132748-default",
   "samples": []
 }

@@ -93,7 +93,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d27-gothic-window/20261207133019-玫瑰窗照亮石柱.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d27-gothic-window/runs/20261207133019-default",
+  "deliverable": "<repo>/evals/runs/batch3/d27-gothic-window/20261207133019-玫瑰窗照亮石柱.md",
+  "run_dir": "<repo>/evals/runs/batch3/d27-gothic-window/runs/20261207133019-default",
   "samples": []
 }

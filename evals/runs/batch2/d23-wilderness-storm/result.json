@@ -83,7 +83,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d23-wilderness-storm/20261207123847-雪前孤树.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d23-wilderness-storm/runs/20261207123847-default",
+  "deliverable": "<repo>/evals/runs/batch2/d23-wilderness-storm/20261207123847-雪前孤树.md",
+  "run_dir": "<repo>/evals/runs/batch2/d23-wilderness-storm/runs/20261207123847-default",
   "samples": []
 }

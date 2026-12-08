@@ -26,7 +26,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e09-filename-custom/default-20261207-雨中的老电话亭.md"
+      "detail": "<repo>/e2e_workspace/e09-filename-custom/default-20261207-雨中的老电话亭.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -75,6 +75,6 @@
     }
   ],
   "elapsed": 16.3,
-  "stdout_tail": "连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e09-filename\n-custom/default-20261207-雨中的老电话亭.md\n提示词 476 字符｜模型 MiniMax-M4｜思考深度 low",
+  "stdout_tail": "连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e09-filename\n-custom/default-20261207-雨中的老电话亭.md\n提示词 476 字符｜模型 MiniMax-M4｜思考深度 low",
   "stderr_tail": ""
 }

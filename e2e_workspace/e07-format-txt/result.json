@@ -27,7 +27,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e07-format-txt/20261207133726-木桌上的旧怀表.txt"
+      "detail": "<repo>/e2e_workspace/e07-format-txt/20261207133726-木桌上的旧怀表.txt"
     },
     {
       "name": "A10 txt 内容等于最终提示词",
@@ -71,6 +71,6 @@
     }
   ],
   "elapsed": 13.9,
-  "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e07-format-t\nxt/20261207133726-木桌上的旧怀表.txt\n提示词 513 字符｜模型 MiniMax-M4｜思考深度 low",
+  "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e07-format-t\nxt/20261207133726-木桌上的旧怀表.txt\n提示词 513 字符｜模型 MiniMax-M4｜思考深度 low",
   "stderr_tail": ""
 }

@@ -30,7 +30,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e33-duo-fantasy/20261208101102-六道轮回秘誓.md"
+      "detail": "<repo>/e2e_workspace/e33-duo-fantasy/20261208101102-六道轮回秘誓.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -79,6 +79,6 @@
     }
   ],
   "elapsed": 46.0,
-  "stdout_tail": "   │\n│ 摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e33-duo-fant\nasy/20261208101102-六道轮回秘誓.md\n提示词 951 字符｜模型 MiniMax-M3｜思考深度 low",
+  "stdout_tail": "   │\n│ 摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e33-duo-fant\nasy/20261208101102-六道轮回秘誓.md\n提示词 951 字符｜模型 MiniMax-M3｜思考深度 low",
   "stderr_tail": ""
 }

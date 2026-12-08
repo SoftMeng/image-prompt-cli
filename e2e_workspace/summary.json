@@ -40,7 +40,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e01-mode-default/20261208111926-暴雨天桥疾行.md"
+          "detail": "<repo>/e2e_workspace/e01-mode-default/20261208111926-暴雨天桥疾行.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -89,7 +89,7 @@
         }
       ],
       "elapsed": 35.3,
-      "stdout_tail": "\n│ 段名标签泄漏         │ pass │          │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e01-mode-def\nault/20261208111926-暴雨天桥疾行.md\n提示词 647 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stdout_tail": "\n│ 段名标签泄漏         │ pass │          │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e01-mode-def\nault/20261208111926-暴雨天桥疾行.md\n提示词 647 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -121,7 +121,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e02-mode-xiezhen/20261207133542-逆光花田回眸.md"
+          "detail": "<repo>/e2e_workspace/e02-mode-xiezhen/20261207133542-逆光花田回眸.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -170,7 +170,7 @@
         }
       ],
       "elapsed": 20.4,
-      "stdout_tail": "段名标签泄漏         │ pass │          │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e02-mode-xie\nzhen/20261207133542-逆光花田回眸.md\n提示词 852 字符｜模型 MiniMax-M4｜思考深度 medium",
+      "stdout_tail": "段名标签泄漏         │ pass │          │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e02-mode-xie\nzhen/20261207133542-逆光花田回眸.md\n提示词 852 字符｜模型 MiniMax-M4｜思考深度 medium",
       "stderr_tail": ""
     },
     {
@@ -202,7 +202,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e03-mode-fewshot/20261207133603-清晨渔港.md"
+          "detail": "<repo>/e2e_workspace/e03-mode-fewshot/20261207133603-清晨渔港.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -251,7 +251,7 @@
         }
       ],
       "elapsed": 11.3,
-      "stdout_tail": "                                   │\n│ 维度与题材匹配      │ warn │ 诉求未提到人物，产出含人物维度：人物 │\n└─────────────────────┴──────┴──────────────────────────────────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e03-mode-few\nshot/20261207133603-清晨渔港.md\n提示词 1499 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "                                   │\n│ 维度与题材匹配      │ warn │ 诉求未提到人物，产出含人物维度：人物 │\n└─────────────────────┴──────┴──────────────────────────────────────┘\n交付物 \n<repo>/e2e_workspace/e03-mode-few\nshot/20261207133603-清晨渔港.md\n提示词 1499 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -283,7 +283,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e04-mode-multishot/20261207133614-老式理发店.md"
+          "detail": "<repo>/e2e_workspace/e04-mode-multishot/20261207133614-老式理发店.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -332,7 +332,7 @@
         }
       ],
       "elapsed": 9.5,
-      "stdout_tail": "标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n│ 维度与题材匹配      │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e04-mode-mul\ntishot/20261207133614-老式理发店.md\n提示词 1424 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n│ 维度与题材匹配      │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e04-mode-mul\ntishot/20261207133614-老式理发店.md\n提示词 1424 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -364,7 +364,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e05-mode-rag/20261207133623-Rainy Night Market.md"
+          "detail": "<repo>/e2e_workspace/e05-mode-rag/20261207133623-Rainy Night Market.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -413,7 +413,7 @@
         }
       ],
       "elapsed": 11.7,
-      "stdout_tail": "     │ pass │           │\n│ 占位符已替换        │ pass │           │\n│ 维度与题材匹配      │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e05-mode-rag\n/20261207133623-Rainy Night Market.md\n提示词 1628 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "     │ pass │           │\n│ 占位符已替换        │ pass │           │\n│ 维度与题材匹配      │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e05-mode-rag\n/20261207133623-Rainy Night Market.md\n提示词 1628 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -445,7 +445,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e06-mode-selfconsistency/20261207142750-沙海落日遗车.md"
+          "detail": "<repo>/e2e_workspace/e06-mode-selfconsistency/20261207142750-沙海落日遗车.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -494,7 +494,7 @@
         }
       ],
       "elapsed": 111.5,
-      "stdout_tail": "（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e06-mode-sel\nfconsistency/20261207142750-沙海落日遗车.md\n提示词 506 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stdout_tail": "（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e06-mode-sel\nfconsistency/20261207142750-沙海落日遗车.md\n提示词 506 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -526,7 +526,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e07-format-txt/20261207133726-木桌上的旧怀表.txt"
+          "detail": "<repo>/e2e_workspace/e07-format-txt/20261207133726-木桌上的旧怀表.txt"
         },
         {
           "name": "A10 txt 内容等于最终提示词",
@@ -570,7 +570,7 @@
         }
       ],
       "elapsed": 13.9,
-      "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e07-format-t\nxt/20261207133726-木桌上的旧怀表.txt\n提示词 513 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e07-format-t\nxt/20261207133726-木桌上的旧怀表.txt\n提示词 513 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -602,7 +602,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e08-format-json/20261207133740-凌晨便利店货架.json"
+          "detail": "<repo>/e2e_workspace/e08-format-json/20261207133740-凌晨便利店货架.json"
         },
         {
           "name": "A9 json 结构完整",
@@ -646,7 +646,7 @@
         }
       ],
       "elapsed": 12.0,
-      "stdout_tail": "│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e08-format-j\nson/20261207133740-凌晨便利店货架.json\n提示词 453 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e08-format-j\nson/20261207133740-凌晨便利店货架.json\n提示词 453 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -677,7 +677,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e09-filename-custom/default-20261207-雨中的老电话亭.md"
+          "detail": "<repo>/e2e_workspace/e09-filename-custom/default-20261207-雨中的老电话亭.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -726,7 +726,7 @@
         }
       ],
       "elapsed": 16.3,
-      "stdout_tail": "连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e09-filename\n-custom/default-20261207-雨中的老电话亭.md\n提示词 476 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e09-filename\n-custom/default-20261207-雨中的老电话亭.md\n提示词 476 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -758,7 +758,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e10-effort-medium/20261207133808-山谷晨炊.md"
+          "detail": "<repo>/e2e_workspace/e10-effort-medium/20261207133808-山谷晨炊.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -807,7 +807,7 @@
         }
       ],
       "elapsed": 17.0,
-      "stdout_tail": "│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e10-effort-m\nedium/20261207133808-山谷晨炊.md\n提示词 540 字符｜模型 MiniMax-M4｜思考深度 medium",
+      "stdout_tail": "│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e10-effort-m\nedium/20261207133808-山谷晨炊.md\n提示词 540 字符｜模型 MiniMax-M4｜思考深度 medium",
       "stderr_tail": ""
     },
     {
@@ -839,7 +839,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e11-effort-high/20261207133825-雪后山间木桥.md"
+          "detail": "<repo>/e2e_workspace/e11-effort-high/20261207133825-雪后山间木桥.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -888,7 +888,7 @@
         }
       ],
       "elapsed": 18.0,
-      "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e11-effort-h\nigh/20261207133825-雪后山间木桥.md\n提示词 480 字符｜模型 MiniMax-M4｜思考深度 high",
+      "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e11-effort-h\nigh/20261207133825-雪后山间木桥.md\n提示词 480 字符｜模型 MiniMax-M4｜思考深度 high",
       "stderr_tail": ""
     },
     {
@@ -920,7 +920,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e12-effort-xhigh/20261207133843-古董钟柜顶的黑猫.md"
+          "detail": "<repo>/e2e_workspace/e12-effort-xhigh/20261207133843-古董钟柜顶的黑猫.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -969,7 +969,7 @@
         }
       ],
       "elapsed": 21.8,
-      "stdout_tail": "单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e12-effort-x\nhigh/20261207133843-古董钟柜顶的黑猫.md\n提示词 688 字符｜模型 MiniMax-M4｜思考深度 xhigh",
+      "stdout_tail": "单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e12-effort-x\nhigh/20261207133843-古董钟柜顶的黑猫.md\n提示词 688 字符｜模型 MiniMax-M4｜思考深度 xhigh",
       "stderr_tail": ""
     },
     {
@@ -1001,7 +1001,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e13-effort-max/20261207133905-冬夜窗台的搪瓷杯.md"
+          "detail": "<repo>/e2e_workspace/e13-effort-max/20261207133905-冬夜窗台的搪瓷杯.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -1050,7 +1050,7 @@
         }
       ],
       "elapsed": 71.6,
-      "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e13-effort-m\nax/20261207133905-冬夜窗台的搪瓷杯.md\n提示词 685 字符｜模型 MiniMax-M4｜思考深度 max",
+      "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e13-effort-m\nax/20261207133905-冬夜窗台的搪瓷杯.md\n提示词 685 字符｜模型 MiniMax-M4｜思考深度 max",
       "stderr_tail": ""
     },
     {
@@ -1081,7 +1081,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e14-multimodal-one/20261207134016-蓝紫旧木椅.md"
+          "detail": "<repo>/e2e_workspace/e14-multimodal-one/20261207134016-蓝紫旧木椅.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -1130,7 +1130,7 @@
         }
       ],
       "elapsed": 16.1,
-      "stdout_tail": "\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e14-multimod\nal-one/20261207134016-蓝紫旧木椅.md\n提示词 532 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e14-multimod\nal-one/20261207134016-蓝紫旧木椅.md\n提示词 532 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -1161,7 +1161,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e15-multimodal-two/20261207134033-暖色街角花摊.md"
+          "detail": "<repo>/e2e_workspace/e15-multimodal-two/20261207134033-暖色街角花摊.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -1210,7 +1210,7 @@
         }
       ],
       "elapsed": 19.1,
-      "stdout_tail": "│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e15-multimod\nal-two/20261207134033-暖色街角花摊.md\n提示词 474 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e15-multimod\nal-two/20261207134033-暖色街角花摊.md\n提示词 474 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -1241,7 +1241,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e16-zero-info/20261207134052-窗边橘子汽水.md"
+          "detail": "<repo>/e2e_workspace/e16-zero-info/20261207134052-窗边橘子汽水.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -1290,7 +1290,7 @@
         }
       ],
       "elapsed": 13.1,
-      "stdout_tail": "   │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e16-zero-inf\no/20261207134052-窗边橘子汽水.md\n提示词 464 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "   │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e16-zero-inf\no/20261207134052-窗边橘子汽水.md\n提示词 464 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -1322,7 +1322,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e17-english/20261208111242-3AM Noodles.md"
+          "detail": "<repo>/e2e_workspace/e17-english/20261208111242-3AM Noodles.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -1371,7 +1371,7 @@
         }
       ],
       "elapsed": 14.9,
-      "stdout_tail": "段连续（无硬换行） │ pass │           │\n│ 占位符已替换         │ pass │           │\n│ 维度与题材匹配       │ pass │           │\n└──────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e17-english/\n20261208111242-3AM Noodles.md\n提示词 1943 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stdout_tail": "段连续（无硬换行） │ pass │           │\n│ 占位符已替换         │ pass │           │\n│ 维度与题材匹配       │ pass │           │\n└──────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e17-english/\n20261208111242-3AM Noodles.md\n提示词 1943 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -1403,7 +1403,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e18-long-input/20261207134119-旧铺里的老木匠.md"
+          "detail": "<repo>/e2e_workspace/e18-long-input/20261207134119-旧铺里的老木匠.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -1452,7 +1452,7 @@
         }
       ],
       "elapsed": 21.4,
-      "stdout_tail": "   │\n│ 摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e18-long-inp\nut/20261207134119-旧铺里的老木匠.md\n提示词 740 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "   │\n│ 摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e18-long-inp\nut/20261207134119-旧铺里的老木匠.md\n提示词 740 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -1484,7 +1484,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e19-special-chars/20261207134141-地毯上的棉袜.md"
+          "detail": "<repo>/e2e_workspace/e19-special-chars/20261207134141-地毯上的棉袜.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -1533,7 +1533,7 @@
         }
       ],
       "elapsed": 12.1,
-      "stdout_tail": "\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e19-special-\nchars/20261207134141-地毯上的棉袜.md\n提示词 399 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e19-special-\nchars/20261207134141-地毯上的棉袜.md\n提示词 399 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -1565,7 +1565,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e20-idea-positive/20261207134153-午后靠窗的咖啡馆.md"
+          "detail": "<repo>/e2e_workspace/e20-idea-positive/20261207134153-午后靠窗的咖啡馆.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -1614,7 +1614,7 @@
         }
       ],
       "elapsed": 19.3,
-      "stdout_tail": " 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e20-idea-pos\nitive/20261207134153-午后靠窗的咖啡馆.md\n提示词 620 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": " 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e20-idea-pos\nitive/20261207134153-午后靠窗的咖啡馆.md\n提示词 620 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -1646,7 +1646,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e21-idea-negative/20261207134212-海边灯塔.md"
+          "detail": "<repo>/e2e_workspace/e21-idea-negative/20261207134212-海边灯塔.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -1695,7 +1695,7 @@
         }
       ],
       "elapsed": 11.8,
-      "stdout_tail": " │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e21-idea-neg\native/20261207134212-海边灯塔.md\n提示词 434 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": " │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e21-idea-neg\native/20261207134212-海边灯塔.md\n提示词 434 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -1727,7 +1727,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e22-architecture/20261207134224-白盒美术馆旋梯.md"
+          "detail": "<repo>/e2e_workspace/e22-architecture/20261207134224-白盒美术馆旋梯.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -1776,7 +1776,7 @@
         }
       ],
       "elapsed": 13.2,
-      "stdout_tail": "\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e22-architec\nture/20261207134224-白盒美术馆旋梯.md\n提示词 514 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e22-architec\nture/20261207134224-白盒美术馆旋梯.md\n提示词 514 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -1808,7 +1808,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e23-food/20261207134237-刚出炉的蒜香面包.md"
+          "detail": "<repo>/e2e_workspace/e23-food/20261207134237-刚出炉的蒜香面包.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -1857,7 +1857,7 @@
         }
       ],
       "elapsed": 13.7,
-      "stdout_tail": "      │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e23-food/202\n61207134237-刚出炉的蒜香面包.md\n提示词 492 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "      │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e23-food/202\n61207134237-刚出炉的蒜香面包.md\n提示词 492 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -1889,7 +1889,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e24-macro/20261207134251-蜜蜂停在三叶草上.md"
+          "detail": "<repo>/e2e_workspace/e24-macro/20261207134251-蜜蜂停在三叶草上.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -1938,7 +1938,7 @@
         }
       ],
       "elapsed": 16.7,
-      "stdout_tail": "     │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e24-macro/20\n261207134251-蜜蜂停在三叶草上.md\n提示词 477 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "     │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e24-macro/20\n261207134251-蜜蜂停在三叶草上.md\n提示词 477 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -1970,7 +1970,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e25-night/20261207134308-凌晨高架.md"
+          "detail": "<repo>/e2e_workspace/e25-night/20261207134308-凌晨高架.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2019,7 +2019,7 @@
         }
       ],
       "elapsed": 13.8,
-      "stdout_tail": "         │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e25-night/20\n261207134308-凌晨高架.md\n提示词 499 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "         │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e25-night/20\n261207134308-凌晨高架.md\n提示词 499 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2051,7 +2051,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e26-underwater/20261207134321-珊瑚礁里的神仙鱼.md"
+          "detail": "<repo>/e2e_workspace/e26-underwater/20261207134321-珊瑚礁里的神仙鱼.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2100,7 +2100,7 @@
         }
       ],
       "elapsed": 13.6,
-      "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e26-underwat\ner/20261207134321-珊瑚礁里的神仙鱼.md\n提示词 530 字符｜模型 MiniMax-M4｜思考深度 low",
+      "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e26-underwat\ner/20261207134321-珊瑚礁里的神仙鱼.md\n提示词 530 字符｜模型 MiniMax-M4｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2132,7 +2132,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e27-abstract/20261207142238-冷灰与暖铜的流体.md"
+          "detail": "<repo>/e2e_workspace/e27-abstract/20261207142238-冷灰与暖铜的流体.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2181,7 +2181,7 @@
         }
       ],
       "elapsed": 58.8,
-      "stdout_tail": "  │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e27-abstract\n/20261207142238-冷灰与暖铜的流体.md\n提示词 594 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stdout_tail": "  │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e27-abstract\n/20261207142238-冷灰与暖铜的流体.md\n提示词 594 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2213,7 +2213,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e28-crowd/20261207142337-教堂管风琴现场.md"
+          "detail": "<repo>/e2e_workspace/e28-crowd/20261207142337-教堂管风琴现场.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2262,7 +2262,7 @@
         }
       ],
       "elapsed": 28.3,
-      "stdout_tail": "      │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e28-crowd/20\n261207142337-教堂管风琴现场.md\n提示词 740 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stdout_tail": "      │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e28-crowd/20\n261207142337-教堂管风琴现场.md\n提示词 740 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2294,7 +2294,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e29-wildlife/20261207142405-岩上歇息的雪豹.md"
+          "detail": "<repo>/e2e_workspace/e29-wildlife/20261207142405-岩上歇息的雪豹.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2343,7 +2343,7 @@
         }
       ],
       "elapsed": 42.0,
-      "stdout_tail": "   │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e29-wildlife\n/20261207142405-岩上歇息的雪豹.md\n提示词 705 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stdout_tail": "   │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e29-wildlife\n/20261207142405-岩上歇息的雪豹.md\n提示词 705 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2375,7 +2375,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e30-motion/20261207142447-斜坡腾空少年.md"
+          "detail": "<repo>/e2e_workspace/e30-motion/20261207142447-斜坡腾空少年.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2424,7 +2424,7 @@
         }
       ],
       "elapsed": 26.9,
-      "stdout_tail": "     │\n│ 段名标签泄漏         │ pass │          │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e30-motion/2\n0261207142447-斜坡腾空少年.md\n提示词 573 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stdout_tail": "     │\n│ 段名标签泄漏         │ pass │          │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e30-motion/2\n0261207142447-斜坡腾空少年.md\n提示词 573 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2458,7 +2458,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e31-fineart-portrait/20261208093945-窄光中的冷白肖像.md"
+          "detail": "<repo>/e2e_workspace/e31-fineart-portrait/20261208093945-窄光中的冷白肖像.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2507,7 +2507,7 @@
         }
       ],
       "elapsed": 40.8,
-      "stdout_tail": "摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e31-fineart-\nportrait/20261208093945-窄光中的冷白肖像.md\n提示词 839 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stdout_tail": "摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e31-fineart-\nportrait/20261208093945-窄光中的冷白肖像.md\n提示词 839 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2541,7 +2541,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e32-conflicting-specs/20261208094957-雪廊猫系自拍.md"
+          "detail": "<repo>/e2e_workspace/e32-conflicting-specs/20261208094957-雪廊猫系自拍.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2590,7 +2590,7 @@
         }
       ],
       "elapsed": 102.1,
-      "stdout_tail": " 摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e32-conflict\ning-specs/20261208094957-雪廊猫系自拍.md\n提示词 959 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stdout_tail": " 摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e32-conflict\ning-specs/20261208094957-雪廊猫系自拍.md\n提示词 959 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2625,7 +2625,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e33-duo-fantasy/20261208101102-六道轮回秘誓.md"
+          "detail": "<repo>/e2e_workspace/e33-duo-fantasy/20261208101102-六道轮回秘誓.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2674,7 +2674,7 @@
         }
       ],
       "elapsed": 46.0,
-      "stdout_tail": "   │\n│ 摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e33-duo-fant\nasy/20261208101102-六道轮回秘誓.md\n提示词 951 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stdout_tail": "   │\n│ 摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e33-duo-fant\nasy/20261208101102-六道轮回秘誓.md\n提示词 951 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2708,7 +2708,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e34-english-sunlit-portrait/20261208112002-Sunlit Room.md"
+          "detail": "<repo>/e2e_workspace/e34-english-sunlit-portrait/20261208112002-Sunlit Room.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2757,7 +2757,7 @@
         }
       ],
       "elapsed": 27.7,
-      "stdout_tail": "ss │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e34-english-\nsunlit-portrait/20261208112002-Sunlit Room.md\n提示词 1747 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stdout_tail": "ss │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e34-english-\nsunlit-portrait/20261208112002-Sunlit Room.md\n提示词 1747 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2792,7 +2792,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e35-neon-night-fashion/20261208110634-Neon Edge.md"
+          "detail": "<repo>/e2e_workspace/e35-neon-night-fashion/20261208110634-Neon Edge.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2841,7 +2841,7 @@
         }
       ],
       "elapsed": 33.3,
-      "stdout_tail": "参数 │ pass │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e35-neon-nig\nht-fashion/20261208110634-Neon Edge.md\n提示词 2008 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stdout_tail": "参数 │ pass │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e35-neon-nig\nht-fashion/20261208110634-Neon Edge.md\n提示词 2008 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2876,7 +2876,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e36-lollipop-street/20261208112029-Colorful Lollipop Portrait.md"
+          "detail": "<repo>/e2e_workspace/e36-lollipop-street/20261208112029-Colorful Lollipop Portrait.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2925,7 +2925,7 @@
         }
       ],
       "elapsed": 36.6,
-      "stdout_tail": "        │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e36-lollipop\n-street/20261208112029-Colorful Lollipop Portrait.md\n提示词 1677 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stdout_tail": "        │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e36-lollipop\n-street/20261208112029-Colorful Lollipop Portrait.md\n提示词 1677 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2960,7 +2960,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e37-warm-rim-light/20261208113545-Golden Halo Portrait.md"
+          "detail": "<repo>/e2e_workspace/e37-warm-rim-light/20261208113545-Golden Halo Portrait.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -3009,7 +3009,7 @@
         }
       ],
       "elapsed": 58.9,
-      "stdout_tail": "ss │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e37-warm-rim\n-light/20261208113545-Golden Halo Portrait.md\n提示词 1702 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stdout_tail": "ss │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e37-warm-rim\n-light/20261208113545-Golden Halo Portrait.md\n提示词 1702 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     }
   ],

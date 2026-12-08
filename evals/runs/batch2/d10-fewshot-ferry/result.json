@@ -77,7 +77,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d10-fewshot-ferry/20261207123510-黄昏渡轮码头.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d10-fewshot-ferry/runs/20261207123510-few-shot",
+  "deliverable": "<repo>/evals/runs/batch2/d10-fewshot-ferry/20261207123510-黄昏渡轮码头.md",
+  "run_dir": "<repo>/evals/runs/batch2/d10-fewshot-ferry/runs/20261207123510-few-shot",
   "samples": []
 }

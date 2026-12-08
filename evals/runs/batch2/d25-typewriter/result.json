@@ -83,7 +83,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d25-typewriter/20261207123915-窗边旧信.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d25-typewriter/runs/20261207123915-default",
+  "deliverable": "<repo>/evals/runs/batch2/d25-typewriter/20261207123915-窗边旧信.md",
+  "run_dir": "<repo>/evals/runs/batch2/d25-typewriter/runs/20261207123915-default",
   "samples": []
 }

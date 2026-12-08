@@ -81,8 +81,8 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d11-rag-bookstore/20261207132609-Dusk in the Old Bookstore.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d11-rag-bookstore/runs/20261207132609-rag",
+  "deliverable": "<repo>/evals/runs/batch3/d11-rag-bookstore/20261207132609-Dusk in the Old Bookstore.md",
+  "run_dir": "<repo>/evals/runs/batch3/d11-rag-bookstore/runs/20261207132609-rag",
   "samples": [
     "few-shot-example_018",
     "few-shot-example_030",

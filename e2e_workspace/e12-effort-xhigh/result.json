@@ -27,7 +27,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e12-effort-xhigh/20261207133843-古董钟柜顶的黑猫.md"
+      "detail": "<repo>/e2e_workspace/e12-effort-xhigh/20261207133843-古董钟柜顶的黑猫.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -76,6 +76,6 @@
     }
   ],
   "elapsed": 21.8,
-  "stdout_tail": "单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e12-effort-x\nhigh/20261207133843-古董钟柜顶的黑猫.md\n提示词 688 字符｜模型 MiniMax-M4｜思考深度 xhigh",
+  "stdout_tail": "单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e12-effort-x\nhigh/20261207133843-古董钟柜顶的黑猫.md\n提示词 688 字符｜模型 MiniMax-M4｜思考深度 xhigh",
   "stderr_tail": ""
 }

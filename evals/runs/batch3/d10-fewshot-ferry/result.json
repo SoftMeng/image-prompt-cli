@@ -82,7 +82,7 @@
       "detail": "诉求未提到人物，产出含人物维度：人物"
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d10-fewshot-ferry/20261207132555-黄昏渡轮码头.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d10-fewshot-ferry/runs/20261207132555-few-shot",
+  "deliverable": "<repo>/evals/runs/batch3/d10-fewshot-ferry/20261207132555-黄昏渡轮码头.md",
+  "run_dir": "<repo>/evals/runs/batch3/d10-fewshot-ferry/runs/20261207132555-few-shot",
   "samples": []
 }

@@ -83,7 +83,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch1/c04-still-cat/20261207114017-旧书店窗台橘猫.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch1/c04-still-cat/runs/20261207114017-default",
+  "deliverable": "<repo>/evals/runs/batch1/c04-still-cat/20261207114017-旧书店窗台橘猫.md",
+  "run_dir": "<repo>/evals/runs/batch1/c04-still-cat/runs/20261207114017-default",
   "samples": []
 }

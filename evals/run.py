@@ -21,6 +21,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "tools"))
+
+from local_paths import sanitize_obj
 
 from image_prompt_cli.config import resolve_config, resolve_reasoning_effort
 from image_prompt_cli.llm.client import LLMError, LLMTimeout, LLMUnavailable
@@ -125,6 +128,7 @@ def main() -> int:
     for index, case in enumerate(cases, 1):
         print(f"[{index}/{len(cases)}] {case['id']} …", flush=True)
         record = run_case(case, batch_dir, config)
+        record = sanitize_obj(record, ROOT)
         records.append(record)
         (batch_dir / case["id"]).mkdir(parents=True, exist_ok=True)
         (batch_dir / case["id"] / "result.json").write_text(
@@ -154,7 +158,7 @@ def main() -> int:
         "records": records,
     }
     (batch_dir / "index.json").write_text(
-        json.dumps(index, ensure_ascii=False, indent=2), encoding="utf-8"
+        json.dumps(sanitize_obj(index, ROOT), ensure_ascii=False, indent=2), encoding="utf-8"
     )
     print(f"\n批次 {batch}：成功 {index['ok']}/{index['case_count']}，总耗时 {index['total_elapsed']}s")
     print(f"结果索引：{batch_dir / 'index.json'}")

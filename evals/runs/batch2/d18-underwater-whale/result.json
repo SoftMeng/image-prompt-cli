@@ -83,7 +83,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d18-underwater-whale/20261207123732-鲸鲨掠过潜水员.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d18-underwater-whale/runs/20261207123732-default",
+  "deliverable": "<repo>/evals/runs/batch2/d18-underwater-whale/20261207123732-鲸鲨掠过潜水员.md",
+  "run_dir": "<repo>/evals/runs/batch2/d18-underwater-whale/runs/20261207123732-default",
   "samples": []
 }

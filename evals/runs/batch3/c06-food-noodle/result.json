@@ -94,7 +94,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/c06-food-noodle/20261207125548-碗沿架筷的拉面.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/c06-food-noodle/runs/20261207125548-default",
+  "deliverable": "<repo>/evals/runs/batch3/c06-food-noodle/20261207125548-碗沿架筷的拉面.md",
+  "run_dir": "<repo>/evals/runs/batch3/c06-food-noodle/runs/20261207125548-default",
   "samples": []
 }

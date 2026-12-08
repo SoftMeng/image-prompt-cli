@@ -68,8 +68,8 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c10-mimic-sample/20261207123238-Dusk Rooftop.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c10-mimic-sample/runs/20261207123238-multi-shot",
+  "deliverable": "<repo>/evals/runs/batch2/c10-mimic-sample/20261207123238-Dusk Rooftop.md",
+  "run_dir": "<repo>/evals/runs/batch2/c10-mimic-sample/runs/20261207123238-multi-shot",
   "samples": [
     "few-shot-example_042"
   ]

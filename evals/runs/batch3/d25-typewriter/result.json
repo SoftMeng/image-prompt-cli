@@ -93,7 +93,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d25-typewriter/20261207132951-窗边旧打字机.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d25-typewriter/runs/20261207132951-default",
+  "deliverable": "<repo>/evals/runs/batch3/d25-typewriter/20261207132951-窗边旧打字机.md",
+  "run_dir": "<repo>/evals/runs/batch3/d25-typewriter/runs/20261207132951-default",
   "samples": []
 }

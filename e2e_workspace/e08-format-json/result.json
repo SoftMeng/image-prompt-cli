@@ -27,7 +27,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e08-format-json/20261207133740-凌晨便利店货架.json"
+      "detail": "<repo>/e2e_workspace/e08-format-json/20261207133740-凌晨便利店货架.json"
     },
     {
       "name": "A9 json 结构完整",
@@ -71,6 +71,6 @@
     }
   ],
   "elapsed": 12.0,
-  "stdout_tail": "│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e08-format-j\nson/20261207133740-凌晨便利店货架.json\n提示词 453 字符｜模型 MiniMax-M4｜思考深度 low",
+  "stdout_tail": "│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e08-format-j\nson/20261207133740-凌晨便利店货架.json\n提示词 453 字符｜模型 MiniMax-M4｜思考深度 low",
   "stderr_tail": ""
 }

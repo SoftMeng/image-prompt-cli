@@ -89,7 +89,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/c03-portrait-editorial/20261207125500-冷白棚拍皮衣封面.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/c03-portrait-editorial/runs/20261207125500-xiezhen",
+  "deliverable": "<repo>/evals/runs/batch3/c03-portrait-editorial/20261207125500-冷白棚拍皮衣封面.md",
+  "run_dir": "<repo>/evals/runs/batch3/c03-portrait-editorial/runs/20261207125500-xiezhen",
   "samples": []
 }

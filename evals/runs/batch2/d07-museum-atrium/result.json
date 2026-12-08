@@ -78,7 +78,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d07-museum-atrium/20261207123429-清水混凝土中庭.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d07-museum-atrium/runs/20261207123429-default",
+  "deliverable": "<repo>/evals/runs/batch2/d07-museum-atrium/20261207123429-清水混凝土中庭.md",
+  "run_dir": "<repo>/evals/runs/batch2/d07-museum-atrium/runs/20261207123429-default",
   "samples": []
 }

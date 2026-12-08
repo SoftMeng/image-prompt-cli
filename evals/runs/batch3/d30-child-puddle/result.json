@@ -88,7 +88,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d30-child-puddle/20261207133058-雨后踩水花.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d30-child-puddle/runs/20261207133058-default",
+  "deliverable": "<repo>/evals/runs/batch3/d30-child-puddle/20261207133058-雨后踩水花.md",
+  "run_dir": "<repo>/evals/runs/batch3/d30-child-puddle/runs/20261207133058-default",
   "samples": []
 }

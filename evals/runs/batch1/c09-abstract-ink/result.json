@@ -82,7 +82,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch1/c09-abstract-ink/20261207114133-墨色朱红构成.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch1/c09-abstract-ink/runs/20261207114133-default",
+  "deliverable": "<repo>/evals/runs/batch1/c09-abstract-ink/20261207114133-墨色朱红构成.md",
+  "run_dir": "<repo>/evals/runs/batch1/c09-abstract-ink/runs/20261207114133-default",
   "samples": []
 }

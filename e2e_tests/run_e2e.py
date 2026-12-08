@@ -28,6 +28,9 @@ WORKSPACE = ROOT / "e2e_workspace"
 MATRIX = TESTS / "matrix.json"
 
 sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "tools"))
+
+from local_paths import sanitize_obj
 
 from image_prompt_cli.pipeline.checks import (  # noqa: E402
     LABEL_LEAK_PATTERN,
@@ -209,7 +212,7 @@ def run_case(case: dict, keep: bool) -> dict:
     if checks_files:
         shutil.copy2(checks_files[0], case_dir / "checks.json")
     (case_dir / "result.json").write_text(
-        json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8"
+        json.dumps(sanitize_obj(result, ROOT), ensure_ascii=False, indent=2), encoding="utf-8"
     )
     if not keep:
         shutil.rmtree(case_dir / "runs", ignore_errors=True)

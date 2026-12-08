@@ -27,7 +27,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e26-underwater/20261207134321-珊瑚礁里的神仙鱼.md"
+      "detail": "<repo>/e2e_workspace/e26-underwater/20261207134321-珊瑚礁里的神仙鱼.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -76,6 +76,6 @@
     }
   ],
   "elapsed": 13.6,
-  "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e26-underwat\ner/20261207134321-珊瑚礁里的神仙鱼.md\n提示词 530 字符｜模型 MiniMax-M4｜思考深度 low",
+  "stdout_tail": "│\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e26-underwat\ner/20261207134321-珊瑚礁里的神仙鱼.md\n提示词 530 字符｜模型 MiniMax-M4｜思考深度 low",
   "stderr_tail": ""
 }

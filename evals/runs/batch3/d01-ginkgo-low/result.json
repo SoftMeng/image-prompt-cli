@@ -93,7 +93,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d01-ginkgo-low/20261207125706-深秋银杏大道.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d01-ginkgo-low/runs/20261207125706-default",
+  "deliverable": "<repo>/evals/runs/batch3/d01-ginkgo-low/20261207125706-深秋银杏大道.md",
+  "run_dir": "<repo>/evals/runs/batch3/d01-ginkgo-low/runs/20261207125706-default",
   "samples": []
 }

@@ -27,7 +27,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e05-mode-rag/20261207133623-Rainy Night Market.md"
+      "detail": "<repo>/e2e_workspace/e05-mode-rag/20261207133623-Rainy Night Market.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -76,6 +76,6 @@
     }
   ],
   "elapsed": 11.7,
-  "stdout_tail": "     │ pass │           │\n│ 占位符已替换        │ pass │           │\n│ 维度与题材匹配      │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e05-mode-rag\n/20261207133623-Rainy Night Market.md\n提示词 1628 字符｜模型 MiniMax-M4｜思考深度 low",
+  "stdout_tail": "     │ pass │           │\n│ 占位符已替换        │ pass │           │\n│ 维度与题材匹配      │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e05-mode-rag\n/20261207133623-Rainy Night Market.md\n提示词 1628 字符｜模型 MiniMax-M4｜思考深度 low",
   "stderr_tail": ""
 }

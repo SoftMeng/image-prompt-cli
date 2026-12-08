@@ -88,7 +88,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d21-crowd-market/20261207132857-清晨菜市.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d21-crowd-market/runs/20261207132857-default",
+  "deliverable": "<repo>/evals/runs/batch3/d21-crowd-market/20261207132857-清晨菜市.md",
+  "run_dir": "<repo>/evals/runs/batch3/d21-crowd-market/runs/20261207132857-default",
   "samples": []
 }

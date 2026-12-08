@@ -88,7 +88,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d12-selfconsistency/20261207132620-风掀白布的天台.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d12-selfconsistency/runs/20261207132620-self-consistency",
+  "deliverable": "<repo>/evals/runs/batch3/d12-selfconsistency/20261207132620-风掀白布的天台.md",
+  "run_dir": "<repo>/evals/runs/batch3/d12-selfconsistency/runs/20261207132620-self-consistency",
   "samples": []
 }

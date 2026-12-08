@@ -72,8 +72,8 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d13-multishot-store/20261207123618-雪夜便利店.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/d13-multishot-store/runs/20261207123618-multi-shot",
+  "deliverable": "<repo>/evals/runs/batch2/d13-multishot-store/20261207123618-雪夜便利店.md",
+  "run_dir": "<repo>/evals/runs/batch2/d13-multishot-store/runs/20261207123618-multi-shot",
   "samples": [
     "few-shot-example_015"
   ]

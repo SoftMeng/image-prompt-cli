@@ -93,7 +93,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d26-mantis-macro/20261207133005-晨光螳螂特写.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d26-mantis-macro/runs/20261207133005-default",
+  "deliverable": "<repo>/evals/runs/batch3/d26-mantis-macro/20261207133005-晨光螳螂特写.md",
+  "run_dir": "<repo>/evals/runs/batch3/d26-mantis-macro/runs/20261207133005-default",
   "samples": []
 }

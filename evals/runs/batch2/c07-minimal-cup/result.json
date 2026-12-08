@@ -84,7 +84,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c07-minimal-cup/20261207123145-窗台白瓷杯.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch2/c07-minimal-cup/runs/20261207123145-default",
+  "deliverable": "<repo>/evals/runs/batch2/c07-minimal-cup/20261207123145-窗台白瓷杯.md",
+  "run_dir": "<repo>/evals/runs/batch2/c07-minimal-cup/runs/20261207123145-default",
   "samples": []
 }

@@ -29,7 +29,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e31-fineart-portrait/20261208093945-窄光中的冷白肖像.md"
+      "detail": "<repo>/e2e_workspace/e31-fineart-portrait/20261208093945-窄光中的冷白肖像.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -78,6 +78,6 @@
     }
   ],
   "elapsed": 40.8,
-  "stdout_tail": "摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e31-fineart-\nportrait/20261208093945-窄光中的冷白肖像.md\n提示词 839 字符｜模型 MiniMax-M3｜思考深度 low",
+  "stdout_tail": "摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e31-fineart-\nportrait/20261208093945-窄光中的冷白肖像.md\n提示词 839 字符｜模型 MiniMax-M3｜思考深度 low",
   "stderr_tail": ""
 }

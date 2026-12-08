@@ -78,7 +78,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch1/c03-portrait-editorial/20261207113949-冷白直闪皮衣封面.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch1/c03-portrait-editorial/runs/20261207113949-xiezhen",
+  "deliverable": "<repo>/evals/runs/batch1/c03-portrait-editorial/20261207113949-冷白直闪皮衣封面.md",
+  "run_dir": "<repo>/evals/runs/batch1/c03-portrait-editorial/runs/20261207113949-xiezhen",
   "samples": []
 }

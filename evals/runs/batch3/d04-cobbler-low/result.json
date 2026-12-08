@@ -88,7 +88,7 @@
       "detail": ""
     }
   ],
-  "deliverable": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d04-cobbler-low/20261207132423-老鞋匠修鞋.md",
-  "run_dir": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/evals/runs/batch3/d04-cobbler-low/runs/20261207132423-default",
+  "deliverable": "<repo>/evals/runs/batch3/d04-cobbler-low/20261207132423-老鞋匠修鞋.md",
+  "run_dir": "<repo>/evals/runs/batch3/d04-cobbler-low/runs/20261207132423-default",
   "samples": []
 }
