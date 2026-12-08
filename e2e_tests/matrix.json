@@ -474,5 +474,19 @@
     "has_sample_context": false,
     "tags": ["subject", "portrait", "english", "interior"],
     "focus": "英文诉求 + 明亮室内场景：英文长句的转译保真度与空间细节完整度；无样本无显式语言要求时按契约产出中文"
+  },
+  {
+    "id": "e35-neon-night-fashion",
+    "input": "photograph of an asian woman with fair skin and long black hair, styled with bangs, wearing a black, shiny leather bikini top and matching strappy thong, she has a red jacket draped over her shoulders and black thigh-high boots with zippers, her makeup is bold, with red lipstick and dark eyeshadow, shes posing seductively, looking up at the camera with a slightly open mouth, the background is an urban, neon-lit setting with blue and red lights, metal fences, and a red stool, sunglasses rest on her head, the image has a high-contrast, vibrant, and slightly futuristic aesthetic",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+    "input_images": [],
+    "expect_ref_image": false,
+    "has_sample_context": false,
+    "tags": ["subject", "portrait", "night", "neon", "english"],
+    "focus": "霓虹夜景 + 高对比未来感：亮面皮革与拉链材质反光、彩光对撞照明，抽象姿态词是否转译成具体动作"
   }
 ]
