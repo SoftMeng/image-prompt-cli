@@ -67,7 +67,7 @@ Python ≥3.11，运行时依赖仅 typer / rich / httpx / pydantic，命令名 
 .venv/bin/image-prompt --workspace /tmp/ws --input "…" --dry-run  # 免额度看路由与提示词
 MY_OPENAI_MODEL_NAME=MiniMax-M4 .venv/bin/python evals/run.py --batch batchN      # 真实端点跑批
 .venv/bin/python evals/run.py --only <case-id>                    # 只跑单个用例
-MY_OPENAI_MODEL_NAME=MiniMax-M4 .venv/bin/python e2e_tests/run_e2e.py           # e2e 验收（33 例矩阵）
+MY_OPENAI_MODEL_NAME=MiniMax-M4 .venv/bin/python e2e_tests/run_e2e.py           # e2e 验收（34 例矩阵）
 .venv/bin/python e2e_tests/run_e2e.py --only <case-id>                          # 单例验收
 ```
 
@@ -100,7 +100,7 @@ src/image_prompt_cli/
   cli.py                         # 参数层
 tools/                           # sync_prompts / package / placeholder_art
 evals/                           # 研究评估：用例 + 跑批 + 报告（打真实端点）
-e2e_tests/                       # 交付验收：33 样本矩阵 + 12 条断言 + fixtures
+e2e_tests/                       # 交付验收：34 样本矩阵 + 12 条断言 + fixtures
 e2e_workspace/                   # 验收产物（交付物 + result.json + summary.json），随仓库入库
 tests/                           # 离线 pytest
 docs/constraint/                 # 契约文档

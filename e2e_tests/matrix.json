@@ -460,5 +460,19 @@
     "has_sample_context": false,
     "tags": ["subject", "scene", "duo", "dark-fantasy", "markdown-input"],
     "focus": "双主体 + 场景锚点 + 关系层次：两人主次与互动关系是否在 5 段要素里成立，且不被压成单人"
+  },
+  {
+    "id": "e34-english-sunlit-portrait",
+    "input": "photograph of an asian woman with straight, shoulder-length black hair, sitting on a woven basket in a sunlit room, she is wearing an unbuttoned white shirt that exposes her left breast, with a slight smile on her face, the room has large, grid-patterned windows with green frames, allowing sunlight to flood in, in the background, there is a wooden desk with a potted plant on it, and a larger plant in a pot on the floor, the floor is light wood, and a black pendant light hangs from the ceiling, the overall atmosphere is bright and cozy",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+    "input_images": [],
+    "expect_ref_image": false,
+    "has_sample_context": false,
+    "tags": ["subject", "portrait", "english", "interior"],
+    "focus": "英文诉求 + 明亮室内场景：英文长句的转译保真度与空间细节完整度；无样本无显式语言要求时按契约产出中文"
   }
 ]
