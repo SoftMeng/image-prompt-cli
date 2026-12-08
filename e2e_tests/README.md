@@ -1,6 +1,6 @@
 # e2e 验收测试
 
-`image-prompt-cli` 的**验收回归套件**：36 个样本矩阵 → 逐条断言 → PASS/FAIL。产物落在 `e2e_workspace/`，作为交付验收证据入库。
+`image-prompt-cli` 的**验收回归套件**：37 个样本矩阵 → 逐条断言 → PASS/FAIL。产物落在 `e2e_workspace/`，作为交付验收证据入库。
 
 与另外两套的分工：
 
@@ -8,7 +8,7 @@
 |---|---|---|---|
 | `tests/` | 功能正确性 | pytest 离线断言 | 否 |
 | `evals/` | 研究型质量评估 | AI 逐例五维打分 | 是（批次式） |
-| `e2e_tests/` | **交付验收** | 脚本逐条断言 | 是（36 例矩阵） |
+| `e2e_tests/` | **交付验收** | 脚本逐条断言 | 是（37 例矩阵） |
 
 ## 跑
 
@@ -27,7 +27,7 @@ MY_OPENAI_MODEL_NAME=MiniMax-M4 .venv/bin/python e2e_tests/run_e2e.py
 
 单例失败不中断整批；端点返回 3（额度耗尽/被拒）立即中止并标记剩余样本跳过——不空转额度。
 
-## 样本矩阵（36 例）
+## 样本矩阵（37 例）
 
 | 覆盖轴 | 样本 |
 |---|---|
@@ -38,7 +38,7 @@ MY_OPENAI_MODEL_NAME=MiniMax-M4 .venv/bin/python e2e_tests/run_e2e.py
 | 边界输入 | `e16` 零信息、`e17` 英文、`e18` 超长多约束、`e19` 特殊字符 |
 | idea 通道 | `e20` 正向、`e21` 负向 |
 | 题材广度 | `e22` 建筑 … `e30` 运动 |
-| 其他 | `e09` 自定义文件名模板、`e31` 长规格转译（英文提示头 + 中文分段规格）、`e32` 多段拼接冲突规格、`e33` 双主体暗黑玄幻场景、`e34` 英文诉求 + 明亮室内、`e35` 霓虹夜景时装、`e36` 街头棒棒糖人像 |
+| 其他 | `e09` 自定义文件名模板、`e31` 长规格转译（英文提示头 + 中文分段规格）、`e32` 多段拼接冲突规格、`e33` 双主体暗黑玄幻场景、`e34` 英文诉求 + 明亮室内、`e35` 霓虹夜景时装、`e36` 街头棒棒糖人像、`e37` 侧脸逆光特写 |
 
 矩阵定义在 `matrix.json`，字段：`input` / `idea` / `mode` / `reasoning_effort` / `output_format` / `output_filename_format` / `input_images` / `expect_ref_image` / `has_sample_context` / `focus`。
 
@@ -65,7 +65,7 @@ MY_OPENAI_MODEL_NAME=MiniMax-M4 .venv/bin/python e2e_tests/run_e2e.py
 
 ```
 e2e_workspace/
-  summary.json          36 例逐例结果 + 汇总统计
+  summary.json          37 例逐例结果 + 汇总统计
   <sample_id>/
     <交付物>.<ext>       md / txt / json
     result.json         该例 12 条断言明细

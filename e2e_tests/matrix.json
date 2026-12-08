@@ -502,5 +502,19 @@
     "has_sample_context": false,
     "tags": ["subject", "portrait", "outdoor", "english", "prop"],
     "focus": "彩色道具主体（旋纹棒棒糖）+ 粗针织开衫纹理 + 户外散射光 + 视线偏离镜头与微表情"
+  },
+  {
+    "id": "e37-warm-rim-light",
+    "input": "this photograph captures a close-up, side profile of an asian woman with fair skin and long, straight, dark brown hair that is illuminated by a warm, golden light, her hair is slightly windswept, with strands catching the light and creating a halo effect, she is wearing a white top with a subtle pattern and a thin, white necklace, the background is dark and out of focus, emphasizing the brightness and warmth of the light on her face and hair, her expression is calm and serene, with her eyes gently closed, the image has a soft, ethereal quality, highlighting the delicate textures of her hair and the gentle light",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+    "input_images": [],
+    "expect_ref_image": false,
+    "has_sample_context": false,
+    "tags": ["subject", "portrait", "english", "closeup", "backlight"],
+    "focus": "侧脸特写 + 暖金逆光发丝光晕 + 暗背景浅景深：逆光边缘光、闭眼表情与氛围质感是否写成可见事实"
   }
 ]
