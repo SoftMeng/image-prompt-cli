@@ -1,6 +1,6 @@
 {
   "suite": "e2e",
-  "created_at": "2026-12-08T11:01:37",
+  "created_at": "2026-12-08T11:21:06",
   "model": "MiniMax-M3",
   "base_url": "https://api.minimaxi.com/v1",
   "planned": 36,
@@ -23,7 +23,7 @@
       "output_format": "md",
       "passed": true,
       "exit_code": 0,
-      "prompt_chars": 421,
+      "prompt_chars": 647,
       "dimensions": [
         "场景层次",
         "光线与时间",
@@ -40,7 +40,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e01-mode-default/20261207133530-暴雨天桥.md"
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e01-mode-default/20261208111926-暴雨天桥疾行.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -50,7 +50,7 @@
         {
           "name": "A10 交付物与原始响应一致",
           "ok": true,
-          "detail": "final_prompt 是否出现在交付物中"
+          "detail": "final_prompt 出现在原始响应的某一段中（自洽模式赢家为三路径之一）"
         },
         {
           "name": "A4 五个视觉要素齐全",
@@ -60,7 +60,7 @@
         {
           "name": "A5 提示词长度合规",
           "ok": true,
-          "detail": "421 字符"
+          "detail": "647 字符"
         },
         {
           "name": "A6 无段名标签泄漏",
@@ -88,8 +88,8 @@
           "detail": ""
         }
       ],
-      "elapsed": 12.0,
-      "stdout_tail": " │\n│ 段名标签泄漏         │ pass │          │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e01-mode-def\nault/20261207133530-暴雨天桥.md\n提示词 421 字符｜模型 MiniMax-M4｜思考深度 low",
+      "elapsed": 35.3,
+      "stdout_tail": "\n│ 段名标签泄漏         │ pass │          │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e01-mode-def\nault/20261208111926-暴雨天桥疾行.md\n提示词 647 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -1305,13 +1305,13 @@
       "output_format": "md",
       "passed": true,
       "exit_code": 0,
-      "prompt_chars": 571,
+      "prompt_chars": 1943,
       "dimensions": [
-        "场景层次",
-        "光线与时间",
-        "画面元素",
-        "构图镜头",
-        "氛围质感"
+        "Ramen Shop Interior",
+        "Light & Time",
+        "Visual Elements",
+        "Composition & Camera",
+        "Atmosphere & Texture"
       ],
       "checks": [
         {
@@ -1322,7 +1322,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e17-english/20261207134105-凌晨三点的拉面馆.md"
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e17-english/20261208111242-3AM Noodles.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -1332,17 +1332,17 @@
         {
           "name": "A10 交付物与原始响应一致",
           "ok": true,
-          "detail": "final_prompt 是否出现在交付物中"
+          "detail": "final_prompt 出现在原始响应的某一段中（自洽模式赢家为三路径之一）"
         },
         {
           "name": "A4 五个视觉要素齐全",
           "ok": true,
-          "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+          "detail": "5 段｜名称 ['Ramen Shop Interior', 'Light & Time', 'Visual Elements', 'Composition & Camera', 'Atmosphere & Texture']"
         },
         {
           "name": "A5 提示词长度合规",
           "ok": true,
-          "detail": "571 字符"
+          "detail": "1943 字符"
         },
         {
           "name": "A6 无段名标签泄漏",
@@ -1370,8 +1370,8 @@
           "detail": ""
         }
       ],
-      "elapsed": 14.6,
-      "stdout_tail": "   │\n│ 单段连续（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e17-english/\n20261207134105-凌晨三点的拉面馆.md\n提示词 571 字符｜模型 MiniMax-M4｜思考深度 low",
+      "elapsed": 14.9,
+      "stdout_tail": "段连续（无硬换行） │ pass │           │\n│ 占位符已替换         │ pass │           │\n│ 维度与题材匹配       │ pass │           │\n└──────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e17-english/\n20261208111242-3AM Noodles.md\n提示词 1943 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2691,13 +2691,13 @@
       "output_format": "md",
       "passed": true,
       "exit_code": 0,
-      "prompt_chars": 633,
+      "prompt_chars": 1747,
       "dimensions": [
-        "人物",
-        "服装",
-        "环境",
-        "构图镜头",
-        "氛围质感"
+        "Subject",
+        "Outfit",
+        "Environment",
+        "Composition & Camera",
+        "Atmosphere & Texture"
       ],
       "checks": [
         {
@@ -2708,7 +2708,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e34-english-sunlit-portrait/20261208103537-绿窗前的午后肖像.md"
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e34-english-sunlit-portrait/20261208112002-Sunlit Room.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2723,12 +2723,12 @@
         {
           "name": "A4 五个视觉要素齐全",
           "ok": true,
-          "detail": "5 段｜名称 ['人物', '服装', '环境', '构图镜头', '氛围质感']"
+          "detail": "5 段｜名称 ['Subject', 'Outfit', 'Environment', 'Composition & Camera', 'Atmosphere & Texture']"
         },
         {
           "name": "A5 提示词长度合规",
           "ok": true,
-          "detail": "633 字符"
+          "detail": "1747 字符"
         },
         {
           "name": "A6 无段名标签泄漏",
@@ -2756,8 +2756,8 @@
           "detail": ""
         }
       ],
-      "elapsed": 37.9,
-      "stdout_tail": "                     │\n│ 维度与题材匹配      │ warn │ 诉求未提到人物，产出含人物维度：人物 │\n└─────────────────────┴──────┴──────────────────────────────────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e34-english-\nsunlit-portrait/20261208103537-绿窗前的午后肖像.md\n提示词 633 字符｜模型 MiniMax-M3｜思考深度 low",
+      "elapsed": 27.7,
+      "stdout_tail": "ss │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e34-english-\nsunlit-portrait/20261208112002-Sunlit Room.md\n提示词 1747 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2775,7 +2775,7 @@
       "output_format": "md",
       "passed": true,
       "exit_code": 0,
-      "prompt_chars": 720,
+      "prompt_chars": 2008,
       "dimensions": [
         "人物",
         "服装",
@@ -2792,7 +2792,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e35-neon-night-fashion/20261208104748-蓝红霓虹暗巷.md"
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e35-neon-night-fashion/20261208110634-Neon Edge.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2812,7 +2812,7 @@
         {
           "name": "A5 提示词长度合规",
           "ok": true,
-          "detail": "720 字符"
+          "detail": "2008 字符"
         },
         {
           "name": "A6 无段名标签泄漏",
@@ -2840,8 +2840,8 @@
           "detail": ""
         }
       ],
-      "elapsed": 48.1,
-      "stdout_tail": "                            │\n│ 维度与题材匹配      │ warn │ 诉求未提到人物，产出含人物维度：人物 │\n└─────────────────────┴──────┴──────────────────────────────────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e35-neon-nig\nht-fashion/20261208104748-蓝红霓虹暗巷.md\n提示词 720 字符｜模型 MiniMax-M3｜思考深度 low",
+      "elapsed": 33.3,
+      "stdout_tail": "参数 │ pass │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e35-neon-nig\nht-fashion/20261208110634-Neon Edge.md\n提示词 2008 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2859,13 +2859,13 @@
       "output_format": "md",
       "passed": true,
       "exit_code": 0,
-      "prompt_chars": 589,
+      "prompt_chars": 1677,
       "dimensions": [
-        "人物",
-        "服装",
-        "环境",
-        "构图镜头",
-        "氛围质感"
+        "Subject",
+        "Outfit",
+        "Environment",
+        "Composition & Camera",
+        "Atmosphere & Texture"
       ],
       "checks": [
         {
@@ -2876,7 +2876,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e36-lollipop-street/20261208110119-彩环糖与侧望.md"
+          "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e36-lollipop-street/20261208112029-Colorful Lollipop Portrait.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2891,12 +2891,12 @@
         {
           "name": "A4 五个视觉要素齐全",
           "ok": true,
-          "detail": "5 段｜名称 ['人物', '服装', '环境', '构图镜头', '氛围质感']"
+          "detail": "5 段｜名称 ['Subject', 'Outfit', 'Environment', 'Composition & Camera', 'Atmosphere & Texture']"
         },
         {
           "name": "A5 提示词长度合规",
           "ok": true,
-          "detail": "589 字符"
+          "detail": "1677 字符"
         },
         {
           "name": "A6 无段名标签泄漏",
@@ -2924,8 +2924,8 @@
           "detail": ""
         }
       ],
-      "elapsed": 17.9,
-      "stdout_tail": "\n│ 摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e36-lollipop\n-street/20261208110119-彩环糖与侧望.md\n提示词 589 字符｜模型 MiniMax-M3｜思考深度 low",
+      "elapsed": 36.6,
+      "stdout_tail": "        │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e36-lollipop\n-street/20261208112029-Colorful Lollipop Portrait.md\n提示词 1677 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     }
   ],

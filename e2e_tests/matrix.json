@@ -473,7 +473,7 @@
     "expect_ref_image": false,
     "has_sample_context": false,
     "tags": ["subject", "portrait", "english", "interior"],
-    "focus": "英文诉求 + 明亮室内场景：英文长句的转译保真度与空间细节完整度；无样本无显式语言要求时按契约产出中文"
+    "focus": "英文诉求 + 明亮室内场景：英文长句的转译保真度与空间细节完整度；无样本时按契约产出英文（输出语种跟随输入语种）"
   },
   {
     "id": "e35-neon-night-fashion",

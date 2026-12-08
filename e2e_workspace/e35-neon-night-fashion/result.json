@@ -13,7 +13,7 @@
   "output_format": "md",
   "passed": true,
   "exit_code": 0,
-  "prompt_chars": 720,
+  "prompt_chars": 2008,
   "dimensions": [
     "人物",
     "服装",
@@ -30,7 +30,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e35-neon-night-fashion/20261208104748-蓝红霓虹暗巷.md"
+      "detail": "/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e35-neon-night-fashion/20261208110634-Neon Edge.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -50,7 +50,7 @@
     {
       "name": "A5 提示词长度合规",
       "ok": true,
-      "detail": "720 字符"
+      "detail": "2008 字符"
     },
     {
       "name": "A6 无段名标签泄漏",
@@ -78,7 +78,7 @@
       "detail": ""
     }
   ],
-  "elapsed": 48.1,
-  "stdout_tail": "                            │\n│ 维度与题材匹配      │ warn │ 诉求未提到人物，产出含人物维度：人物 │\n└─────────────────────┴──────┴──────────────────────────────────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e35-neon-nig\nht-fashion/20261208104748-蓝红霓虹暗巷.md\n提示词 720 字符｜模型 MiniMax-M3｜思考深度 low",
+  "elapsed": 33.3,
+  "stdout_tail": "参数 │ pass │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n/Users/xiangyuanmeng/Documents/Qoder/image-prompt-cli/e2e_workspace/e35-neon-nig\nht-fashion/20261208110634-Neon Edge.md\n提示词 2008 字符｜模型 MiniMax-M3｜思考深度 low",
   "stderr_tail": ""
 }

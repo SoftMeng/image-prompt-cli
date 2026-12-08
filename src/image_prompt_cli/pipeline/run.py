@@ -16,6 +16,7 @@ from image_prompt_cli.naming import render_filename
 from image_prompt_cli.pipeline.assemble import build_system_prompt, build_user_prompt
 from image_prompt_cli.pipeline.checks import run_checks
 from image_prompt_cli.pipeline.consistency import run_consistency
+from image_prompt_cli.pipeline.language import detect_language
 from image_prompt_cli.pipeline.parse import parse_json_object
 from image_prompt_cli.pipeline.render import render
 from image_prompt_cli.pipeline.retrieval import bm25_search
@@ -71,7 +72,7 @@ def prepare(request: RequestSpec) -> Prepared:
     route_result = route(request.input, request.idea, request.mode, request.seed)
     samples = _select_samples(route_result.mode, request)
 
-    system_prompt = build_system_prompt(route_result.mode)
+    system_prompt = build_system_prompt(route_result.mode, detect_language(request.input))
     user_prompt = build_user_prompt(request.input, request.idea, samples, len(images))
 
     workspace = Workspace.create(request.workspace)

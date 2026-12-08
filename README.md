@@ -366,6 +366,12 @@ MY_OPENAI_MODEL_NAME=MiniMax-M4 .venv/bin/python e2e_tests/run_e2e.py
 </details>
 
 <details>
+<summary><b>英文诉求会产出英文提示词吗？</b></summary>
+
+会。输出语种跟随输入语种：中文诉求 → 中文提示词，英文诉求 → 英文提示词，思考过程、5 个视觉要素的段名与内容、最终提示词统一语种。存在参考样本时跟随样本语种。交付物 md 的三个二级标题固定为中文——那是文档骨架，不是产出内容。
+</details>
+
+<details>
 <summary><b>端点返回 400 说不支持某个参数怎么办？</b></summary>
 
 `reasoning_effort`、`reasoning_split`、`response_format`、`temperature`、`max_tokens` 都支持自动降级：去掉该字段重试，并在终端提示"端点不支持这些请求字段，已降级"。但若端点是**拒绝取值**（如 `invalid reasoning_effort`），会直接报错退出，不会静默丢掉你的设置。

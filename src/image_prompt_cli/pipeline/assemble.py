@@ -5,6 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from image_prompt_cli.modes.registry import MODES
+from image_prompt_cli.pipeline.language import language_directive
 from image_prompt_cli.pipeline.samples import Sample
 
 PROMPTS_DIR = Path(__file__).resolve().parent.parent / "prompts"
@@ -22,10 +23,12 @@ def load_dimensions_prompt() -> str:
     return (PROMPTS_DIR / "subject-dimensions.md").read_text(encoding="utf-8")
 
 
-def build_system_prompt(mode: str) -> str:
-    return "\n\n---\n\n".join(
-        [load_base_prompt(), load_dimensions_prompt(), load_mode_prompt(mode)]
-    )
+def build_system_prompt(mode: str, language: str = "") -> str:
+    """基础包 + 维度表 + 模式包；末尾追加本次输出语种指令。"""
+    parts = [load_base_prompt(), load_dimensions_prompt(), load_mode_prompt(mode)]
+    if language:
+        parts.append(language_directive(language))
+    return "\n\n---\n\n".join(parts)
 
 
 def build_user_prompt(

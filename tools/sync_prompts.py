@@ -69,6 +69,13 @@ REWRITES: tuple[tuple[str, str], ...] = (
 )
 
 MODE_REWRITES: dict[str, tuple[tuple[str, str], ...]] = {
+    "default": (
+        (
+            r"- \*\*语言\*\*：默认中文[^\n]*",
+            "- **语言**：跟随输入语种（输入以中文为主 → 中文，以英文为主 → 英文）；"
+            "用户明确要求时以要求为准",
+        ),
+    ),
     "multi-shot": (
         (
             r"1\. \*\*抽取样本\*\*：[^\n]*",

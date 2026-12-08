@@ -40,6 +40,7 @@ Python ≥3.11，运行时依赖仅 typer / rich / httpx / pydantic，命令名 
 | 降级掉的字段记入 `meta.dropped_fields` 并终端提示 | 意图丢失必须可见 |
 | 门控两级：fail 阻断交付、warn 只告警 | 超 4000 字符只提醒不重写（源方法论规则） |
 | `sections` 恒 5 项，段落名不做白名单 | 段名按主体类型自适应，"橘猫""拉面"都是合法主体段名 |
+| 段名别名归一只覆盖中文同义词 | 输出语种跟随输入，英文段名不得被改写回中文 |
 | 输出解析只走 `parse_json_object` | 剥 `<think>` 与围栏 + 括号兜底；结构违约重试 1 次 |
 | `tests/` 必须离线 | 打真实端点的验证放 `evals/`（研究评估）与 `e2e_tests/`（交付验收） |
 
@@ -82,6 +83,8 @@ MY_OPENAI_MODEL_NAME=MiniMax-M4 .venv/bin/python e2e_tests/run_e2e.py           
 
 - 端点常态是 MiniMax-M4：恒定推理，`thinking:{"type":"disabled"}` 会 400；`reasoning_split` 必须 true 或省略；采样温度固定 1——不要加 temperature 开关
 - 样本库是英文：multi-shot / few-shot 产出跟随样本语种；rag 对中文诉求检索不到就随机抽样 3 份
+- 输出语种跟随输入语种：`pipeline/language.py` 判定后把语种指令追加在 system prompt 末尾；英文诉求下 5 个段名也是英文（`models.py` 别名表只归一中文同义词，不得把英文段名改写回中文）
+- md 交付物的三个二级标题恒为中文（CLI 文档骨架固定），与产出语种无关
 - `MY_OPENAI_MODEL_NAME` 是用户环境变量，会变（M3→M4）；代码与测试不得硬编码模型名
 - 推理 token 计入输出预算：`max_tokens=32768` 是为高 effort 留的，别改小
 - 同秒同模式重复运行：run 目录自动加序号；同名交付物自动加 `-2`，不覆盖

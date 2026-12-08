@@ -10,40 +10,24 @@ from pydantic import BaseModel, model_validator
 SECTION_NAMES: tuple[str, ...] = ("人物", "服装", "环境", "构图镜头", "氛围质感")
 ELEMENT_COUNT = 5
 
+# 段名归一只覆盖中文同义词；英文段名原样保留（输出语种跟随输入语种）
 _SECTION_ALIASES: dict[str, str] = {
     "人物": "人物",
     "角色": "人物",
-    "character": "人物",
-    "person": "人物",
-    "subject": "主体",
     "主体": "主体",
     "服装": "服装",
     "服饰": "服装",
-    "clothing": "服装",
-    "outfit": "服装",
-    "wardrobe": "服装",
     "材质与细节": "材质与细节",
     "材质细节": "材质与细节",
-    "material": "材质与细节",
-    "materials": "材质与细节",
     "环境": "环境",
     "场景": "环境",
-    "environment": "环境",
-    "background": "环境",
-    "scene": "环境",
     "场景层次": "场景层次",
-    "scene layers": "场景层次",
     "构图镜头": "构图镜头",
     "构图": "构图镜头",
     "镜头": "构图镜头",
-    "composition": "构图镜头",
-    "camera": "构图镜头",
     "氛围质感": "氛围质感",
     "氛围": "氛围质感",
     "质感": "氛围质感",
-    "atmosphere": "氛围质感",
-    "texture": "氛围质感",
-    "mood": "氛围质感",
 }
 
 

@@ -27,24 +27,23 @@ def build(sections: list[dict[str, str]]) -> PromptDoc:
     )
 
 
-def test_english_aliases_are_canonicalized():
-    """英文别名归一到 5 段标准名。"""
+def test_english_section_names_are_preserved():
+    """英文段名原样保留，不归一成中文标准名。"""
     doc = build(
         [
-            {"name": "character", "content": "人物内容"},
-            {"name": "clothing", "content": "服装内容"},
-            {"name": "scene", "content": "环境内容"},
-            {"name": "composition", "content": "构图内容"},
-            {"name": "mood", "content": "氛围内容"},
+            {"name": "Subject", "content": "人物内容"},
+            {"name": "Outfit", "content": "服装内容"},
+            {"name": "Environment", "content": "环境内容"},
+            {"name": "Composition & Camera", "content": "构图内容"},
+            {"name": "Atmosphere & Texture", "content": "氛围内容"},
         ]
     )
-    assert [section.name for section in doc.sections] == list(SECTION_NAMES)
-    assert [section.content for section in doc.sections] == [
-        "人物内容",
-        "服装内容",
-        "环境内容",
-        "构图内容",
-        "氛围内容",
+    assert [section.name for section in doc.sections] == [
+        "Subject",
+        "Outfit",
+        "Environment",
+        "Composition & Camera",
+        "Atmosphere & Texture",
     ]
 
 
@@ -62,18 +61,18 @@ def test_chinese_aliases_are_canonicalized():
     assert [section.name for section in doc.sections] == list(SECTION_NAMES)
 
 
-def test_aliases_are_case_insensitive():
-    """别名大小写不敏感。"""
+def test_english_section_names_keep_their_case():
+    """英文段名保留原始大小写。"""
     doc = build(
         [
-            {"name": "Character", "content": "人物内容"},
-            {"name": "CLOTHING", "content": "服装内容"},
-            {"name": "Scene", "content": "环境内容"},
-            {"name": "Composition", "content": "构图内容"},
-            {"name": "Mood", "content": "氛围内容"},
+            {"name": "Subject", "content": "人物内容"},
+            {"name": "Outfit", "content": "服装内容"},
+            {"name": "Environment", "content": "环境内容"},
+            {"name": "Composition & Camera", "content": "构图内容"},
+            {"name": "Atmosphere & Texture", "content": "氛围内容"},
         ]
     )
-    assert [section.name for section in doc.sections] == list(SECTION_NAMES)
+    assert [section.name for section in doc.sections][0] == "Subject"
 
 
 def test_missing_section_raises_validation_error():
@@ -135,7 +134,7 @@ def test_alias_and_canonical_name_clash_raises_validation_error():
         build(
             [
                 {"name": "橘猫", "content": "猫"},
-                {"name": "material", "content": "材质"},
+                {"name": "材质细节", "content": "材质"},
                 {"name": "材质与细节", "content": "另一份材质"},
                 {"name": "构图镜头", "content": "构图内容"},
                 {"name": "氛围质感", "content": "氛围内容"},
@@ -196,23 +195,23 @@ def test_mixed_names_keep_model_order():
     ]
 
 
-def test_english_subject_alias_is_canonicalized():
-    """英文别名 subject 归一到「主体」。"""
+def test_english_subject_name_is_preserved():
+    """英文段名 subject 保留原样，不归一到「主体」。"""
     doc = build(
         [
-            {"name": "character", "content": "人物内容"},
-            {"name": "subject", "content": "主体内容"},
-            {"name": "clothing", "content": "服装内容"},
-            {"name": "composition", "content": "构图内容"},
-            {"name": "mood", "content": "氛围内容"},
+            {"name": "Person", "content": "人物内容"},
+            {"name": "Subject", "content": "主体内容"},
+            {"name": "Outfit", "content": "服装内容"},
+            {"name": "Composition", "content": "构图内容"},
+            {"name": "Mood", "content": "氛围内容"},
         ]
     )
     assert [section.name for section in doc.sections] == [
-        "人物",
-        "主体",
-        "服装",
-        "构图镜头",
-        "氛围质感",
+        "Person",
+        "Subject",
+        "Outfit",
+        "Composition",
+        "Mood",
     ]
 
 
