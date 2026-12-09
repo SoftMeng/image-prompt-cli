@@ -1,6 +1,6 @@
 {
   "suite": "e2e",
-  "created_at": "2026-12-08T11:36:44",
+  "created_at": "2026-12-09T09:19:06",
   "model": "MiniMax-M3",
   "base_url": "https://api.minimaxi.com/v1",
   "planned": 37,
@@ -185,13 +185,13 @@
       "output_format": "md",
       "passed": true,
       "exit_code": 0,
-      "prompt_chars": 1499,
+      "prompt_chars": 1695,
       "dimensions": [
-        "人物",
-        "服装",
-        "环境",
-        "构图镜头",
-        "氛围质感"
+        "Subject",
+        "Outfit",
+        "Environment",
+        "Composition & Camera",
+        "Atmosphere & Texture"
       ],
       "checks": [
         {
@@ -202,7 +202,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "<repo>/e2e_workspace/e03-mode-fewshot/20261207133603-清晨渔港.md"
+          "detail": "<repo>/e2e_workspace/e03-mode-fewshot/20261209091539-Dawn Harbor.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -212,17 +212,17 @@
         {
           "name": "A10 交付物与原始响应一致",
           "ok": true,
-          "detail": "final_prompt 是否出现在交付物中"
+          "detail": "final_prompt 出现在原始响应的某一段中（自洽模式赢家为三路径之一）"
         },
         {
           "name": "A4 五个视觉要素齐全",
           "ok": true,
-          "detail": "5 段｜名称 ['人物', '服装', '环境', '构图镜头', '氛围质感']"
+          "detail": "5 段｜名称 ['Subject', 'Outfit', 'Environment', 'Composition & Camera', 'Atmosphere & Texture']"
         },
         {
           "name": "A5 提示词长度合规",
           "ok": true,
-          "detail": "1499 字符"
+          "detail": "1695 字符"
         },
         {
           "name": "A6 无段名标签泄漏",
@@ -250,8 +250,8 @@
           "detail": ""
         }
       ],
-      "elapsed": 11.3,
-      "stdout_tail": "                                   │\n│ 维度与题材匹配      │ warn │ 诉求未提到人物，产出含人物维度：人物 │\n└─────────────────────┴──────┴──────────────────────────────────────┘\n交付物 \n<repo>/e2e_workspace/e03-mode-few\nshot/20261207133603-清晨渔港.md\n提示词 1499 字符｜模型 MiniMax-M4｜思考深度 low",
+      "elapsed": 17.2,
+      "stdout_tail": "词·光圈参数 │ pass │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e03-mode-few\nshot/20261209091539-Dawn Harbor.md\n提示词 1695 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -266,13 +266,13 @@
       "output_format": "md",
       "passed": true,
       "exit_code": 0,
-      "prompt_chars": 1424,
+      "prompt_chars": 1344,
       "dimensions": [
-        "场景层次",
-        "光线与时间",
-        "画面元素",
-        "构图镜头",
-        "氛围质感"
+        "Vintage Barbershop",
+        "Lighting & Time",
+        "Scene Elements",
+        "Composition & Camera",
+        "Atmosphere & Texture"
       ],
       "checks": [
         {
@@ -283,7 +283,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "<repo>/e2e_workspace/e04-mode-multishot/20261207133614-老式理发店.md"
+          "detail": "<repo>/e2e_workspace/e04-mode-multishot/20261209091556-Barbershop.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -293,17 +293,17 @@
         {
           "name": "A10 交付物与原始响应一致",
           "ok": true,
-          "detail": "final_prompt 是否出现在交付物中"
+          "detail": "final_prompt 出现在原始响应的某一段中（自洽模式赢家为三路径之一）"
         },
         {
           "name": "A4 五个视觉要素齐全",
           "ok": true,
-          "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+          "detail": "5 段｜名称 ['Vintage Barbershop', 'Lighting & Time', 'Scene Elements', 'Composition & Camera', 'Atmosphere & Texture']"
         },
         {
           "name": "A5 提示词长度合规",
           "ok": true,
-          "detail": "1424 字符"
+          "detail": "1344 字符"
         },
         {
           "name": "A6 无段名标签泄漏",
@@ -331,8 +331,8 @@
           "detail": ""
         }
       ],
-      "elapsed": 9.5,
-      "stdout_tail": "标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n│ 维度与题材匹配      │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e04-mode-mul\ntishot/20261207133614-老式理发店.md\n提示词 1424 字符｜模型 MiniMax-M4｜思考深度 low",
+      "elapsed": 30.8,
+      "stdout_tail": "       │ pass │           │\n│ 占位符已替换        │ pass │           │\n│ 维度与题材匹配      │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e04-mode-mul\ntishot/20261209091556-Barbershop.md\n提示词 1344 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -428,7 +428,7 @@
       "output_format": "md",
       "passed": true,
       "exit_code": 0,
-      "prompt_chars": 517,
+      "prompt_chars": 528,
       "dimensions": [
         "废车",
         "材质与细节",
@@ -445,7 +445,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "<repo>/e2e_workspace/e06-mode-selfconsistency/20261207142750-沙海落日遗车.md"
+          "detail": "<repo>/e2e_workspace/e06-mode-selfconsistency/20261209091627-风沙吞没的废车.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -465,7 +465,7 @@
         {
           "name": "A5 提示词长度合规",
           "ok": true,
-          "detail": "517 字符"
+          "detail": "528 字符"
         },
         {
           "name": "A6 无段名标签泄漏",
@@ -493,8 +493,8 @@
           "detail": ""
         }
       ],
-      "elapsed": 111.5,
-      "stdout_tail": "（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e06-mode-sel\nfconsistency/20261207142750-沙海落日遗车.md\n提示词 506 字符｜模型 MiniMax-M3｜思考深度 low",
+      "elapsed": 62.5,
+      "stdout_tail": "无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e06-mode-sel\nfconsistency/20261209091627-风沙吞没的废车.md\n提示词 528 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2524,7 +2524,7 @@
       "output_format": "md",
       "passed": true,
       "exit_code": 0,
-      "prompt_chars": 959,
+      "prompt_chars": 1175,
       "dimensions": [
         "人物",
         "服装",
@@ -2541,7 +2541,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "<repo>/e2e_workspace/e32-conflicting-specs/20261208094957-雪廊猫系自拍.md"
+          "detail": "<repo>/e2e_workspace/e32-conflicting-specs/20261209091730-雪廊冷光漫展.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2561,7 +2561,7 @@
         {
           "name": "A5 提示词长度合规",
           "ok": true,
-          "detail": "959 字符"
+          "detail": "1175 字符"
         },
         {
           "name": "A6 无段名标签泄漏",
@@ -2589,8 +2589,8 @@
           "detail": ""
         }
       ],
-      "elapsed": 102.1,
-      "stdout_tail": " 摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e32-conflict\ning-specs/20261208094957-雪廊猫系自拍.md\n提示词 959 字符｜模型 MiniMax-M3｜思考深度 low",
+      "elapsed": 66.1,
+      "stdout_tail": "词·光圈参数 │ pass │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e32-conflict\ning-specs/20261209091730-雪廊冷光漫展.md\n提示词 1175 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -2679,7 +2679,7 @@
     },
     {
       "id": "e34-english-sunlit-portrait",
-      "focus": "英文诉求 + 明亮室内场景：英文长句的转译保真度与空间细节完整度；无样本无显式语言要求时按契约产出中文",
+      "focus": "英文诉求 + 明亮室内场景：英文长句的转译保真度与空间细节完整度；无样本时按契约产出英文（输出语种跟随输入语种）",
       "tags": [
         "subject",
         "portrait",
@@ -2691,7 +2691,7 @@
       "output_format": "md",
       "passed": true,
       "exit_code": 0,
-      "prompt_chars": 1747,
+      "prompt_chars": 1860,
       "dimensions": [
         "Subject",
         "Outfit",
@@ -2708,7 +2708,7 @@
         {
           "name": "A2 交付物存在且非空",
           "ok": true,
-          "detail": "<repo>/e2e_workspace/e34-english-sunlit-portrait/20261208112002-Sunlit Room.md"
+          "detail": "<repo>/e2e_workspace/e34-english-sunlit-portrait/20261209091836-Sunlit Room.md"
         },
         {
           "name": "A3 md 骨架完整",
@@ -2728,7 +2728,7 @@
         {
           "name": "A5 提示词长度合规",
           "ok": true,
-          "detail": "1747 字符"
+          "detail": "1860 字符"
         },
         {
           "name": "A6 无段名标签泄漏",
@@ -2756,8 +2756,8 @@
           "detail": ""
         }
       ],
-      "elapsed": 27.7,
-      "stdout_tail": "ss │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e34-english-\nsunlit-portrait/20261208112002-Sunlit Room.md\n提示词 1747 字符｜模型 MiniMax-M3｜思考深度 low",
+      "elapsed": 29.9,
+      "stdout_tail": "ss │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e34-english-\nsunlit-portrait/20261209091836-Sunlit Room.md\n提示词 1860 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
     },
     {
@@ -3013,5 +3013,5 @@
       "stderr_tail": ""
     }
   ],
-  "model_note": "e01–e26（除 e06）产物来自 MiniMax-M4（20261207 首跑）；e06、e27–e37 来自 MiniMax-M3（补跑）。summary 由工作区逐例 result.json 派生，--only 补跑不丢既有记录。"
+  "model_note": "e01–e26（除 e06）产物来自 MiniMax-M4（20261207 首跑）；e06、e27–e37 来自 MiniMax-M3（补跑）。e03/e04/e06/e32/e34 于 2026-12-09 用优化后的提示词包重跑，其余为 2026-12-08 提示词包快照。summary 由工作区逐例 result.json 派生，--only 补跑不丢既有记录。"
 }

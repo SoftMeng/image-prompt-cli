@@ -10,13 +10,13 @@
   "output_format": "md",
   "passed": true,
   "exit_code": 0,
-  "prompt_chars": 1424,
+  "prompt_chars": 1344,
   "dimensions": [
-    "场景层次",
-    "光线与时间",
-    "画面元素",
-    "构图镜头",
-    "氛围质感"
+    "Vintage Barbershop",
+    "Lighting & Time",
+    "Scene Elements",
+    "Composition & Camera",
+    "Atmosphere & Texture"
   ],
   "checks": [
     {
@@ -27,7 +27,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "<repo>/e2e_workspace/e04-mode-multishot/20261207133614-老式理发店.md"
+      "detail": "<repo>/e2e_workspace/e04-mode-multishot/20261209091556-Barbershop.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -37,17 +37,17 @@
     {
       "name": "A10 交付物与原始响应一致",
       "ok": true,
-      "detail": "final_prompt 是否出现在交付物中"
+      "detail": "final_prompt 出现在原始响应的某一段中（自洽模式赢家为三路径之一）"
     },
     {
       "name": "A4 五个视觉要素齐全",
       "ok": true,
-      "detail": "5 段｜名称 ['场景层次', '光线与时间', '画面元素', '构图镜头', '氛围质感']"
+      "detail": "5 段｜名称 ['Vintage Barbershop', 'Lighting & Time', 'Scene Elements', 'Composition & Camera', 'Atmosphere & Texture']"
     },
     {
       "name": "A5 提示词长度合规",
       "ok": true,
-      "detail": "1424 字符"
+      "detail": "1344 字符"
     },
     {
       "name": "A6 无段名标签泄漏",
@@ -75,7 +75,7 @@
       "detail": ""
     }
   ],
-  "elapsed": 9.5,
-  "stdout_tail": "标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n│ 维度与题材匹配      │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e04-mode-mul\ntishot/20261207133614-老式理发店.md\n提示词 1424 字符｜模型 MiniMax-M4｜思考深度 low",
+  "elapsed": 30.8,
+  "stdout_tail": "       │ pass │           │\n│ 占位符已替换        │ pass │           │\n│ 维度与题材匹配      │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e04-mode-mul\ntishot/20261209091556-Barbershop.md\n提示词 1344 字符｜模型 MiniMax-M3｜思考深度 low",
   "stderr_tail": ""
 }

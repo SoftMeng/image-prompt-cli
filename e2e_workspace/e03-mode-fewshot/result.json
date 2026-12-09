@@ -10,13 +10,13 @@
   "output_format": "md",
   "passed": true,
   "exit_code": 0,
-  "prompt_chars": 1499,
+  "prompt_chars": 1695,
   "dimensions": [
-    "人物",
-    "服装",
-    "环境",
-    "构图镜头",
-    "氛围质感"
+    "Subject",
+    "Outfit",
+    "Environment",
+    "Composition & Camera",
+    "Atmosphere & Texture"
   ],
   "checks": [
     {
@@ -27,7 +27,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "<repo>/e2e_workspace/e03-mode-fewshot/20261207133603-清晨渔港.md"
+      "detail": "<repo>/e2e_workspace/e03-mode-fewshot/20261209091539-Dawn Harbor.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -37,17 +37,17 @@
     {
       "name": "A10 交付物与原始响应一致",
       "ok": true,
-      "detail": "final_prompt 是否出现在交付物中"
+      "detail": "final_prompt 出现在原始响应的某一段中（自洽模式赢家为三路径之一）"
     },
     {
       "name": "A4 五个视觉要素齐全",
       "ok": true,
-      "detail": "5 段｜名称 ['人物', '服装', '环境', '构图镜头', '氛围质感']"
+      "detail": "5 段｜名称 ['Subject', 'Outfit', 'Environment', 'Composition & Camera', 'Atmosphere & Texture']"
     },
     {
       "name": "A5 提示词长度合规",
       "ok": true,
-      "detail": "1499 字符"
+      "detail": "1695 字符"
     },
     {
       "name": "A6 无段名标签泄漏",
@@ -75,7 +75,7 @@
       "detail": ""
     }
   ],
-  "elapsed": 11.3,
-  "stdout_tail": "                                   │\n│ 维度与题材匹配      │ warn │ 诉求未提到人物，产出含人物维度：人物 │\n└─────────────────────┴──────┴──────────────────────────────────────┘\n交付物 \n<repo>/e2e_workspace/e03-mode-few\nshot/20261207133603-清晨渔港.md\n提示词 1499 字符｜模型 MiniMax-M4｜思考深度 low",
+  "elapsed": 17.2,
+  "stdout_tail": "词·光圈参数 │ pass │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e03-mode-few\nshot/20261209091539-Dawn Harbor.md\n提示词 1695 字符｜模型 MiniMax-M3｜思考深度 low",
   "stderr_tail": ""
 }

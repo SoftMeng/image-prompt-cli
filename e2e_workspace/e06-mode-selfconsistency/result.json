@@ -10,7 +10,7 @@
   "output_format": "md",
   "passed": true,
   "exit_code": 0,
-  "prompt_chars": 517,
+  "prompt_chars": 528,
   "dimensions": [
     "废车",
     "材质与细节",
@@ -27,7 +27,7 @@
     {
       "name": "A2 交付物存在且非空",
       "ok": true,
-      "detail": "<repo>/e2e_workspace/e06-mode-selfconsistency/20261207142750-沙海落日遗车.md"
+      "detail": "<repo>/e2e_workspace/e06-mode-selfconsistency/20261209091627-风沙吞没的废车.md"
     },
     {
       "name": "A3 md 骨架完整",
@@ -47,7 +47,7 @@
     {
       "name": "A5 提示词长度合规",
       "ok": true,
-      "detail": "517 字符"
+      "detail": "528 字符"
     },
     {
       "name": "A6 无段名标签泄漏",
@@ -75,7 +75,7 @@
       "detail": ""
     }
   ],
-  "elapsed": 111.5,
-  "stdout_tail": "（无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e06-mode-sel\nfconsistency/20261207142750-沙海落日遗车.md\n提示词 506 字符｜模型 MiniMax-M3｜思考深度 low",
+  "elapsed": 62.5,
+  "stdout_tail": "无硬换行） │ pass │          │\n│ 占位符已替换         │ pass │          │\n│ 维度与题材匹配       │ pass │          │\n└──────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e06-mode-sel\nfconsistency/20261209091627-风沙吞没的废车.md\n提示词 528 字符｜模型 MiniMax-M3｜思考深度 low",
   "stderr_tail": ""
 }
