@@ -1,0 +1,84 @@
+{
+  "id": "e39-stream-fishing-portrait",
+  "focus": "markdown 分节长规格：背影人物不凭空造脸、水体与人物交互、路亚钓竿进画面、抽象气质词翻译成可见事实、复合构图（偏左下 + 对角线 + 天空留白 + 中浅景深）完整落地",
+  "tags": [
+    "subject",
+    "portrait",
+    "outdoor",
+    "markdown-input",
+    "prop"
+  ],
+  "mode": "auto",
+  "effort": "low",
+  "output_format": "md",
+  "passed": true,
+  "exit_code": 0,
+  "prompt_chars": 1014,
+  "dimensions": [
+    "人物",
+    "服装",
+    "环境",
+    "构图镜头",
+    "氛围质感"
+  ],
+  "checks": [
+    {
+      "name": "A1 退出码为 0",
+      "ok": true,
+      "detail": "exit=0 "
+    },
+    {
+      "name": "A2 交付物存在且非空",
+      "ok": true,
+      "detail": "<repo>/e2e_workspace/e39-stream-fishing-portrait/20261209111638-溪畔垂钓.md"
+    },
+    {
+      "name": "A3 md 骨架完整",
+      "ok": true,
+      "detail": "标题/5 个 ### 小节/``` 围栏"
+    },
+    {
+      "name": "A10 交付物与原始响应一致",
+      "ok": true,
+      "detail": "final_prompt 出现在原始响应的某一段中（自洽模式赢家为三路径之一）"
+    },
+    {
+      "name": "A4 五个视觉要素齐全",
+      "ok": true,
+      "detail": "5 段｜名称 ['人物', '服装', '环境', '构图镜头', '氛围质感']"
+    },
+    {
+      "name": "A5 提示词长度合规",
+      "ok": true,
+      "detail": "1014 字符"
+    },
+    {
+      "name": "A6 无段名标签泄漏",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A7 无黑名单与技法词",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A8 单段连续",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A11 参考图在思考过程中被说明",
+      "ok": true,
+      "detail": "非多模态样本，豁免"
+    },
+    {
+      "name": "A12 质量门控无 fail 项",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "elapsed": 59.4,
+  "stdout_tail": "参数 │ pass │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e39-stream-f\nishing-portrait/20261209111638-溪畔垂钓.md\n提示词 1014 字符｜模型 MiniMax-M3｜思考深度 low",
+  "stderr_tail": ""
+}
