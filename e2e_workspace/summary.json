@@ -1,15 +1,15 @@
 {
   "suite": "e2e",
-  "created_at": "2026-12-09T11:46:28",
+  "created_at": "2026-12-09T11:57:50",
   "model": "MiniMax-M3",
   "base_url": "https://api.minimaxi.com/v1",
-  "planned": 41,
-  "executed": 41,
-  "passed": 41,
+  "planned": 42,
+  "executed": 42,
+  "passed": 42,
   "failed": 0,
   "aborted": "",
   "assertions": 12,
-  "assertions_executed": 449,
+  "assertions_executed": 460,
   "results": [
     {
       "id": "e01-mode-default",
@@ -3347,7 +3347,90 @@
       "elapsed": 50.6,
       "stdout_tail": "│ 摄影技法词·光圈参数 │ pass │          │\n│ 段名标签泄漏        │ pass │          │\n│ 占位符已替换        │ pass │          │\n└─────────────────────┴──────┴──────────┘\n交付物 \n<repo>/e2e_workspace/e41-poetic-h\nillside/20261209114537-山坡上的蓝与白.md\n提示词 733 字符｜模型 MiniMax-M3｜思考深度 low",
       "stderr_tail": ""
+    },
+    {
+      "id": "e42-conflicting-media",
+      "focus": "跨媒介跨题材拼接：插画/电影海报/照片三者的裁决；悬停雨滴、暗底鲜红伞、水墨雨痕、斗笠阴影、俯拍三分法、上方书法“侠”字等硬要求是否保住；仙女白龙与刺客红伞是否并置；套话残留率",
+      "tags": [
+        "subject",
+        "conflict",
+        "cross-media",
+        "xiezhen"
+      ],
+      "mode": "auto",
+      "effort": "low",
+      "output_format": "md",
+      "passed": true,
+      "exit_code": 0,
+      "prompt_chars": 1172,
+      "dimensions": [
+        "人物",
+        "服装",
+        "环境",
+        "构图镜头",
+        "氛围质感"
+      ],
+      "checks": [
+        {
+          "name": "A1 退出码为 0",
+          "ok": true,
+          "detail": "exit=0 "
+        },
+        {
+          "name": "A2 交付物存在且非空",
+          "ok": true,
+          "detail": "<repo>/e2e_workspace/e42-conflicting-media/20261209115610-龙伞映侠.md"
+        },
+        {
+          "name": "A3 md 骨架完整",
+          "ok": true,
+          "detail": "标题/5 个 ### 小节/``` 围栏"
+        },
+        {
+          "name": "A10 交付物与原始响应一致",
+          "ok": true,
+          "detail": "final_prompt 出现在原始响应的某一段中（自洽模式赢家为三路径之一）"
+        },
+        {
+          "name": "A4 五个视觉要素齐全",
+          "ok": true,
+          "detail": "5 段｜名称 ['人物', '服装', '环境', '构图镜头', '氛围质感']"
+        },
+        {
+          "name": "A5 提示词长度合规",
+          "ok": true,
+          "detail": "1172 字符"
+        },
+        {
+          "name": "A6 无段名标签泄漏",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A7 无黑名单与技法词",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A8 单段连续",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "name": "A11 参考图在思考过程中被说明",
+          "ok": true,
+          "detail": "非多模态样本，豁免"
+        },
+        {
+          "name": "A12 质量门控无 fail 项",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "elapsed": 100.0,
+      "stdout_tail": "技法词·光圈参数 │ pass │           │\n│ 段名标签泄漏        │ pass │           │\n│ 占位符已替换        │ pass │           │\n└─────────────────────┴──────┴───────────┘\n交付物 \n<repo>/e2e_workspace/e42-conflict\ning-media/20261209115610-龙伞映侠.md\n提示词 1172 字符｜模型 MiniMax-M3｜思考深度 low",
+      "stderr_tail": ""
     }
   ],
-  "model_note": "e01–e26（除 e06）产物来自 MiniMax-M4（20261207 首跑）；e06、e27–e41 来自 MiniMax-M3（补跑）。e03/e04/e06/e32/e34/e38/e39/e40/e41 于 2026-12-09 用优化后的提示词包重跑，其余为 2026-12-08 提示词包快照。summary 由工作区逐例 result.json 派生，--only 补跑不丢既有记录。"
+  "model_note": "e01–e26（除 e06）产物来自 MiniMax-M4（20261207 首跑）；e06、e27–e42 来自 MiniMax-M3（补跑）。e03/e04/e06/e32/e34/e38/e39/e40/e41/e42 于 2026-12-09 用优化后的提示词包重跑，其余为 2026-12-08 提示词包快照。summary 由工作区逐例 result.json 派生，--only 补跑不丢既有记录。"
 }
