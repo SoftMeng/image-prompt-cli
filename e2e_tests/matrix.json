@@ -544,5 +544,19 @@
     "has_sample_context": false,
     "tags": ["subject", "portrait", "outdoor", "markdown-input", "prop"],
     "focus": "markdown 分节长规格：背影人物不凭空造脸、水体与人物交互、路亚钓竿进画面、抽象气质词翻译成可见事实、复合构图（偏左下 + 对角线 + 天空留白 + 中浅景深）完整落地"
+  },
+  {
+    "id": "e40-stream-fishing-brief",
+    "input": "山间浅溪，晴日自然光。少女立于溪水中，双腿纤细修长，背侧对镜头，米色棒球帽，长发微扬，白背心+黑白格百褶裙，带白条纹黑中筒袜。双手持路亚竿，望向远方，神情平静松弛，专注垂钓。\n构图：人物居中偏左下，钓竿斜向右上角，浅景深突出人物；侧逆光打出发丝轮廓，水面波光，背景青山，清新写实户外人像。",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+    "input_images": [],
+    "expect_ref_image": false,
+    "has_sample_context": false,
+    "tags": ["subject", "portrait", "outdoor", "condensed-input", "xiezhen"],
+    "focus": "同题材精简输入（e39 长规格的浓缩版）：信息更稀时 5 段要素保真度是否退化——背影不造脸、溪水高度、水下折射、路亚竿与渔轮、侧逆光轮廓、钓竿对角线、浅景深逐点对照"
   }
 ]
