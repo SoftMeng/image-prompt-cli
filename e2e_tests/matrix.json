@@ -516,5 +516,19 @@
     "has_sample_context": false,
     "tags": ["subject", "portrait", "english", "closeup", "backlight"],
     "focus": "侧脸特写 + 暖金逆光发丝光晕 + 暗背景浅景深：逆光边缘光、闭眼表情与氛围质感是否写成可见事实"
+  },
+  {
+    "id": "e38-keyword-flow-portrait",
+    "input": "中国女性写真摄影,18岁,贴身收腰剪裁,浅粉色唇,非对称构图,斜刘海,侧俯视角,侧身站立,朋克短发,棚拍质感,明亮调,",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+    "input_images": [],
+    "expect_ref_image": false,
+    "has_sample_context": false,
+    "tags": ["subject", "portrait", "chinese", "keyword-flow", "xiezhen"],
+    "focus": "关键词流式中文诉求：能否展开成恒定 5 段可见事实；用户明确的年龄/发型/机位/构图不被模式预设覆盖；棚拍质感落成成像机制而非抽象词"
   }
 ]
