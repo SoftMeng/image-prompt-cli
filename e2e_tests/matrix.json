@@ -586,5 +586,19 @@
     "has_sample_context": false,
     "tags": ["subject", "conflict", "cross-media", "xiezhen"],
     "focus": "跨媒介跨题材拼接：插画/电影海报/照片三者的裁决；悬停雨滴、暗底鲜红伞、水墨雨痕、斗笠阴影、俯拍三分法、上方书法“侠”字等硬要求是否保住；仙女白龙与刺客红伞是否并置；套话残留率"
+  },
+  {
+    "id": "e43-japanese-youth-portrait",
+    "input": "一个青春靓丽美少女的日系摄影写真，花样年华",
+    "idea": "",
+    "mode": "",
+    "reasoning_effort": "low",
+    "output_format": "md",
+    "output_filename_format": "${yyyyMMddHHmmss}-${desc}",
+    "input_images": [],
+    "expect_ref_image": false,
+    "has_sample_context": false,
+    "tags": ["subject", "portrait", "minimal-input", "xiezhen"],
+    "focus": "24 字极短诉求：歧义词“花样年华”如何落地（年代线索或泛指青春）、“青春靓丽”是否转成可见事实、美少女是否落为成年年龄段（18+）、稀疏输入下 5 段要素是否仍完整可出图"
   }
 ]
